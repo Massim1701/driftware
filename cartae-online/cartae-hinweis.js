@@ -15,7 +15,7 @@
   if (fan) {
     var st = document.createElement("style");
     st.textContent =
-      "#cartae-hinweis-k{position:absolute;z-index:6;left:calc(100% + 64px);top:54%;width:320px;height:440px;zoom:.92;transform:translateY(-50%) rotate(-5deg);transform-origin:50% 60%;font-family:inherit;color:#F3F5F1;text-align:center;filter:drop-shadow(0 8px 14px rgba(31,43,37,.18))}" +
+      "#cartae-hinweis-k{position:absolute;z-index:6;left:calc(100% + 64px);top:62%;width:320px;height:440px;zoom:.9;transform:translateY(-50%) rotate(-5deg);transform-origin:50% 60%;font-family:inherit;color:#F3F5F1;text-align:center;filter:drop-shadow(0 8px 14px rgba(31,43,37,.18))}" +
       "#cartae-hinweis-k svg.baum{position:absolute;inset:0;width:100%;height:100%}" +
       "#cartae-hinweis-k i{position:absolute;left:50%;top:104px;transform:translateX(-50%);display:block;white-space:nowrap;background:#C23B30;color:#fff;font-style:normal;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;line-height:1;padding:6px 12px;border-radius:99px}" +
       "#cartae-hinweis-k b{position:absolute;left:0;right:0;top:178px;display:block;font-weight:800;font-size:42px;line-height:1;letter-spacing:-.01em;color:#fff}" +
