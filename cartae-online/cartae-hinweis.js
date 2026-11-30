@@ -11,26 +11,32 @@
   // Weihnachtsbaum, flach, zwei Gruentoene und goldener Stern
   var TREE = '<svg viewBox="0 0 32 38" width="__W__" height="__H__" aria-hidden="true" focusable="false"><path d="M16 9 7 21h4.5L5 30h22l-6.5-9H25z" fill="#2F6B4F"/><rect x="14" y="30" width="4" height="5" rx="1" fill="#1F4130"/><path d="M16 1.5l1.7 3.9 4.1.4-3.1 2.7.9 4-3.6-2.1-3.6 2.1.9-4-3.1-2.7 4.1-.4z" fill="#C9A24A"/></svg>';
   var x = T[L] || T.de;
-  var fan = document.getElementById("faecher");
+  var fan = document.getElementById("faecher") || document.querySelector(".faecher");
   if (fan) {
     var st = document.createElement("style");
     st.textContent =
-      "#cartae-hinweis-k{position:absolute;z-index:6;left:calc(100% + 26px);top:50%;transform:translateY(-50%);width:248px;box-sizing:border-box;background:rgba(251,246,236,.94);color:#1F4130;border:1px solid #BCD2C3;border-radius:14px;padding:16px 18px;text-align:left;box-shadow:0 6px 20px rgba(31,43,37,.12);font-family:inherit}" +
-      "#cartae-hinweis-k b{display:flex;align-items:center;gap:10px;font-weight:800;font-size:40px;line-height:1;letter-spacing:-.01em;color:#1F4130}#cartae-hinweis-k b svg{flex:none}#cartae-hinweis-k span{display:block;font-size:15px;line-height:1.35;margin:8px 0 12px;font-weight:600}" +
-      "#cartae-hinweis-k a{display:block;background:#46705A;color:#fff;text-decoration:none;font-weight:600;font-size:15px;text-align:center;border-radius:99px;padding:9px 12px;margin-top:8px}" +
-      "#cartae-hinweis-k a:hover,#cartae-hinweis-k a:focus-visible{background:#1F4130}" +
-      "#cartae-hinweis-k.nb{position:static;transform:none;margin:0 auto clamp(18px,3vw,30px);width:min(320px,88vw);text-align:center}";
+      "#cartae-hinweis-k{position:absolute;z-index:6;left:calc(100% + 64px);top:54%;width:320px;height:440px;zoom:.92;transform:translateY(-50%) rotate(-5deg);transform-origin:50% 60%;font-family:inherit;color:#F3F5F1;text-align:center;filter:drop-shadow(0 8px 14px rgba(31,43,37,.18))}" +
+      "#cartae-hinweis-k svg.baum{position:absolute;inset:0;width:100%;height:100%}" +
+      "#cartae-hinweis-k b{position:absolute;left:0;right:0;top:178px;display:block;font-weight:800;font-size:42px;line-height:1;letter-spacing:-.01em;color:#fff}" +
+      "#cartae-hinweis-k span{position:absolute;left:68px;right:68px;top:232px;display:block;font-size:14px;line-height:1.3;font-weight:600}" +
+      "#cartae-hinweis-k a{position:absolute;left:100px;right:auto;width:120px!important;min-width:0!important;max-width:none!important;box-sizing:border-box;padding:0!important;margin:0!important;height:34px;line-height:34px;background:#F3F5F1;color:#1F4130;text-decoration:none;font-weight:700;font-size:15px;border-radius:99px}" +
+      "#cartae-hinweis-k a.k1{top:298px}#cartae-hinweis-k a.k2{top:340px}" +
+      "#cartae-hinweis-k a:hover,#cartae-hinweis-k a:focus-visible{background:#DCE8DF}" +
+      "#cartae-hinweis-k.nb{position:relative;left:auto;top:auto;transform:rotate(-3deg);zoom:.72;margin:0 auto 6px}";
     document.head.appendChild(st);
     var k = document.createElement("div");
     k.id = "cartae-hinweis-k";
     k.setAttribute("role", "note");
-    var kb = document.createElement("b");
-    kb.innerHTML = TREE.replace("__W__", "42").replace("__H__", "50");
-    kb.appendChild(document.createTextNode(x.g));
-    var kt = document.createElement("span");
-    kt.textContent = x.t;
-    var ka = document.createElement("a"); ka.href = x.pa; ka.textContent = x.a;
-    var kc = document.createElement("a"); kc.href = x.pb; kc.textContent = x.b;
+    k.innerHTML = '<svg class="baum" viewBox="0 0 320 440" aria-hidden="true" focusable="false">' +
+      '<polygon points="100,240 220,240 306,400 14,400" fill="#1F4130"/>' +
+      '<polygon points="120,130 200,130 278,290 42,290" fill="#285C43"/>' +
+      '<polygon points="152,40 168,40 238,166 82,166" fill="#2F6B4F"/>' +
+      '<rect x="142" y="400" width="36" height="34" rx="2" fill="#16301F"/>' +
+      '<path d="M160 0l6.2 14.2 15.3 1.5-11.5 10 3.4 15-13.4-7.8-13.4 7.8 3.4-15-11.5-10 15.3-1.5z" fill="#C9A24A"/></svg>';
+    var kb = document.createElement("b"); kb.textContent = x.g;
+    var kt = document.createElement("span"); kt.textContent = x.t;
+    var kc = document.createElement("a"); kc.className = "k1"; kc.href = x.pb; kc.textContent = x.b;
+    var ka = document.createElement("a"); ka.className = "k2"; ka.href = x.pa; ka.textContent = x.a;
     k.appendChild(kb); k.appendChild(kt); k.appendChild(kc); k.appendChild(ka);
     var mq = window.matchMedia("(max-width:1180px)");
     function place() {
