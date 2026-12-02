@@ -2,11 +2,13 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta name="p:domain_verify" content="8cdf849f032234347b45add5a91f8a0f"/>
 <meta name="robots" content="index, follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Das Gericht: Bedeutung der Tarotkarte | Cartae</title>
 <meta name="description" content="Das Gericht im Tarot: Erwachen · Neubewertung · Berufung. Ein Ruf, der dich weckt und dazu bringt, deine Lage neu zu bewerten.">
-<link rel="canonical" href="https://cartae.online/tarot-karten/das-gericht/"><style>
+<meta property="og:type" content="website"><meta property="og:site_name" content="Cartae"><meta property="og:title" content="Das Gericht: Bedeutung der Tarotkarte | Cartae"><meta property="og:description" content="Das Gericht im Tarot: Erwachen · Neubewertung · Berufung. Ein Ruf, der dich weckt und dazu bringt, deine Lage neu zu bewerten."><meta property="og:url" content="https://cartae.online/tarot-karten/das-gericht/"><meta property="og:image" content="https://cartae.online/img/t/de-17.jpg"><meta property="og:locale" content="de_DE"><meta name="twitter:card" content="summary_large_image">
+<style>
 :root{
   --ground:#F3F5F1;
   --ink:#1F2B25;
@@ -428,6 +430,13 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 .pill.gruen:hover{background:#2c5a44}
 .pill.rand{border-color:rgba(44,90,68,.55);color:#244c39;background:rgba(255,255,255,.35)}
 .pill.rand:hover{background:rgba(255,255,255,.8)}
+.hero-neu .hv{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.hero-neu .hv video{width:100%;height:100%;object-fit:cover;opacity:.55;filter:saturate(.9)}
+.hero-neu .hv::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 48%,rgba(251,246,236,.82),rgba(251,246,236,.35) 70%,rgba(251,246,236,.55))}
+.hero-neu .foto.rechts{display:none}
+@media (prefers-reduced-motion:reduce){.hero-neu .hv video{display:none}}
+.hero-neu .probe{display:inline-block;margin-top:2px;font-size:var(--step-small,.95rem);color:var(--sage);text-decoration:underline;text-underline-offset:3px}
+.hero-neu .probe:hover{color:var(--gold-d)}
 .hero-neu .foto{position:absolute;pointer-events:none;z-index:0;opacity:0;animation:foto-ein 1.6s var(--spring) .1s forwards}
 .hero-neu .foto img{display:block;width:100%;height:100%;object-fit:cover}
 .hero-neu .foto.links{left:0;top:10%;height:56%;aspect-ratio:158/440;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#000 55%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 80%,transparent 100%);mask-composite:intersect;transform-origin:0 100%;animation:foto-ein 1.6s var(--spring) .1s forwards,wiegen 9s ease-in-out 1.7s infinite alternate}
@@ -437,7 +446,7 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 @keyframes wiegen{from{transform:rotate(-.8deg) scale(1)}to{transform:rotate(1deg) scale(1.025)}}
 @keyframes gleiten{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-8px,6px,0) scale(1.03)}}
 @keyframes flackern{from{opacity:.45;transform:scale(.96)}to{opacity:.9;transform:scale(1.06)}}
-.hero-neu>*:not(.foto):not(.kerze){position:relative;z-index:1}
+.hero-neu>*:not(.foto):not(.kerze):not(.hv){position:relative;z-index:1}
 @media (max-width:560px){.hero-neu .foto.links{height:50%;top:12%}.hero-neu .foto.rechts{height:30%}}
 @media (prefers-reduced-motion:reduce){.hero-neu .foto,.hero-neu .kerze{animation:none;opacity:1}}
 .top .menu{display:none}
@@ -465,6 +474,22 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 @media (max-width:560px){.pill.gold{font-size:1.02rem;gap:8px;padding:0 14px 0 18px}.pill.gold .pfeil{margin-right:-6px}.hero-neu .k1{left:-1%}.hero-neu .k3{right:-1%}.pill{width:100%;max-width:340px;justify-content:center}.pill .pfeil{margin-right:-12px}.hero-neu .cta .reihe2{width:100%;flex-direction:column;align-items:center}}
 @media (prefers-reduced-motion:reduce){.hero-neu .k,.hero-neu .rv-n{animation:none;opacity:1;transform:translateY(var(--y,0)) rotate(var(--r,0))}.hero-neu .rv-n{transform:none}}
 .tarot-cover{margin:clamp(28px,5vw,64px) 0 clamp(16px,2.4vw,34px) clamp(8px,3vw,48px);width:clamp(150px,17vw,240px)}.tarot-cover img{display:block;width:100%;height:auto;border-radius:4px;transform:rotate(-5deg);box-shadow:0 14px 26px rgba(28,44,30,.38),0 4px 8px rgba(28,44,30,.26)}
+/* === Tageskarte im Hero: verdeckte Karten, antippen = umdrehen (26.11.) === */
+.hero-neu .hint{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,2.2vw,1.3rem);color:#2C5A44;margin:0 0 clamp(10px,1.6vw,16px);min-height:1.5em}
+.hero-neu button.k{border:0;padding:0;cursor:pointer;overflow:visible;background:transparent;box-shadow:none;-webkit-tap-highlight-color:transparent;font:inherit}
+.hero-neu button.k:focus-visible{outline:2px solid rgba(184,145,63,.7);outline-offset:3px;border-radius:9px}
+.hero-neu .k .fl{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s var(--spring);border-radius:5.4%}
+.hero-neu .k .fl>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:5.4%;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:transparent;box-shadow:0 22px 34px -14px rgba(70,50,20,.42),0 8px 16px -8px rgba(70,50,20,.28)}
+.hero-neu .k .fl .vorn{transform:rotateY(180deg)}
+.hero-neu .k .fl .rueck{filter:none}
+.hero-neu button.k:hover .fl,.hero-neu button.k:focus-visible .fl{transform:translateY(-9px)}
+.hero-neu button.k.um .fl{transform:rotateY(180deg)}
+.hero-neu button.k.um{z-index:3}
+.hero-neu .faecher.gezogen button.k:not(.um) .fl{opacity:.4;transition:opacity .6s,transform .9s var(--spring)}
+.hero-neu .k.sofort .fl{transition:none}
+@media (prefers-reduced-motion:reduce){.hero-neu .k .fl{transition:none}}
+#tk .lb-acts{display:flex;flex-wrap:wrap;gap:10px}
+
 /* === Kartenseiten (26.11.) === */
 .kp{padding:clamp(86px,12vh,120px) var(--m) clamp(40px,7vh,80px);background:radial-gradient(60% 45% at 8% 14%,rgba(255,226,170,.45),transparent 70%),var(--ground)}
 .kp .wrap{max-width:980px;margin:0 auto}
@@ -493,8 +518,9 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 .kp .raster span{font-size:.85rem;color:var(--soft)}
 .kp .note-kauf{margin:22px auto 0}
 @media (max-width:720px){.kp .zwei{grid-template-columns:1fr;justify-items:center}.kp .bild{max-width:300px}.kp .buch{grid-template-columns:1fr;justify-items:center;text-align:center}}
-.kp .bed-h{font-family:var(--serif);font-size:1.4rem;margin:24px 0 6px;color:#1F4130}.kp .bed{margin:0;font-size:1.08rem;line-height:1.6}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cartae", "item": "https://cartae.online/"}, {"@type": "ListItem", "position": 2, "name": "Tarot-Karten", "item": "https://cartae.online/tarot-karten/"}, {"@type": "ListItem", "position": 3, "name": "Das Gericht", "item": "https://cartae.online/tarot-karten/das-gericht/"}]}</script></head>
+.kp .bed-h{font-family:var(--serif);font-size:1.4rem;margin:24px 0 6px;color:#1F4130}.kp .bed{margin:0;font-size:1.08rem;line-height:1.6}.kp .sec{font-family:var(--serif);margin:34px 0 0;color:#1F4130}
+</style>
+<link rel="canonical" href="https://cartae.online/tarot-karten/das-gericht/"><link rel="alternate" hreflang="de" href="https://cartae.online/tarot-karten/das-gericht/"><link rel="alternate" hreflang="en" href="https://cartae.online/en/tarot-cards/judgement/"><link rel="alternate" hreflang="es" href="https://cartae.online/es/cartas-de-tarot/el-juicio/"><link rel="alternate" hreflang="it" href="https://cartae.online/it/carte-dei-tarocchi/il-giudizio/"><link rel="alternate" hreflang="fr" href="https://cartae.online/fr/cartes-de-tarot/le-jugement/"><link rel="alternate" hreflang="x-default" href="https://cartae.online/tarot-karten/das-gericht/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cartae", "item": "https://cartae.online/"}, {"@type": "ListItem", "position": 2, "name": "Tarot-Karten", "item": "https://cartae.online/tarot-karten/"}, {"@type": "ListItem", "position": 3, "name": "Das Gericht", "item": "https://cartae.online/tarot-karten/das-gericht/"}]}</script></head>
 <body>
 
 <header class="top">
@@ -518,10 +544,10 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
         <div class="acts"><a class="btn kauf" href="/api/probe?f=tarot-de&amp;u=buch">Leseprobe aus dem Buch</a><a class="btn alt" href="/Tarot/">Alle 78 Karten zum Ausdrucken</a></div>
       </div>
     </div>
-    <aside class="buch" aria-label="Das Tarot-Buch">
+    <aside class="buch" aria-label="Alle 78 Karten im Buch">
       <img src="/img/cover-tarot-de.jpg" alt="Buchcover: Der erste Schritt ins Tarot" width="720" height="1080" loading="lazy">
       <div><h2>Alle 78 Karten im Buch</h2>
-        <p>„Der erste Schritt ins Tarot“ erklärt jede Karte mit Bild, Licht und Schatten, Liebe, Beruf und Übung. 348 Seiten, als PDF sofort lesbar.</p>
+        <p>„Der erste Schritt ins Tarot“ erklärt jede Karte mit Bild, zwei Textseiten und einer Notizseite. 348 Seiten, als PDF sofort lesbar.</p>
         <div class="acts"><a class="btn kauf" href="/api/kaufen?p=tarot">Jetzt kaufen, 20 €</a><a class="btn alt" href="/api/probe?f=tarot-de&amp;u=buch">14 Seiten Leseprobe</a></div></div>
     </aside>
     <p class="note-kauf note-mitte">Du zahlst sicher über Stripe, der Download startet sofort danach. Als Kleinunternehmer nach § 19 UStG berechne ich keine Umsatzsteuer. Mit dem Beginn des Downloads erlischt dein Widerrufsrecht, dem stimmst du vor der Zahlung ausdrücklich zu. Mehr dazu in den <a href="/verkaufsbedingungen/">Verkaufsbedingungen</a> und der <a href="/widerruf/">Widerrufsbelehrung</a>.</p>
@@ -533,13 +559,13 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 <footer>
   <div class="mark" role="img" aria-label="Cartae"><span>C</span><span>A</span><span>R</span><span>T</span><span>A</span><span>E</span></div>
   <div class="cols">
-    <div><a href="/#karten" >Tageskarte</a></div>
-    <div><a href="/karten/">Lenormand-Karten</a><a href="/tarot-karten/">Tarot-Karten</a><a href="/lernen/">Lernen</a><a href="/#buch">Bücher</a></div>
+    <div><a href="/#karten">Tageskarte</a></div>
+    <div><a href="/#karten">Karten</a><a href="/karten/">Lenormand-Karten</a><a href="/tarot-karten/">Tarot-Karten</a><a href="/#buch">Bücher</a></div>
     <div><a href="/#decks">Decks</a><a href="mailto:info@driftware.online">Support</a></div>
     <div><a href="/datenschutz/">Datenschutz (App)</a><a href="/privacy.html">Datenschutz (Web)</a></div>
     <div><a href="/disclaimer/">Hinweis zu Karten</a><a href="/impressum.html">Impressum</a><a href="/verkaufsbedingungen/">Verkaufsbedingungen</a><a href="/widerruf/">Widerruf</a><p style="margin-top:.8em;color:#C4D0C8">Fragen: info@driftware.online</p></div>
   </div>
-  <div class="last"><span>© 2026 Driftware. Cartae ist ein Produkt von <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="/">Nach oben</a></div>
+  <div class="last"><span>© 2026 Driftware. Cartae ist ein Produkt von <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="/#top">Nach oben</a></div>
 </footer>
 
 <script>
