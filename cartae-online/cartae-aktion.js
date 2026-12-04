@@ -1,6 +1,6 @@
-/* Weihnachtsaktion: endet 23.12.2026 23:59:59 MEZ (22:59:59 UTC). Danach kehren alle Preise automatisch zurueck. */
+/* Weihnachtsaktion: endet 31.12.2026 23:59:59 MEZ (22:59:59 UTC). Danach kehren alle Preise automatisch zurueck. */
 (function(){
-  var ENDE=Date.UTC(2026,11,23,22,59,59);
+  var ENDE=Date.UTC(2026,11,31,22,59,59);
   function p2(n){return (n<10?'0':'')+n;}
   function tick(){
     var rest=ENDE-Date.now();
