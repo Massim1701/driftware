@@ -17,3 +17,17 @@
   }
   tick();
 })();
+
+(function(){
+  var START=new Date(2026,11,24,18,0,0).getTime();
+  function p2(n){return (n<10?'0':'')+n;}
+  function t(){
+    var els=document.querySelectorAll('.rn-count');if(!els.length)return;
+    var r=START-Date.now();
+    if(r<=0){[].forEach.call(els,function(e){e.parentNode.innerHTML='Die Rauhnächte haben begonnen. <b>Öffne deine Karte.</b>';});return;}
+    var d=Math.floor(r/864e5),h=Math.floor(r%864e5/36e5),m=Math.floor(r%36e5/6e4),s=Math.floor(r%6e4/1e3);
+    var x=(d>0?d+(d===1?' Tag ':' Tagen '):'')+p2(h)+':'+p2(m)+':'+p2(s);
+    [].forEach.call(els,function(e){e.textContent=x;});setTimeout(t,1000);
+  }
+  t();
+})();

@@ -12,7 +12,7 @@
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--sans);line-height:1.5}
 a{color:inherit}
-.aktion{position:sticky;z-index:40;top:0;min-height:40px;display:flex;align-items:center;justify-content:center;gap:10px 18px;flex-wrap:wrap;padding:6px 14px;background:linear-gradient(180deg,#7b1f2a,#5e1520);color:#fff;font-family:var(--serif);font-size:.98rem;line-height:1.25;text-align:center}
+.aktion{position:sticky;z-index:40;top:0;min-height:40px;display:flex;align-items:center;justify-content:center;gap:10px 18px;flex-wrap:wrap;padding:6px 14px;background:linear-gradient(180deg,#0e2260,#07123a);border-bottom:1px solid rgba(244,217,138,.55);color:#eaf0ff;font-family:var(--serif);font-size:.98rem;line-height:1.25;text-align:center}
 .aktion b,.aktion .aktion-zeit{color:#f4d98a}.aktion .aktion-zeit{font-variant-numeric:tabular-nums;font-weight:700}
 .aktion a{color:#1e1608;background:linear-gradient(180deg,#e6c36a,#c9a24f);padding:5px 14px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap}
 .aktion-aus .aktion,.aktion-aus .akt{display:none!important}
@@ -21,16 +21,28 @@ a{color:inherit}
 nav.t{display:flex;justify-content:space-between;align-items:center;padding:18px clamp(16px,3vw,40px);font-family:var(--serif)}
 nav.t a{text-decoration:none}footer{padding:30px clamp(16px,3vw,40px);font-size:.9rem;text-align:center}
 footer a{margin:0 .6em}
-body{background:radial-gradient(100% 70% at 50% 0%,#2a1630 0%,#150d1d 75%) fixed;color:#f1e7d3}
+body{background:radial-gradient(120% 90% at 50% 0%,#14307a 0%,#0a1a4d 38%,#050c2b 78%,#030820 100%) fixed;color:#e3ebff;position:relative;overflow-x:hidden}
+
+
+@keyframes fun{0%,100%{opacity:.35}50%{opacity:1}}@keyframes fun2{0%,100%{opacity:1}50%{opacity:.3}}
+.nachtfeld::before{content:"";position:fixed;left:0;top:0;width:2px;height:2px;border-radius:50%;background:transparent;box-shadow:91vw 49vh 0 1px #f4d98a,27vw 21vh 0 0 #f4d98a,85vw 87vh 0 0 #f4d98a,90vw 36vh 0 1px #fff6e2,56vw 59vh 0 1px #fff6e2,3vw 66vh 0 0 #fff,94vw 56vh 0 1px #bcd4ff,63vw 10vh 0 1px #bcd4ff,78vw 20vh 0 1px #bcd4ff,39vw 9vh 0 1px #bcd4ff,84vw 4vh 0 0 #bcd4ff,43vw 95vh 0 0 #bcd4ff,12vw 31vh 0 1px #f4d98a,62vw 36vh 0 0 #bcd4ff,25vw 11vh 0 1px #fff,100vw 19vh 0 1px #f4d98a,41vw 61vh 0 0 #f4d98a,60vw 64vh 0 0 #f4d98a,68vw 31vh 0 0 #f4d98a,33vw 40vh 0 1px #f4d98a,50vw 26vh 0 0 #fff,8vw 60vh 0 0 #bcd4ff,32vw 99vh 0 0 #fff,43vw 31vh 0 0 #fff6e2,7vw 57vh 0 1px #bcd4ff,56vw 57vh 0 0 #fff6e2,10vw 41vh 0 1px #fff,48vw 68vh 0 0 #fff,50vw 28vh 0 0 #bcd4ff,47vw 37vh 0 0 #bcd4ff,95vw 8vh 0 1px #fff6e2,33vw 69vh 0 0 #fff,51vw 80vh 0 0 #bcd4ff,34vw 57vh 0 0 #bcd4ff,40vw 92vh 0 0 #fff,2vw 61vh 0 0 #fff6e2,21vw 100vh 0 0 #f4d98a,67vw 83vh 0 1px #f4d98a,57vw 17vh 0 0 #fff6e2,14vw 10vh 0 0 #f4d98a,3vw 71vh 0 1px #fff,6vw 23vh 0 0 #bcd4ff,13vw 23vh 0 0 #f4d98a,99vw 64vh 0 0 #fff,66vw 90vh 0 0 #bcd4ff,87vw 83vh 0 0 #fff,82vw 48vh 0 0 #f4d98a,43vw 10vh 0 0 #f4d98a,23vw 16vh 0 0 #bcd4ff,36vw 29vh 0 1px #f4d98a,31vw 12vh 0 0 #f4d98a,34vw 59vh 0 0 #f4d98a,27vw 48vh 0 1px #fff,75vw 43vh 0 0 #f4d98a,5vw 22vh 0 0 #f4d98a,93vw 28vh 0 0 #f4d98a,35vw 39vh 0 0 #f4d98a,42vw 33vh 0 0 #bcd4ff,60vw 70vh 0 0 #fff6e2,30vw 44vh 0 1px #bcd4ff,28vw 46vh 0 0 #fff,42vw 9vh 0 0 #bcd4ff,56vw 57vh 0 0 #fff,60vw 72vh 0 0 #f4d98a,4vw 13vh 0 0 #fff6e2,98vw 99vh 0 0 #fff6e2,74vw 84vh 0 0 #f4d98a,90vw 97vh 0 1px #f4d98a,45vw 18vh 0 0 #f4d98a,66vw 32vh 0 1px #bcd4ff,20vw 35vh 0 1px #fff,36vw 20vh 0 0 #f4d98a,48vw 78vh 0 0 #fff6e2,30vw 61vh 0 0 #f4d98a,65vw 98vh 0 0 #fff,17vw 68vh 0 1px #f4d98a,76vw 44vh 0 0 #fff6e2,43vw 80vh 0 1px #f4d98a,84vw 77vh 0 0 #f4d98a,43vw 22vh 0 1px #fff,29vw 96vh 0 0 #fff,48vw 71vh 0 0 #fff,69vw 46vh 0 0 #f4d98a,60vw 94vh 0 1px #f4d98a,82vw 21vh 0 1px #fff6e2,35vw 86vh 0 0 #fff6e2,64vw 67vh 0 1px #f4d98a,94vw 57vh 0 1px #bcd4ff,73vw 24vh 0 0 #fff6e2,47vw 77vh 0 0 #fff6e2;animation:fun 3.6s ease-in-out infinite;animation-delay:0s;pointer-events:none}
+.nachtfeld::after{content:"";position:fixed;left:0;top:0;width:3px;height:3px;border-radius:50%;background:transparent;box-shadow:16vw 85vh 0 0 #bcd4ff,83vw 35vh 0 0 #f4d98a,82vw 15vh 0 0 #fff,79vw 37vh 0 1px #f4d98a,61vw 29vh 0 0 #bcd4ff,55vw 19vh 0 1px #f4d98a,92vw 66vh 0 0 #bcd4ff,14vw 92vh 0 0 #f4d98a,45vw 92vh 0 1px #fff,18vw 67vh 0 0 #bcd4ff,80vw 23vh 0 0 #bcd4ff,86vw 17vh 0 0 #fff6e2,26vw 12vh 0 0 #bcd4ff,18vw 76vh 0 0 #fff6e2,29vw 51vh 0 0 #f4d98a,78vw 63vh 0 0 #fff6e2,12vw 79vh 0 0 #fff,55vw 66vh 0 0 #fff6e2,36vw 46vh 0 1px #fff,50vw 49vh 0 0 #f4d98a,38vw 12vh 0 0 #fff6e2,96vw 18vh 0 0 #fff,80vw 4vh 0 0 #fff6e2,85vw 23vh 0 1px #bcd4ff,51vw 21vh 0 0 #fff6e2,73vw 99vh 0 1px #bcd4ff,15vw 82vh 0 0 #bcd4ff,96vw 32vh 0 1px #bcd4ff,84vw 42vh 0 0 #f4d98a,16vw 18vh 0 1px #f4d98a,53vw 49vh 0 0 #fff6e2,54vw 32vh 0 0 #fff6e2,39vw 50vh 0 0 #fff,14vw 35vh 0 0 #f4d98a,59vw 80vh 0 0 #f4d98a,98vw 81vh 0 1px #fff6e2,27vw 92vh 0 0 #bcd4ff,82vw 10vh 0 1px #f4d98a,12vw 71vh 0 1px #f4d98a,86vw 29vh 0 0 #bcd4ff,65vw 72vh 0 0 #f4d98a,80vw 56vh 0 0 #fff,37vw 86vh 0 1px #f4d98a,68vw 51vh 0 0 #fff6e2,85vw 41vh 0 0 #f4d98a,24vw 51vh 0 0 #f4d98a,36vw 14vh 0 0 #bcd4ff,60vw 32vh 0 0 #fff6e2,16vw 42vh 0 0 #fff,58vw 65vh 0 0 #fff,90vw 96vh 0 0 #f4d98a,71vw 18vh 0 0 #fff6e2,49vw 9vh 0 0 #fff,54vw 13vh 0 0 #f4d98a,76vw 3vh 0 0 #bcd4ff;animation:fun2 5.2s ease-in-out infinite;animation-delay:1.2s;pointer-events:none}
+@keyframes sternschn{0%{transform:translate(0,0) rotate(-28deg);opacity:0}6%{opacity:1}22%{transform:translate(-460px,260px) rotate(-28deg);opacity:0}100%{opacity:0}}
+.schn{position:absolute;top:8%;right:12%;width:140px;height:2px;background:linear-gradient(90deg,rgba(255,246,226,0),#fff6e2);border-radius:2px;opacity:0;animation:sternschn 9s ease-in 2s infinite;pointer-events:none}
+.schn.b{top:30%;right:40%;animation-delay:6.5s;animation-duration:12s}
+.mond{position:absolute;top:clamp(20px,6vh,60px);left:clamp(16px,8vw,120px);width:clamp(54px,8vw,110px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 32%,#fffdf0,#f1dd9a 60%,#cdb061);box-shadow:0 0 60px 18px rgba(244,217,138,.28),0 0 140px 50px rgba(120,150,255,.14);pointer-events:none}
+.mond::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 78% 40%,#0b1a45 0 52%,transparent 53%);}
+@media(prefers-reduced-motion:reduce){.nachtfeld::before,.nachtfeld::after,.schn{animation:none}}
+
 nav.t a{color:#f1e7d3}.brand{font-size:1.25rem;font-weight:600}
-.wrap{max-width:1100px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
+.wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
 .hero{text-align:center;padding:clamp(34px,7vh,70px) 0 clamp(22px,4vh,40px)}
 .ey{font-family:var(--serif);letter-spacing:.18em;text-transform:uppercase;font-size:.85rem;color:var(--gold)}
-h1{font-family:var(--serif);font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.03;margin:.3em auto .3em;max-width:16ch;color:#fff6e2;letter-spacing:-.02em}
+h1{font-family:var(--serif);font-size:clamp(3rem,10vw,8rem);line-height:.96;margin:.2em auto .25em;max-width:12ch;color:#fff8e6;letter-spacing:-.035em;text-shadow:0 0 50px rgba(150,180,255,.35)}
 .lead{max-width:40rem;margin:0 auto 1.3em;font-size:clamp(1.1rem,2.2vw,1.35rem);line-height:1.42;color:#e8dcc4}
 .hinweis{max-width:40rem;margin:1.2em auto 0;font-size:.9rem;color:#b9ab92}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin:30px 0 10px}
-.n{background:rgba(255,246,226,.06);border:1px solid rgba(230,195,106,.28);border-radius:16px;padding:18px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.n{background:rgba(120,150,255,.09);border:1px solid rgba(244,217,138,.3);border-radius:16px;padding:18px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .n .no{font-family:var(--serif);color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
 .n .dat{font-size:.9rem;color:#c9bca2;margin-bottom:12px}
 .n img{width:150px;height:auto;border-radius:6px;box-shadow:0 12px 28px rgba(0,0,0,.5)}
@@ -42,22 +54,25 @@ h1{font-family:var(--serif);font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.03;
 .n .mehr{font-size:.9rem;color:var(--gold)}
 .n .sperr{margin-top:12px;color:#c9bca2;font-size:.92rem}
 .n.heute{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 0 40px rgba(230,195,106,.25)}
-.kauf{margin:clamp(40px,7vh,70px) 0;padding:clamp(24px,4vw,46px);border-radius:20px;background:linear-gradient(160deg,#fff6e2,#f0dfb8);color:#2a1d08;text-align:center}
+.kauf{margin:clamp(40px,7vh,70px) 0;padding:clamp(24px,4vw,46px);border-radius:20px;background:linear-gradient(160deg,#fff6e2,#f0dfb8);position:relative;z-index:1;color:#2a1d08;text-align:center}
 .kauf h2{font-family:var(--serif);font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.1;margin:.1em auto .3em;max-width:20ch}
 .kauf p{max-width:38rem;margin:.5em auto;font-size:1.1rem}
 .kauf .pr{font-family:var(--serif);font-size:1.15rem;margin:1em 0 .4em}.kauf .pr b{font-size:2.2rem}.kauf s{color:#7a6a48}
 .kauf .klein{font-size:.85rem;color:#6a5a38}
 footer{color:#b9ab92}
 
+body>.mond{left:auto;right:5vw;top:96px}
 </style>
 </head>
 <body>
+<div class="nachtfeld" aria-hidden="true"></div><span class="mond" aria-hidden="true" style="position:absolute"></span><span class="schn"></span><span class="schn b"></span>
 <div class="aktion" role="region" aria-label="Weihnachtsangebot"><span><b>Weihnachtspreis:</b> Beide Bücher nur 25 € statt 35 €. Endet in <span class="aktion-zeit">…</span></span><a href="#buch">Jetzt sichern</a></div>
 <nav class="t"><a class="brand" href="/">Lenormand &amp; Tarot</a><a href="/#buch">Bücher</a></nav>
 <main class="wrap">
 <section class="hero">
-  <p class="ey">Rauhnächte 2026/27</p>
+  <p class="ey">Rauhnächte 2026/27 · Das Special</p>
   <h1>Zwölf Nächte. Zwölf Karten.</h1>
+  <p class="rnz" style="font-family:var(--serif);font-size:clamp(1.1rem,2.2vw,1.5rem);color:#f4d98a;margin:0 0 1em">Die erste Nacht beginnt in <b class="rn-count">…</b></p>
   <p class="lead">Zieh jetzt deine zwölf Karten für die Rauhnächte. Jede ist nur in ihrer eigenen Nacht sichtbar. Die erste öffnet sich am 24. Dezember um 18 Uhr.</p>
   <button class="btn" id="ziehen" type="button">Meine zwölf Karten ziehen</button>
   <p class="hinweis" id="gemerkt" hidden>Deine Karten sind gezogen und in diesem Browser gespeichert. Komm jede Nacht wieder.</p>
