@@ -32,6 +32,7 @@
 {"@type":"WebPage","@id":"https://driftware.online/sherwood/","url":"https://driftware.online/sherwood/","name":"Sherwood – Scanner und Bots erkennen, sperren, belegen","isPartOf":{"@id":"https://driftware.online/#org"},"about":{"@id":"https://driftware.online/sherwood/#app"},"inLanguage":"de"},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Driftware","item":"https://driftware.online/"},{"@type":"ListItem","position":2,"name":"Sherwood","item":"https://driftware.online/sherwood/"}]},
 {"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Schließt Sherwood Sicherheitslücken?","acceptedAnswer":{"@type":"Answer","text":"Nein. Sherwood überwacht die Website und gibt gezielte Hinweise auf Sicherheitslücken, zum Beispiel wenn ein Bot eine öffentlich abrufbare Datei findet, die nicht öffentlich sein sollte. Beheben muss der Betreiber das selbst."}},
 {"@type":"Question","name":"Brauche ich Cloudflare?","acceptedAnswer":{"@type":"Answer","text":"Nein. Sherwood legst du direkt auf deine Website. Es filtert, was dein Hoster durchlässt, und braucht dafür keinen Umzug und keinen Dienst davor."}},
 {"@type":"Question","name":"Muss ich Scanner beim Provider melden?","acceptedAnswer":{"@type":"Answer","text":"Nein. Meldungen sind optional und gehen nur nach deinem Klick und deiner Bestätigung raus. Erkennen, sperren und belegen funktionieren auch ohne eine einzige Meldung."}},
 {"@type":"Question","name":"Kann Sherwood echte Besucher sperren?","acceptedAnswer":{"@type":"Answer","text":"Die Sperre greift nur bei Köderpfaden, die normale Besucher nie aufrufen, etwa /.env oder /wp-login.php auf einer Seite ohne WordPress. Eine Fundprüfung unterscheidet echte Treffer von Fehlalarmen. Sherwood lässt sich jederzeit wieder von deiner Seite nehmen."}},
@@ -295,9 +296,14 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
         <p>Waren Kundendaten betroffen, musst du den Vorfall unter Umständen binnen kurzer Frist an die Datenschutzbehörde melden. Es drohen Bußgelder, Anwaltskosten und Schadenersatzforderungen von Betroffenen.</p>
       </article>
       <article class="card full rv">
+        <small>Was Sherwood leistet</small>
+        <h3>Wir überwachen und geben gezielt Hinweise. Schließen musst du die Lücke selbst.</h3>
+        <p>Sherwood beobachtet laufend, wer an deiner Website anklopft. Findet ein Bot etwas, das nicht öffentlich sein sollte, zum Beispiel ein Backup oder eine Datei mit Passwörtern, bekommst du in der Wochenmail einen gezielten Hinweis: Welche Datei, wie oft abgerufen und was du tun kannst. Die Lücke selbst schließt Sherwood nicht. Das machst du, dein Webdesigner oder dein Hoster. Wir sagen dir nur, wo du hinsehen musst.</p>
+      </article>
+      <article class="card full rv">
         <small>Am Ende zählt das Vertrauen</small>
         <h3>Ausfall, Aufräumen, verlorene Kunden.</h3>
-        <p>Dazu kommen Tage ohne Umsatz, die Kosten für Fachleute, die aufräumen, und Kunden, die nicht wiederkommen. Sherwood verhindert nicht jeden Angriff und ersetzt weder Updates noch gute Passwörter. Es erkennt aber früh, dass jemand deine Seite abtastet, und hält die Bots auf, bevor sie suchen können, was sie finden wollen.</p>
+        <p>Dazu kommen Tage ohne Umsatz, die Kosten für Fachleute, die aufräumen, und Kunden, die nicht wiederkommen. Sherwood verhindert nicht jeden Angriff und ersetzt weder Updates noch gute Passwörter. Es erkennt aber früh, dass jemand deine Seite abtastet, und weist die Bots ab, bevor sie suchen können, was sie finden wollen.</p>
       </article>
     </div>
   </div>
@@ -369,6 +375,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
       <p class="lede">Sherwood bleibt passiv und legal. Es verteidigt, es schlägt nicht zurück.</p>
     </div>
     <ul>
+      <li class="rv"><span><b>Keine Reparatur.</b> Sherwood überwacht und gibt gezielte Hinweise auf Sicherheitslücken. Schließen musst du sie selbst oder jemand, der deine Website betreut.</span></li>
       <li class="rv"><span><b>Keine Rückangriffe.</b> Keine Gegenscans, keine Fallen, keine Zip-Bomben.</span></li>
       <li class="rv"><span><b>Keine automatischen Meldungen.</b> Jede Meldung braucht deinen Klick.</span></li>
       <li class="rv"><span><b>Keine Versprechen über Provider.</b> Manche reagieren, manche nicht. Sicher sind die Sperre und der Beleg.</span></li>
@@ -381,6 +388,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   <div class="wrap">
     <h2 class="center" style="margin-left:auto;margin-right:auto">Häufige Fragen.</h2>
     <div class="faq">
+      <details><summary>Schließt Sherwood Sicherheitslücken?</summary><p>Nein. Sherwood überwacht deine Website und gibt gezielte Hinweise, zum Beispiel wenn ein Bot eine Datei findet, die öffentlich abrufbar ist und nicht sein sollte. Du siehst, welche Datei betroffen ist und was du tun kannst. Beheben musst du das selbst oder über deinen Webdesigner oder Hoster.</p></details>
       <details><summary>Brauche ich Cloudflare?</summary><p>Nein. Sherwood legst du direkt auf deine Website. Es filtert, was dein Hoster durchlässt, und braucht dafür keinen Umzug und keinen Dienst davor.</p></details>
       <details><summary>Muss ich Scanner beim Provider melden?</summary><p>Nein. Meldungen sind optional und gehen nur nach deinem Klick und deiner Bestätigung raus. Erkennen, sperren und belegen funktionieren auch ohne eine einzige Meldung.</p></details>
       <details><summary>Kann Sherwood echte Besucher sperren?</summary><p>Die Sperre greift nur bei Köderpfaden, die normale Besucher nie aufrufen, etwa <code>/.env</code> oder <code>/wp-login.php</code> auf einer Seite ohne WordPress. Eine Fundprüfung unterscheidet echte Treffer von Fehlalarmen. Sherwood lässt sich jederzeit wieder von deiner Seite nehmen.</p></details>
