@@ -470,12 +470,58 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 .price .kopf h2{font-weight:700;font-size:clamp(2.4rem,6vw,3.6rem);letter-spacing:-.01em}
 @media (max-width:560px){.pill.gold{font-size:1.02rem;gap:8px;padding:0 14px 0 18px}.pill.gold .pfeil{margin-right:-6px}.hero-neu .k1{left:-1%}.hero-neu .k3{right:-1%}.pill{width:100%;max-width:340px;justify-content:center}.pill .pfeil{margin-right:-12px}.hero-neu .cta .reihe2{width:100%;flex-direction:column;align-items:center}}
 @media (prefers-reduced-motion:reduce){.hero-neu .k,.hero-neu .rv-n{animation:none;opacity:1;transform:translateY(var(--y,0)) rotate(var(--r,0))}.hero-neu .rv-n{transform:none}}
-.tarot-cover{margin:clamp(28px,5vw,64px) 0 clamp(16px,2.4vw,34px) clamp(8px,3vw,48px);width:clamp(150px,17vw,240px)}.tarot-cover img{display:block;width:100%;height:auto;border-radius:4px;transform:rotate(-5deg);box-shadow:0 14px 26px rgba(28,44,30,.38),0 4px 8px rgba(28,44,30,.26)}</style>
+.tarot-cover{margin:clamp(28px,5vw,64px) 0 clamp(16px,2.4vw,34px) clamp(8px,3vw,48px);width:clamp(150px,17vw,240px)}.tarot-cover img{display:block;width:100%;height:auto;border-radius:4px;transform:rotate(-5deg);box-shadow:0 14px 26px rgba(28,44,30,.38),0 4px 8px rgba(28,44,30,.26)}/* Weihnachtsaktion */
+.aktion{position:fixed;z-index:40;top:0;left:0;right:0;min-height:40px;display:flex;align-items:center;justify-content:center;gap:10px 18px;flex-wrap:wrap;padding:6px 14px;background:linear-gradient(180deg,#0e2260,#07123a);color:#eaf0ff;font-family:var(--serif);font-size:.98rem;line-height:1.25;text-align:center;border-bottom:1px solid rgba(244,217,138,.55);box-shadow:0 4px 18px rgba(3,8,32,.45)}
+.aktion b{color:#f4d98a}.aktion a{color:#1e1608;background:linear-gradient(180deg,#e6c36a,#c9a24f);padding:5px 14px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap}
+.aktion a.rnlink{background:transparent;color:#f4d98a;border:1px solid rgba(244,217,138,.75);animation:rnpulse 2.4s ease-in-out infinite}@keyframes rnpulse{0%,100%{box-shadow:0 0 0 0 rgba(244,217,138,.5)}50%{box-shadow:0 0 0 7px rgba(244,217,138,0)}}
+.aktion .aktion-zeit{font-variant-numeric:tabular-nums;font-weight:700;color:#f4d98a}
+.aktion-aus .aktion,.aktion-aus .akt{display:none!important}
+body{padding-top:40px}.top{top:40px!important}
+@media(max-width:700px){.aktion{font-size:.82rem}body{padding-top:96px}.top{top:96px!important}}
+.alt-preis{display:block;color:#14307a;font-size:1rem;margin-top:6px;font-weight:600}.alt-preis s{color:#6b6b60}
+.paket-preis-alt{font-size:1.1rem;color:#6b6b60;text-align:center;margin:0}.paket-preis-alt s{text-decoration-thickness:2px}
+.nacht{scroll-margin-top:44px;position:relative;background:radial-gradient(120% 90% at 50% 0%,#14307a 0%,#0a1a4d 38%,#050c2b 78%,#030820 100%);overflow:hidden;isolation:isolate}
+.nacht>*{position:relative;z-index:1}
+.rn{margin:0;padding:clamp(44px,7vh,76px) var(--m) clamp(40px,6vh,64px);color:#eaf0ff;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.rn .rn-ey{font-family:var(--serif);letter-spacing:.26em;text-transform:uppercase;font-size:clamp(.85rem,1.6vw,1.1rem);color:#f4d98a;margin:0}
+.rn h2{font-family:var(--serif);font-size:clamp(2.4rem,6.4vw,5rem);line-height:1;margin:.15em auto .2em;max-width:15ch;color:#fff8e6;letter-spacing:-.035em;text-shadow:0 0 50px rgba(150,180,255,.35)}
+.rn h2 em{font-style:italic;color:#f4d98a;display:block;font-size:.6em;line-height:1.05;margin-top:.25em;letter-spacing:-.02em}
+.rn p.rn-t{max-width:44rem;margin:0 auto 1.2em;font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.4;color:#d5e0ff}
+.rn .rn-zeit{font-family:var(--serif);font-size:clamp(1.1rem,2.2vw,1.5rem);color:#f4d98a;margin:.2em 0 1.2em}.rn .rn-zeit b{font-variant-numeric:tabular-nums}
+.rn .rn-b{display:inline-flex;align-items:center;min-height:60px;padding:0 36px;border-radius:999px;background:linear-gradient(180deg,#f0d283,#c9a24f);color:#0c1330;font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:700;text-decoration:none;box-shadow:0 0 0 1px rgba(255,236,170,.6),0 18px 50px -8px rgba(240,210,131,.55),0 0 60px rgba(120,150,255,.25);transition:transform .25s}
+.rn .rn-b:hover{transform:translateY(-3px) scale(1.02)}
+.rn .rn-k{margin-top:1.4em;font-size:1rem;color:#aebfe8}.rn .rn-k a{color:#f4d98a}
+.rn-reihe{display:flex;justify-content:center;gap:clamp(6px,1vw,12px);margin:clamp(20px,3vh,32px) 0 clamp(26px,4vh,38px);flex-wrap:wrap;max-width:1100px}
+.rn-reihe a{position:relative;width:clamp(40px,5vw,62px);display:block;text-decoration:none;transition:transform .3s}
+.rn-reihe a:nth-child(odd){transform:translateY(8px)}.rn-reihe a:hover{transform:translateY(-8px) scale(1.07)}
+.rn-reihe img{width:100%;height:auto;border-radius:5px;box-shadow:0 0 22px rgba(244,217,138,.25),0 10px 22px rgba(0,0,0,.55);display:block}
+.rn-reihe span{position:absolute;left:0;right:0;bottom:-22px;font-family:var(--serif);font-size:.85rem;color:#f4d98a;text-align:center}
+@keyframes fun{0%,100%{opacity:.35}50%{opacity:1}}@keyframes fun2{0%,100%{opacity:1}50%{opacity:.3}}
+.nacht::before{content:"";position:absolute;left:0;top:0;width:2px;height:2px;border-radius:50%;background:transparent;box-shadow:91vw 49vh 0 1px #f4d98a,27vw 21vh 0 0 #f4d98a,85vw 87vh 0 0 #f4d98a,90vw 36vh 0 1px #fff6e2,56vw 59vh 0 1px #fff6e2,3vw 66vh 0 0 #fff,94vw 56vh 0 1px #bcd4ff,63vw 10vh 0 1px #bcd4ff,78vw 20vh 0 1px #bcd4ff,39vw 9vh 0 1px #bcd4ff,84vw 4vh 0 0 #bcd4ff,43vw 95vh 0 0 #bcd4ff,12vw 31vh 0 1px #f4d98a,62vw 36vh 0 0 #bcd4ff,25vw 11vh 0 1px #fff,100vw 19vh 0 1px #f4d98a,41vw 61vh 0 0 #f4d98a,60vw 64vh 0 0 #f4d98a,68vw 31vh 0 0 #f4d98a,33vw 40vh 0 1px #f4d98a,50vw 26vh 0 0 #fff,8vw 60vh 0 0 #bcd4ff,32vw 99vh 0 0 #fff,43vw 31vh 0 0 #fff6e2,7vw 57vh 0 1px #bcd4ff,56vw 57vh 0 0 #fff6e2,10vw 41vh 0 1px #fff,48vw 68vh 0 0 #fff,50vw 28vh 0 0 #bcd4ff,47vw 37vh 0 0 #bcd4ff,95vw 8vh 0 1px #fff6e2,33vw 69vh 0 0 #fff,51vw 80vh 0 0 #bcd4ff,34vw 57vh 0 0 #bcd4ff,40vw 92vh 0 0 #fff,2vw 61vh 0 0 #fff6e2,21vw 100vh 0 0 #f4d98a,67vw 83vh 0 1px #f4d98a,57vw 17vh 0 0 #fff6e2,14vw 10vh 0 0 #f4d98a,3vw 71vh 0 1px #fff,6vw 23vh 0 0 #bcd4ff,13vw 23vh 0 0 #f4d98a,99vw 64vh 0 0 #fff,66vw 90vh 0 0 #bcd4ff,87vw 83vh 0 0 #fff,82vw 48vh 0 0 #f4d98a,43vw 10vh 0 0 #f4d98a,23vw 16vh 0 0 #bcd4ff,36vw 29vh 0 1px #f4d98a,31vw 12vh 0 0 #f4d98a,34vw 59vh 0 0 #f4d98a,27vw 48vh 0 1px #fff,75vw 43vh 0 0 #f4d98a,5vw 22vh 0 0 #f4d98a,93vw 28vh 0 0 #f4d98a,35vw 39vh 0 0 #f4d98a,42vw 33vh 0 0 #bcd4ff,60vw 70vh 0 0 #fff6e2,30vw 44vh 0 1px #bcd4ff,28vw 46vh 0 0 #fff,42vw 9vh 0 0 #bcd4ff,56vw 57vh 0 0 #fff,60vw 72vh 0 0 #f4d98a,4vw 13vh 0 0 #fff6e2,98vw 99vh 0 0 #fff6e2,74vw 84vh 0 0 #f4d98a,90vw 97vh 0 1px #f4d98a,45vw 18vh 0 0 #f4d98a,66vw 32vh 0 1px #bcd4ff,20vw 35vh 0 1px #fff,36vw 20vh 0 0 #f4d98a,48vw 78vh 0 0 #fff6e2,30vw 61vh 0 0 #f4d98a,65vw 98vh 0 0 #fff,17vw 68vh 0 1px #f4d98a,76vw 44vh 0 0 #fff6e2,43vw 80vh 0 1px #f4d98a,84vw 77vh 0 0 #f4d98a,43vw 22vh 0 1px #fff,29vw 96vh 0 0 #fff,48vw 71vh 0 0 #fff,69vw 46vh 0 0 #f4d98a,60vw 94vh 0 1px #f4d98a,82vw 21vh 0 1px #fff6e2,35vw 86vh 0 0 #fff6e2,64vw 67vh 0 1px #f4d98a,94vw 57vh 0 1px #bcd4ff,73vw 24vh 0 0 #fff6e2,47vw 77vh 0 0 #fff6e2;animation:fun 3.6s ease-in-out infinite;animation-delay:0s;pointer-events:none}
+.nacht::after{content:"";position:absolute;left:0;top:0;width:3px;height:3px;border-radius:50%;background:transparent;box-shadow:16vw 85vh 0 0 #bcd4ff,83vw 35vh 0 0 #f4d98a,82vw 15vh 0 0 #fff,79vw 37vh 0 1px #f4d98a,61vw 29vh 0 0 #bcd4ff,55vw 19vh 0 1px #f4d98a,92vw 66vh 0 0 #bcd4ff,14vw 92vh 0 0 #f4d98a,45vw 92vh 0 1px #fff,18vw 67vh 0 0 #bcd4ff,80vw 23vh 0 0 #bcd4ff,86vw 17vh 0 0 #fff6e2,26vw 12vh 0 0 #bcd4ff,18vw 76vh 0 0 #fff6e2,29vw 51vh 0 0 #f4d98a,78vw 63vh 0 0 #fff6e2,12vw 79vh 0 0 #fff,55vw 66vh 0 0 #fff6e2,36vw 46vh 0 1px #fff,50vw 49vh 0 0 #f4d98a,38vw 12vh 0 0 #fff6e2,96vw 18vh 0 0 #fff,80vw 4vh 0 0 #fff6e2,85vw 23vh 0 1px #bcd4ff,51vw 21vh 0 0 #fff6e2,73vw 99vh 0 1px #bcd4ff,15vw 82vh 0 0 #bcd4ff,96vw 32vh 0 1px #bcd4ff,84vw 42vh 0 0 #f4d98a,16vw 18vh 0 1px #f4d98a,53vw 49vh 0 0 #fff6e2,54vw 32vh 0 0 #fff6e2,39vw 50vh 0 0 #fff,14vw 35vh 0 0 #f4d98a,59vw 80vh 0 0 #f4d98a,98vw 81vh 0 1px #fff6e2,27vw 92vh 0 0 #bcd4ff,82vw 10vh 0 1px #f4d98a,12vw 71vh 0 1px #f4d98a,86vw 29vh 0 0 #bcd4ff,65vw 72vh 0 0 #f4d98a,80vw 56vh 0 0 #fff,37vw 86vh 0 1px #f4d98a,68vw 51vh 0 0 #fff6e2,85vw 41vh 0 0 #f4d98a,24vw 51vh 0 0 #f4d98a,36vw 14vh 0 0 #bcd4ff,60vw 32vh 0 0 #fff6e2,16vw 42vh 0 0 #fff,58vw 65vh 0 0 #fff,90vw 96vh 0 0 #f4d98a,71vw 18vh 0 0 #fff6e2,49vw 9vh 0 0 #fff,54vw 13vh 0 0 #f4d98a,76vw 3vh 0 0 #bcd4ff;animation:fun2 5.2s ease-in-out infinite;animation-delay:1.2s;pointer-events:none}
+@keyframes sternschn{0%{transform:translate(0,0) rotate(-28deg);opacity:0}6%{opacity:1}22%{transform:translate(-460px,260px) rotate(-28deg);opacity:0}100%{opacity:0}}
+.schn{position:absolute;top:8%;right:12%;width:140px;height:2px;background:linear-gradient(90deg,rgba(255,246,226,0),#fff6e2);border-radius:2px;opacity:0;animation:sternschn 9s ease-in 2s infinite;pointer-events:none}
+.schn.b{top:30%;right:40%;animation-delay:6.5s;animation-duration:12s}
+.mond{position:absolute;top:clamp(20px,6vh,60px);left:clamp(16px,8vw,120px);width:clamp(54px,8vw,110px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 32%,#fffdf0,#f1dd9a 60%,#cdb061);box-shadow:0 0 60px 18px rgba(244,217,138,.28),0 0 140px 50px rgba(120,150,255,.14);pointer-events:none}
+.mond::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 78% 40%,#0b1a45 0 52%,transparent 53%);}
+@media(prefers-reduced-motion:reduce){.nacht::before,.nacht::after,.schn{animation:none}}
+.rn-spalten{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,40px);max-width:1040px;margin:clamp(18px,3vh,30px) auto 0;text-align:left}
+.rn-spalten>div{background:rgba(120,150,255,.09);border:1px solid rgba(244,217,138,.28);border-radius:16px;padding:clamp(18px,2.4vw,30px)}
+.rn-spalten h3{font-family:var(--serif);font-size:clamp(1.25rem,2.2vw,1.6rem);color:#fff8e6;margin:0 0 .6em}
+.rn-spalten ul,.rn-spalten ol{margin:0;padding-left:1.2em;font-size:clamp(1rem,1.5vw,1.12rem);line-height:1.5;color:#d5e0ff}.rn-spalten li{margin:.45em 0}.rn-spalten b{color:#fff8e6}
+.rn-tag{display:inline-block;font-family:var(--sans,sans-serif);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding:2px 10px;border-radius:99px;border:1px solid #f4d98a;color:#f4d98a;margin-right:8px;vertical-align:middle}.rn-tag.h{border-color:#bcd4ff;color:#bcd4ff}
+.rn-n{font-size:.92rem;color:#aebfe8;margin:.9em 0 0}
+@media(max-width:820px){.rn-spalten{grid-template-columns:1fr}}
+.pill.rnpill{background:linear-gradient(180deg,#14307a,#0a1a4d);color:#f4d98a;border:1px solid rgba(244,217,138,.6);margin-top:14px;box-shadow:0 10px 26px -8px rgba(10,26,77,.6)}.pill.rnpill:hover{filter:brightness(1.15)}
+.gift{margin:clamp(26px,5vh,48px) auto 0;max-width:1180px;padding:clamp(20px,3vw,34px) clamp(20px,3.4vw,48px);border-radius:14px;border:1px dashed rgba(176,141,74,.7);background:#fffaf0;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.gift h3{font-family:var(--serif);font-size:clamp(1.3rem,2.4vw,1.9rem)}.gift p{margin:.3em 0 0;max-width:46ch;color:var(--soft)}
+</style>
 </head>
 <body class="nojs">
+<div class="aktion" id="aktion" role="region"><span><b>Oferta hasta el 31.12.:</b> Los dos libros por solo 29,99 € en lugar de 35 €. Termina en <span class="aktion-zeit">…</span></span><a href="#libro">Conseguirlos</a><a class="rnlink" href="#rauhnaechte">✦ Nuevo: guía de las Rauhnächte ↓</a></div>
 <header class="top">
   <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none" stroke="#B8913F" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M21 5.5a11 11 0 1 0 5.5 18.3A9.5 9.5 0 0 1 21 5.5Z" fill="#E9CE8E" fill-opacity=".55"/><path d="M5 7l1.6 1.6M3.5 12h2.3M8 4v2.3"/></svg>Lenormand &amp; Tarot</a>
-  <nav id="hnav" aria-label="Menú principal"><a href="#libro">Libros</a><a href="#cartas">Cartas</a><a href="#baraja">Barajas</a><a href="/" hreflang="de" lang="de">Deutsch</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></nav><button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="hnav" aria-label="Menú"><i></i><i></i></button>
+  <nav id="hnav" aria-label="Menú principal"><a href="#rauhnaechte">Rauhnächte</a><a href="#libro">Libros</a><a href="#cartas">Cartas</a><a href="#baraja">Barajas</a><a href="/" hreflang="de" lang="de">Deutsch</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></nav><button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="hnav" aria-label="Menú"><i></i><i></i></button>
 </header>
 <main id="top">
 
@@ -501,6 +547,18 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
     </div>
     <a class="probe" href="/api/probe?f=lenormand-es&u=hero" target="_blank" rel="noopener">Leer una muestra gratis (PDF)</a>
   </div>
+</section>
+
+<section class="rn nacht" id="rauhnaechte" aria-labelledby="rn-h">
+  <span class="mond" aria-hidden="true"></span><span class="schn" aria-hidden="true"></span><span class="schn b" aria-hidden="true"></span>
+  <p class="rn-ey">Rauhnächte 2026/27 · Guía</p>
+  <h2 id="rn-h">Empiezan las Rauhnächte. <em>Así recorres las doce noches.</em></h2>
+  <p class="rn-zeit">La primera noche empieza en <b class="rn-count">…</b></p>
+  <div class="rn-spalten">
+    <div><h3><span class="rn-tag">Tradición</span> Lo que se hacía</h3><ul><li><b>No tender la ropa.</b> La Caza Salvaje, un cortejo de fantasmas, se enredaría en ella.</li><li><b>Sahumar.</b> Casa y establo se bendecían con humo.</li><li><b>Noches del tiempo.</b> Cada noche representaba un mes del año nuevo.</li><li><b>Calma.</b> Se evitaban las peleas y el trabajo duro.</li></ul><p class="rn-n">Doce noches entre Navidad y Reyes. Según la región, la cuenta empieza el 21, 24 o 25 de diciembre y acaba hacia el 6 de enero. Es una tradición de las regiones de habla alemana.</p></div>
+    <div><h3><span class="rn-tag h">Hoy</span> Así lo haces</h3><ol><li>Prepara un cuaderno, una frase por noche.</li><li>Cada tarde a partir de las 18:00: una vela, diez minutos de calma, el móvil lejos.</li><li>Tres preguntas: ¿Qué me ocupa? ¿Qué puede irse? ¿Qué me llevo?</li><li>Escribe una frase.</li><li>El 6 de enero lee las doce frases seguidas. ¿Qué se repite? Ese es tu tema del año.</li></ol><p class="rn-n">Es un ritual de hoy, no una regla antigua, y no es una predicción.</p></div>
+  </div>
+  <p class="rn-k">¿Quieres cartas para esto? <a href="#libro">Los dos libros por 29,99 €</a></p>
 </section>
 
 <section class="price" id="libro" aria-labelledby="price-h">
@@ -556,7 +614,7 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
       <p class="vertrauen"><span>Descarga inmediata</span><span>Pago seguro con Stripe</span><span>Muestras gratis</span></p>
     </div>
     <div class="paket-kauf">
-      <div class="paket-preis"><span class="n">35</span><span class="cur">€</span></div>
+      <p class="paket-preis-alt akt">en lugar de <s>35 €</s></p><div class="paket-preis"><span class="n" data-reg="35">29,99</span><span class="cur">€</span></div><p class="paket-preis-alt akt"><b>14 % menos, solo hasta el 31.12.</b></p>
       <a class="btn kauf" href="/api/kaufen?p=paket-es">Comprar los dos libros</a>
     </div>
   </div>
@@ -865,5 +923,6 @@ document.body.classList.remove('nojs');
   window.addEventListener('scroll',pruefen,{passive:true});window.addEventListener('resize',pruefen);pruefen();
 })();
 </script>
+<script src="/cartae-aktion.js"></script>
 </body>
 </html>
