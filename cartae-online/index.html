@@ -493,13 +493,14 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 /* Weihnachtsaktion */
 .aktion{position:fixed;z-index:40;top:0;left:0;right:0;min-height:40px;display:flex;align-items:center;justify-content:center;gap:10px 18px;flex-wrap:wrap;padding:6px 14px;background:linear-gradient(180deg,#0e2260,#07123a);color:#eaf0ff;font-family:var(--serif);font-size:.98rem;line-height:1.25;text-align:center;border-bottom:1px solid rgba(244,217,138,.55);box-shadow:0 4px 18px rgba(3,8,32,.45)}
 .aktion b{color:#f4d98a}.aktion a{color:#1e1608;background:linear-gradient(180deg,#e6c36a,#c9a24f);padding:5px 14px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap}
+.aktion a.rnlink{background:transparent;color:#f4d98a;border:1px solid rgba(244,217,138,.75);animation:rnpulse 2.4s ease-in-out infinite}@keyframes rnpulse{0%,100%{box-shadow:0 0 0 0 rgba(244,217,138,.5)}50%{box-shadow:0 0 0 7px rgba(244,217,138,0)}}
 .aktion .aktion-zeit{font-variant-numeric:tabular-nums;font-weight:700;color:#f4d98a}
 .aktion-aus .aktion,.aktion-aus .akt{display:none!important}
 body{padding-top:40px}.top{top:40px!important}
-@media(max-width:700px){.aktion{font-size:.86rem}body{padding-top:56px}.top{top:56px!important}}
+@media(max-width:700px){.aktion{font-size:.82rem}body{padding-top:96px}.top{top:96px!important}}
 .alt-preis{display:block;color:#14307a;font-size:1rem;margin-top:6px;font-weight:600}.alt-preis s{color:#6b6b60}
 .paket-preis-alt{font-size:1.1rem;color:#6b6b60;text-align:center;margin:0}.paket-preis-alt s{text-decoration-thickness:2px}
-.nacht{position:relative;background:radial-gradient(120% 90% at 50% 0%,#14307a 0%,#0a1a4d 38%,#050c2b 78%,#030820 100%);overflow:hidden;isolation:isolate}
+.nacht{scroll-margin-top:44px;position:relative;background:radial-gradient(120% 90% at 50% 0%,#14307a 0%,#0a1a4d 38%,#050c2b 78%,#030820 100%);overflow:hidden;isolation:isolate}
 .nacht>*{position:relative;z-index:1}
 .rn{margin:0;padding:clamp(44px,7vh,76px) var(--m) clamp(40px,6vh,64px);color:#eaf0ff;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .rn .rn-ey{font-family:var(--serif);letter-spacing:.26em;text-transform:uppercase;font-size:clamp(.85rem,1.6vw,1.1rem);color:#f4d98a;margin:0}
@@ -531,16 +532,17 @@ body{padding-top:40px}.top{top:40px!important}
 .rn-tag{display:inline-block;font-family:var(--sans,sans-serif);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding:2px 10px;border-radius:99px;border:1px solid #f4d98a;color:#f4d98a;margin-right:8px;vertical-align:middle}.rn-tag.h{border-color:#bcd4ff;color:#bcd4ff}
 .rn-n{font-size:.92rem;color:#aebfe8;margin:.9em 0 0}
 @media(max-width:820px){.rn-spalten{grid-template-columns:1fr}}
+.pill.rnpill{background:linear-gradient(180deg,#14307a,#0a1a4d);color:#f4d98a;border:1px solid rgba(244,217,138,.6);margin-top:14px;box-shadow:0 10px 26px -8px rgba(10,26,77,.6)}.pill.rnpill:hover{filter:brightness(1.15)}
 .gift{margin:clamp(26px,5vh,48px) auto 0;max-width:1180px;padding:clamp(20px,3vw,34px) clamp(20px,3.4vw,48px);border-radius:14px;border:1px dashed rgba(176,141,74,.7);background:#fffaf0;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
 .gift h3{font-family:var(--serif);font-size:clamp(1.3rem,2.4vw,1.9rem)}.gift p{margin:.3em 0 0;max-width:46ch;color:var(--soft)}
 </style>
 </head>
 <body class="nojs">
 
-<div class="aktion" id="aktion" role="region" aria-label="Weihnachtsangebot"><span><b>Weihnachtspreis:</b> Beide Bücher nur 25 € statt 35 €. Endet in <span class="aktion-zeit">…</span></span><a href="#buch">Jetzt sichern</a></div>
+<div class="aktion" id="aktion" role="region" aria-label="Weihnachtsangebot"><span><b>Weihnachtspreis:</b> Beide Bücher nur 25 € statt 35 €. Endet in <span class="aktion-zeit">…</span></span><a href="#buch">Jetzt sichern</a><a class="rnlink" href="#rauhnaechte">✦ Neu: Rauhnächte-Anleitung ↓</a></div>
 <header class="top">
   <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none" stroke="#B8913F" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M21 5.5a11 11 0 1 0 5.5 18.3A9.5 9.5 0 0 1 21 5.5Z" fill="#E9CE8E" fill-opacity=".55"/><path d="M5 7l1.6 1.6M3.5 12h2.3M8 4v2.3"/></svg>Lenormand &amp; Tarot</a>
-  <nav id="hnav" aria-label="Hauptmenü"><a href="#legung" data-hero-tk>Tageskarte</a><a href="/lernen/">Lernen</a><a href="/rauhnaechte/">Rauhnächte</a><a href="#buch">Bücher</a><a href="#karten">Karten</a><a href="#decks">Decks</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></nav><button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="hnav" aria-label="Menü"><i></i><i></i></button>
+  <nav id="hnav" aria-label="Hauptmenü"><a href="#legung" data-hero-tk>Tageskarte</a><a href="/lernen/">Lernen</a><a href="#rauhnaechte">Rauhnächte</a><a href="#buch">Bücher</a><a href="#karten">Karten</a><a href="#decks">Decks</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></nav><button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="hnav" aria-label="Menü"><i></i><i></i></button>
 </header>
 
 <main id="top">
