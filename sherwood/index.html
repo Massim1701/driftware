@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sherwood – Scanner und Bots erkennen, sperren, belegen</title>
-<meta name="description" content="Sherwood legst du auf deine Website. Es wehrt Scanner und Bots ab, die dein Hoster durchlässt, und schickt dir einmal pro Woche eine Mail mit dem Link zur privaten Übersicht. Ohne Cloudflare.">
+<title>Sherwood – Schutz vor Bots und Cyberkriminalität für kleine Websites</title>
+<meta name="description" content="Cyberkriminalität trifft auch kleine Websites. Sherwood wehrt Scanner und Bots ab, die dein Hoster durchlässt, und schickt dir einmal pro Woche eine Mail mit dem Stand. 3 € im Monat, ohne Cloudflare.">
 <link rel="canonical" href="https://driftware.online/sherwood/">
 <meta name="theme-color" content="#ffffff">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -78,7 +78,7 @@ a{color:inherit}
 .hero{position:relative;padding:clamp(72px,12vw,150px) 0 0;text-align:center;overflow:hidden}
 .hero::before{content:"";position:absolute;left:50%;top:-10%;width:1100px;height:720px;transform:translateX(-50%);display:none}
 .eyebrow{font-size:.9rem;font-weight:600;color:var(--acc);letter-spacing:.01em;margin:0 0 18px}
-h1{font-size:clamp(2.6rem,7.4vw,5.6rem);line-height:1.02;letter-spacing:-.045em;font-weight:600;margin:0 auto;max-width:15ch;text-wrap:balance}
+h1{font-size:clamp(2.4rem,6.6vw,5rem);line-height:1.04;letter-spacing:-.045em;font-weight:600;margin:0 auto;max-width:18ch;text-wrap:balance}
 h1 em{font-style:normal;color:var(--acc)}
 .sub{font-size:clamp(1.1rem,2.2vw,1.4rem);line-height:1.45;color:var(--mute);max-width:36em;margin:26px auto 0;text-wrap:balance}
 .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
@@ -197,6 +197,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   <div class="wrap">
     <a class="brand" href="/sherwood/" aria-label="Sherwood, Startseite"><i aria-hidden="true"></i>Sherwood</a>
     <ul>
+      <li><a href="#warum">Worum geht es</a></li>
       <li><a href="#funktionen">Funktionen</a></li>
       <li><a href="#ablauf">Ablauf</a></li>
       <li><a href="#grenzen">Grenzen</a></li>
@@ -210,8 +211,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 <section class="hero" style="padding-bottom:0">
   <div class="wrap">
-    <p class="eyebrow">Ein Produkt von Driftware</p>
-    <h1>Wer deine Seite abtastet, <em>wird bemerkt.</em></h1>
+    <p class="eyebrow">Schutz für kleine Websites · von Driftware</p>
+    <h1>Bots klopfen täglich an deine Website. <em>Sherwood wehrt sie ab.</em></h1>
     <p class="sub">Du legst Sherwood auf deine Website. Es wehrt ab, was dein Hoster durchwinkt, und du bekommst einmal pro Woche eine Mail mit dem Link zur versteckten Übersicht: Wer angeklopft hat und was Sherwood abgewehrt hat. Ohne Cloudflare.</p>
     <div class="cta">
       <a class="btn" href="https://sherwood.driftware.online/anmelden">30 Tage gratis testen</a>
@@ -229,6 +230,35 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
         <div class="row"><span class="t">09:05</span><span class="p">/backup.zip</span><span class="a">203.0.113.17</span><span class="chip">gesperrt</span></div>
         <div class="hash"><b>Fall 0412</b> · Hash <b>9c1e…77ab</b> ← Vorgänger <b>41d0…e2f6</b><br>Jeder Eintrag enthält den Fingerabdruck des vorigen. Nachträgliche Änderungen fallen auf.</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="warum" style="padding-top:clamp(56px,8vw,96px)">
+  <div class="wrap">
+    <h2>Cyberkriminalität trifft auch kleine Websites.</h2>
+    <p class="lede">Angreifer suchen nicht nach großen Namen. Sie lassen Programme jede Website im Netz absuchen, und kleine Seiten sind besonders beliebt, weil sie selten geschützt sind. Hier steht kurz erklärt, was dagegen hilft.</p>
+    <div class="bento">
+      <article class="card rv">
+        <small>Das Problem</small>
+        <h3>Deine Website wird ständig abgetastet.</h3>
+        <p>Rund um die Uhr probieren Programme bei jeder Website, ob sie versteckte Dateien finden: Passwörter, Datensicherungen, Zugänge zum Verwalten. Wer etwas findet, kann Daten stehlen, die Seite für Betrug missbrauchen oder sie lahmlegen. Du merkst nichts davon, bis etwas passiert.</p>
+      </article>
+      <article class="card rv">
+        <small>Was Sherwood tut</small>
+        <h3>Es legt unsichtbare Fallen aus.</h3>
+        <p>Sherwood kennt die Stellen, die diese Programme absuchen. Echte Besucher rufen sie nie auf. Wer es doch tut, ist ein Scanner. Sherwood weist ihn sofort ab und hält fest, wer es war und was er gesucht hat.</p>
+      </article>
+      <article class="card rv">
+        <small>Was du davon hast</small>
+        <h3>Ruhe und ein Nachweis.</h3>
+        <p>Einmal pro Woche bekommst du eine Mail: Wer hat angeklopft, was wurde abgewehrt. Du siehst, dass dein Schutz arbeitet, und hast den Beleg, falls du ihn brauchst, zum Beispiel für Kunden oder den Provider.</p>
+      </article>
+      <article class="card full rv">
+        <small>Ein Beispiel</small>
+        <h3>Ein Bot ruft <code>/.env</code> auf.</h3>
+        <p>In dieser Datei stehen bei vielen Websites Passwörter. Deine Seite hat sie nicht, trotzdem fragt der Bot danach, weil er es bei tausenden Seiten probiert. Sherwood antwortet mit „Zugriff verweigert", schreibt den Versuch auf und nimmt ihn in deine Wochenmail auf. Deine Besucher bemerken davon nichts.</p>
+      </article>
     </div>
   </div>
 </section>
