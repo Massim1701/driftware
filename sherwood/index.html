@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sherwood – Scanner und Bots erkennen, sperren, belegen</title>
+<meta name="description" content="Sherwood legst du auf deine Website. Es wehrt Scanner und Bots ab, die dein Hoster durchlässt, und schickt dir einmal pro Woche eine Mail mit dem Link zur privaten Übersicht. Ohne Cloudflare.">
+<link rel="canonical" href="https://driftware.online/sherwood/">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Driftware">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Sherwood – Scanner und Bots erkennen, sperren, belegen">
+<meta property="og:description" content="Wer deine Website abtastet, wird bemerkt. Erkennen, sperren, beweissicher festhalten. Melden ist optional.">
+<meta property="og:url" content="https://driftware.online/sherwood/">
+<meta property="og:image" content="https://driftware.online/sherwood/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sherwood: Scanner und Bots erkennen, sperren, belegen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sherwood – Scanner und Bots erkennen, sperren, belegen">
+<meta name="twitter:description" content="Wer deine Website abtastet, wird bemerkt. Erkennen, sperren, beweissicher festhalten.">
+<meta name="twitter:image" content="https://driftware.online/sherwood/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://driftware.online/#org","name":"Driftware","url":"https://driftware.online/","email":"info@driftware.online"},
+{"@type":"SoftwareApplication","@id":"https://driftware.online/sherwood/#app","name":"Sherwood","applicationCategory":"SecurityApplication","operatingSystem":"Web","description":"Sherwood wird auf die eigene Website gelegt, erkennt Scanner und Bots anhand von Köderpfaden, wehrt sie ab, hält jeden Fall mit einer SHA-256-Hashkette fest und schickt dem Inhaber einmal pro Woche eine Mail mit dem Link zu einer privaten Übersicht. Es braucht kein Cloudflare.","url":"https://driftware.online/sherwood/","offers":{"@type":"Offer","price":"3.00","priceCurrency":"EUR","description":"pro Website und Monat, 30 Tage gratis"},"publisher":{"@id":"https://driftware.online/#org"},"inLanguage":"de"},
+{"@type":"WebPage","@id":"https://driftware.online/sherwood/","url":"https://driftware.online/sherwood/","name":"Sherwood – Scanner und Bots erkennen, sperren, belegen","isPartOf":{"@id":"https://driftware.online/#org"},"about":{"@id":"https://driftware.online/sherwood/#app"},"inLanguage":"de"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Driftware","item":"https://driftware.online/"},{"@type":"ListItem","position":2,"name":"Sherwood","item":"https://driftware.online/sherwood/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Brauche ich Cloudflare?","acceptedAnswer":{"@type":"Answer","text":"Nein. Sherwood legst du direkt auf deine Website. Es filtert, was dein Hoster durchlässt, und braucht dafür keinen Umzug und keinen Dienst davor."}},
+{"@type":"Question","name":"Muss ich Scanner beim Provider melden?","acceptedAnswer":{"@type":"Answer","text":"Nein. Meldungen sind optional und gehen nur nach deinem Klick und deiner Bestätigung raus. Erkennen, sperren und belegen funktionieren auch ohne eine einzige Meldung."}},
+{"@type":"Question","name":"Kann Sherwood echte Besucher sperren?","acceptedAnswer":{"@type":"Answer","text":"Die Sperre greift nur bei Köderpfaden, die normale Besucher nie aufrufen, etwa /.env oder /wp-login.php auf einer Seite ohne WordPress. Eine Fundprüfung unterscheidet echte Treffer von Fehlalarmen. Sherwood lässt sich jederzeit wieder von deiner Seite nehmen."}},
+{"@type":"Question","name":"Was kostet Sherwood?","acceptedAnswer":{"@type":"Answer","text":"3 € im Monat pro Website, die ersten 30 Tage sind gratis. Du kannst jederzeit kündigen, es gibt keine Mindestlaufzeit."}},
+{"@type":"Question","name":"Welche Daten verarbeitet Sherwood?","acceptedAnswer":{"@type":"Answer","text":"IP-Adressen, aufgerufene Pfade und Zeitpunkte aus den Zugriffen auf deine Seite. Die Übersicht erreichst nur du über den Link in deiner Wochenmail. Für die Verarbeitung ist ein Vertrag zur Auftragsverarbeitung vorgesehen."}}
+]}
+]}
+</script>
+
+<style>
+:root{
+  --bg:#ffffff; --s1:#f5f5f7; --s2:#ffffff; --s3:#e8e8ed;
+  --ink:#1d1d1f; --mute:#6e6e73; --line:rgba(0,0,0,.1);
+  --acc:#0071e3; --acc-ink:#ffffff; --warn:#b25000;
+  --lt:#f5f5f7; --lt-ink:#1d1d1f; --lt-mute:#6e6e73;
+  --ease:cubic-bezier(.23,1,.32,1);
+  --font:system-ui,-apple-system,"SF Pro Display","SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --w:1120px; --pad:clamp(20px,5vw,40px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0}
+a{color:inherit}
+::selection{background:var(--acc);color:var(--acc-ink)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:var(--acc-ink);padding:10px 14px;border-radius:8px;z-index:20}
+.skip:focus{left:12px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+
+/* Navigation */
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:56px}
+.brand{font-weight:650;letter-spacing:-.02em;text-decoration:none;font-size:1.06rem;display:flex;align-items:center;gap:9px}
+.brand i{width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0 0 0 auto;padding:0;font-size:.88rem;color:var(--mute)}
+.nav ul a{text-decoration:none;transition:color .2s ease}
+.nav ul a:hover{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:600;font-size:.88rem;text-decoration:none;background:var(--acc);color:var(--acc-ink);padding:7px 16px;border-radius:99px;transition:transform .16s var(--ease),filter .2s ease}
+.pill:active,.btn:active{transform:scale(.97)}
+@media(max-width:720px){.nav ul{display:none}.pill{margin-left:auto}}
+
+/* Hero */
+.hero{position:relative;padding:clamp(72px,12vw,150px) 0 0;text-align:center;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:-10%;width:1100px;height:720px;transform:translateX(-50%);display:none}
+.eyebrow{font-size:.9rem;font-weight:600;color:var(--acc);letter-spacing:.01em;margin:0 0 18px}
+h1{font-size:clamp(2.6rem,7.4vw,5.6rem);line-height:1.02;letter-spacing:-.045em;font-weight:600;margin:0 auto;max-width:15ch;text-wrap:balance}
+h1 em{font-style:normal;color:var(--acc)}
+.sub{font-size:clamp(1.1rem,2.2vw,1.4rem);line-height:1.45;color:var(--mute);max-width:36em;margin:26px auto 0;text-wrap:balance}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.btn{display:inline-flex;align-items:center;font:inherit;font-weight:600;font-size:1.02rem;text-decoration:none;padding:14px 26px;border-radius:99px;background:var(--acc);color:var(--acc-ink);transition:transform .16s var(--ease),filter .2s ease}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+@media(hover:hover) and (pointer:fine){.btn:hover,.pill:hover{filter:brightness(1.08)}.btn.ghost:hover{background:rgba(0,0,0,.05);filter:none}}
+.fine{font-size:.85rem;color:var(--mute);margin:16px 0 0}
+
+/* Produkt-Fenster */
+.shot{position:relative;margin:clamp(56px,8vw,96px) auto 0;max-width:960px;border-radius:18px;background:#fff;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(0,0,0,.14);text-align:left;overflow:hidden}
+
+.bar{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.bar b{width:11px;height:11px;border-radius:50%;background:var(--s3)}
+.bar span{margin-left:12px;font-size:.8rem;color:var(--mute)}
+.bar em{margin-left:auto;font-style:normal;font-size:.74rem;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:2px 10px}
+.rows{padding:6px 18px 22px}
+.row{display:grid;grid-template-columns:76px 1.4fr 1fr 96px;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.row .t{font-family:var(--mono);color:var(--mute);font-size:.8rem}
+.row .p{font-family:var(--mono)}
+.row .a{color:var(--mute);font-family:var(--mono);font-size:.82rem}
+.chip{justify-self:end;font-size:.75rem;font-weight:600;padding:3px 11px;border-radius:99px;background:rgba(0,113,227,.1);color:var(--acc)}
+.chip.w{background:rgba(178,80,0,.1);color:var(--warn)}
+.hash{margin-top:18px;padding:14px 16px;border-radius:12px;background:var(--s1);font-family:var(--mono);font-size:.78rem;color:var(--mute);line-height:1.7;overflow-wrap:anywhere}
+.hash b{color:var(--acc);font-weight:500}
+@media(max-width:640px){.row{grid-template-columns:1fr auto;gap:4px 10px}.row .t,.row .a{grid-column:1}.row .chip{grid-column:2;grid-row:1/3}}
+.js .row{opacity:0;transform:translateY(8px);animation:in .6s var(--ease) forwards}
+.js .row:nth-child(1){animation-delay:.25s}.js .row:nth-child(2){animation-delay:.31s}.js .row:nth-child(3){animation-delay:.38s}.js .row:nth-child(4){animation-delay:.46s}.js .row:nth-child(5){animation-delay:.55s}
+@keyframes in{to{opacity:1;transform:none}}
+
+/* Abschnitte */
+section{padding:clamp(80px,12vw,150px) 0}
+h2{font-size:clamp(2rem,5vw,3.6rem);line-height:1.06;letter-spacing:-.04em;font-weight:700;margin:0;max-width:18ch;text-wrap:balance}
+.lede{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--mute);max-width:34em;margin:20px 0 0}
+.center{text-align:center}.center h2,.center .lede{margin-left:auto;margin-right:auto}
+
+/* Zahlen */
+.stats{padding:clamp(56px,8vw,96px) 0 clamp(60px,9vw,110px)}
+.stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.stats li{background:var(--s1);padding:clamp(24px,4vw,44px) 24px;text-align:center}
+.stats b{display:block;font-size:clamp(2.2rem,6vw,4rem);letter-spacing:-.05em;line-height:1;font-weight:700;font-variant-numeric:tabular-nums}
+.stats span{display:block;margin-top:10px;color:var(--mute);font-size:.92rem}
+.stats p{text-align:center;color:var(--mute);font-size:.85rem;margin:16px 0 0}
+@media(max-width:640px){.stats ul{grid-template-columns:1fr}}
+
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:clamp(40px,6vw,72px)}
+.card{grid-column:span 2;background:var(--s1);border-radius:24px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;min-height:260px;transition:transform .4s var(--ease),background .3s ease}
+.card.wide{grid-column:span 3}
+.card.big{grid-column:span 4}
+.card.full{grid-column:span 6;min-height:0}
+.card small{font-size:.8rem;font-weight:600;color:var(--acc);letter-spacing:.02em;margin-bottom:14px}
+.card h3{font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.15;letter-spacing:-.03em;margin:0 0 12px;font-weight:650;text-wrap:balance}
+.card p{margin:0;color:var(--mute);font-size:1rem}
+.card code,.lede code,.faq code{font-family:var(--mono);font-size:.86em;background:var(--s3);padding:2px 7px;border-radius:6px;color:var(--ink)}
+.card .vis{margin-top:auto;padding-top:24px;font-family:var(--mono);font-size:.82rem;color:var(--mute);line-height:1.9}
+.card .vis s{color:var(--warn);text-decoration:none}
+.card .vis i{font-style:normal;color:var(--acc)}
+@media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-3px);background:#fff;box-shadow:0 0 0 1px var(--line),0 18px 40px rgba(0,0,0,.08)}}
+@media(max-width:900px){.card,.card.wide,.card.big,.card.full{grid-column:span 6;min-height:0}}
+
+/* Ablauf (hell) */
+.light{background:var(--lt);color:var(--lt-ink)}
+.light .lede{color:var(--lt-mute)}
+.steps{list-style:none;counter-reset:s;margin:clamp(40px,6vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px)}
+.steps li{counter-increment:s;border-top:2px solid var(--lt-ink);padding-top:22px}
+.steps li::before{content:"0" counter(s);font-family:var(--mono);font-size:.85rem;color:var(--lt-mute)}
+.steps h3{font-size:1.5rem;letter-spacing:-.03em;margin:10px 0 10px;line-height:1.15}
+.steps p{margin:0;color:var(--lt-mute)}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* Grenzen */
+.limits{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.limits ul{list-style:none;margin:0;padding:0}
+.limits li{padding:18px 0;border-bottom:1px solid var(--line);display:flex;gap:14px}
+.limits li:first-child{border-top:1px solid var(--line)}
+.limits li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--acc);margin-top:.62em}
+.limits b{font-weight:600}
+.limits span{color:var(--mute)}
+@media(max-width:820px){.limits{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:760px;margin:clamp(40px,6vw,64px) auto 0}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;font-size:1.15rem;font-weight:600;letter-spacing:-.015em;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg) translate(-2px,-2px);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.faq p{margin:0 0 24px;color:var(--mute);max-width:60ch}
+
+/* Schluss */
+.final{text-align:center;padding-bottom:clamp(90px,12vw,150px)}
+.final h2{margin:0 auto}
+.final .lede{margin:20px auto 0}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute);font-size:.85rem}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+footer nav{display:flex;gap:10px 22px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+
+/* Einblenden */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.on{opacity:1;transform:none}
+.js .bento .rv:nth-child(2){transition-delay:.05s}.js .bento .rv:nth-child(3){transition-delay:.1s}.js .bento .rv:nth-child(4){transition-delay:.05s}.js .bento .rv:nth-child(5){transition-delay:.1s}.js .bento .rv:nth-child(6){transition-delay:.15s}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv,.js .row{opacity:1;transform:none;animation:none;transition:none}
+  .card,.btn,.pill{transition:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<a class="skip" href="#main">Zum Inhalt</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/sherwood/" aria-label="Sherwood, Startseite"><i aria-hidden="true"></i>Sherwood</a>
+    <ul>
+      <li><a href="#funktionen">Funktionen</a></li>
+      <li><a href="#ablauf">Ablauf</a></li>
+      <li><a href="#grenzen">Grenzen</a></li>
+      <li><a href="#fragen">Fragen</a></li>
+    </ul>
+    <a class="pill" href="https://sherwood.driftware.online/anmelden">Anmelden</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <p class="eyebrow">Ein Produkt von Driftware</p>
+    <h1>Wer deine Seite abtastet, <em>wird bemerkt.</em></h1>
+    <p class="sub">Du legst Sherwood auf deine Website. Es wehrt ab, was dein Hoster durchwinkt, und du bekommst einmal pro Woche eine Mail mit dem Link zur versteckten Übersicht: Wer angeklopft hat und was Sherwood abgewehrt hat. Ohne Cloudflare.</p>
+    <div class="cta">
+      <a class="btn" href="https://sherwood.driftware.online/anmelden">30 Tage gratis testen</a>
+      <a class="btn ghost" href="#ablauf">So funktioniert es</a>
+    </div>
+    <p class="fine">Danach 3 € im Monat pro Website. Jederzeit kündbar.</p>
+
+    <div class="shot" role="img" aria-label="Beispielansicht von Sherwood mit fünf erkannten Zugriffen auf Köderpfade, jeweils mit Adresse und Status">
+      <div class="bar"><b></b><b></b><b></b><span>Sherwood · Diese Woche</span><em>Beispieldaten</em></div>
+      <div class="rows">
+        <div class="row"><span class="t">03:12</span><span class="p">/.env</span><span class="a">198.51.100.23</span><span class="chip">gesperrt</span></div>
+        <div class="row"><span class="t">03:12</span><span class="p">/wp-login.php</span><span class="a">198.51.100.23</span><span class="chip">gesperrt</span></div>
+        <div class="row"><span class="t">04:47</span><span class="p">/.git/config</span><span class="a">203.0.113.88</span><span class="chip">gesperrt</span></div>
+        <div class="row"><span class="t">06:30</span><span class="p">/phpmyadmin/</span><span class="a">192.0.2.140</span><span class="chip w">prüfen</span></div>
+        <div class="row"><span class="t">09:05</span><span class="p">/backup.zip</span><span class="a">203.0.113.17</span><span class="chip">gesperrt</span></div>
+        <div class="hash"><b>Fall 0412</b> · Hash <b>9c1e…77ab</b> ← Vorgänger <b>41d0…e2f6</b><br>Jeder Eintrag enthält den Fingerabdruck des vorigen. Nachträgliche Änderungen fallen auf.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Erste Auswertung">
+  <div class="wrap">
+    <ul>
+      <li><b>5.200</b><span>Zugriffe geprüft</span></li>
+      <li><b>114</b><span>Adressen aufgefallen</span></li>
+      <li><b>12</b><span>Fälle gesichert</span></li>
+    </ul>
+    <p>Erste Auswertung auf den vier eigenen Seiten von Driftware, die Zahlen stammen aus der Testphase.</p>
+  </div>
+</section>
+
+<section id="funktionen" style="padding-top:0">
+  <div class="wrap">
+    <h2>Fünf Dinge, ein ruhiges Gefühl.</h2>
+    <p class="lede">Sherwood arbeitet im Hintergrund. Du schaust hinein, wenn du willst, und entscheidest, was passiert.</p>
+
+    <div class="bento">
+      <article class="card big rv">
+        <small>Erkennen</small>
+        <h3>Köder statt Raten.</h3>
+        <p>Scanner fragen nach Dateien, die auf deiner Seite nicht existieren: <code>/.env</code>, <code>/.git/config</code>, <code>/wp-login.php</code>. Normale Besucher tun das nie. Genau daran erkennt Sherwood sie, egal bei welchem Hoster du bist.</p>
+        <div class="vis"><s>GET /.env</s> → Köderpfad · <i>erkannt</i><br><s>GET /.git/config</s> → Köderpfad · <i>erkannt</i></div>
+      </article>
+      <article class="card rv">
+        <small>Sperren</small>
+        <h3>Abgewehrt, bevor es etwas findet.</h3>
+        <p>Wer einen Köderpfad aufruft, bekommt sofort ein 403. Der Rest deiner Seite bleibt unberührt.</p>
+      </article>
+      <article class="card wide rv">
+        <small>Belegen</small>
+        <h3>Jeder Fall mit Fingerabdruck.</h3>
+        <p>Die Einträge sind per SHA-256-Hashkette verbunden. Wer später etwas ändert, bricht die Kette und es fällt auf.</p>
+      </article>
+      <article class="card wide rv">
+        <small>Einmal pro Woche</small>
+        <h3>Eine Mail, ein Link, alles drin.</h3>
+        <p>Du bekommst Post mit dem Link zu deiner versteckten Übersicht. Dort siehst du, wer angeklopft hat, welche Angriffe es waren und was Sherwood abgewehrt hat. Sonst hörst du nichts von ihm.</p>
+      </article>
+      <article class="card full rv">
+        <small>Melden, wenn du willst</small>
+        <h3>Optional und mit deiner Bestätigung.</h3>
+        <p>Sherwood findet die Abuse-Adresse des Providers über RDAP und bereitet die Meldung vor. Sie geht nur nach deinem Klick und deiner Bestätigung raus, nie automatisch. Eine Sperrfrist von 14 Tagen verhindert Doppelmeldungen, eine Kopie landet bei dir.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="ablauf" class="light">
+  <div class="wrap">
+    <h2>Einbauen. Vergessen. Einmal pro Woche lesen.</h2>
+    <p class="lede">Ohne Cloudflare, ohne Umzug, bei jedem Hoster.</p>
+    <ol class="steps">
+      <li class="rv"><h3>Auf deine Seite legen</h3><p>Du bindest Sherwood mit wenigen Zeilen in deine Website ein. Fertig, es läuft im Hintergrund.</p></li>
+      <li class="rv"><h3>Sherwood wehrt ab</h3><p>Zugriffe auf Köderpfade werden erkannt, abgewiesen und als Fall festgehalten.</p></li>
+      <li class="rv"><h3>Du bekommst Post</h3><p>Einmal pro Woche kommt eine Mail mit dem Link zur Übersicht. Melden oder ignorieren entscheidest du dort, ohne dein Zutun passiert nichts.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="grenzen">
+  <div class="wrap limits">
+    <div>
+      <h2>Was Sherwood bewusst nicht tut.</h2>
+      <p class="lede">Sherwood bleibt passiv und legal. Es verteidigt, es schlägt nicht zurück.</p>
+    </div>
+    <ul>
+      <li class="rv"><span><b>Keine Rückangriffe.</b> Keine Gegenscans, keine Fallen, keine Zip-Bomben.</span></li>
+      <li class="rv"><span><b>Keine automatischen Meldungen.</b> Jede Meldung braucht deinen Klick.</span></li>
+      <li class="rv"><span><b>Keine Versprechen über Provider.</b> Manche reagieren, manche nicht. Sicher sind die Sperre und der Beleg.</span></li>
+      <li class="rv"><span><b>Kein Datenhandel.</b> Die Protokolldaten gehören dir und dienen nur diesem Zweck.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="fragen" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="center" style="margin-left:auto;margin-right:auto">Häufige Fragen.</h2>
+    <div class="faq">
+      <details><summary>Brauche ich Cloudflare?</summary><p>Nein. Sherwood legst du direkt auf deine Website. Es filtert, was dein Hoster durchlässt, und braucht dafür keinen Umzug und keinen Dienst davor.</p></details>
+      <details><summary>Muss ich Scanner beim Provider melden?</summary><p>Nein. Meldungen sind optional und gehen nur nach deinem Klick und deiner Bestätigung raus. Erkennen, sperren und belegen funktionieren auch ohne eine einzige Meldung.</p></details>
+      <details><summary>Kann Sherwood echte Besucher sperren?</summary><p>Die Sperre greift nur bei Köderpfaden, die normale Besucher nie aufrufen, etwa <code>/.env</code> oder <code>/wp-login.php</code> auf einer Seite ohne WordPress. Eine Fundprüfung unterscheidet echte Treffer von Fehlalarmen. Sherwood lässt sich jederzeit wieder von deiner Seite nehmen.</p></details>
+      <details><summary>Was kostet Sherwood?</summary><p>3 € im Monat pro Website, die ersten 30 Tage sind gratis. Du kannst jederzeit kündigen, es gibt keine Mindestlaufzeit.</p></details>
+      <details><summary>Welche Daten verarbeitet Sherwood?</summary><p>IP-Adressen, aufgerufene Pfade und Zeitpunkte aus den Zugriffen auf deine Seite. Die Übersicht erreichst nur du über den Link in deiner Wochenmail. Für die Verarbeitung ist ein Vertrag zur Auftragsverarbeitung vorgesehen.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="preis" class="final" style="padding-top:0">
+  <div class="wrap">
+    <h2>3 € im Monat. Pro Website.</h2>
+    <p class="lede center">Die ersten 30 Tage sind gratis. Danach 3 € im Monat, jederzeit kündbar, ohne Mindestlaufzeit. Einrichten dauert fünf Minuten.</p>
+    <div class="cta">
+      <a class="btn" href="https://sherwood.driftware.online/anmelden">30 Tage gratis testen</a>
+    </div>
+    <p class="fine">Bezahlung über Stripe. Mit der Anmeldung schließt du den <a href="/sherwood/avv/">Vertrag zur Auftragsverarbeitung</a> ab. <a href="/sherwood/datenschutz/">Datenschutz bei Sherwood</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Driftware</span>
+    <nav aria-label="Rechtliches"><a href="/">Driftware</a><a href="/impressum.html">Impressum</a><a href="/privacy.html">Datenschutz</a><a href="/sherwood/datenschutz/">Datenschutz Sherwood</a><a href="/sherwood/avv/">Auftragsverarbeitung</a><a href="/terms.html">Nutzungsbedingungen</a></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
