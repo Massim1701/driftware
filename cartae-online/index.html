@@ -489,13 +489,33 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 .hero-neu .k.sofort .fl{transition:none}
 @media (prefers-reduced-motion:reduce){.hero-neu .k .fl{transition:none}}
 #tk .lb-acts{display:flex;flex-wrap:wrap;gap:10px}
+
+/* Weihnachtsaktion */
+.aktion{position:fixed;z-index:40;top:0;left:0;right:0;min-height:40px;display:flex;align-items:center;justify-content:center;gap:10px 18px;flex-wrap:wrap;padding:6px 14px;background:linear-gradient(180deg,#7b1f2a,#5e1520);color:#fff;font-family:var(--serif);font-size:.98rem;line-height:1.25;text-align:center;box-shadow:0 4px 18px rgba(60,10,16,.35)}
+.aktion b{color:#f4d98a}.aktion a{color:#1e1608;background:linear-gradient(180deg,#e6c36a,#c9a24f);padding:5px 14px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap}
+.aktion .aktion-zeit{font-variant-numeric:tabular-nums;font-weight:700;color:#f4d98a}
+.aktion-aus .aktion,.aktion-aus .akt{display:none!important}
+body{padding-top:40px}.top{top:40px!important}
+@media(max-width:700px){.aktion{font-size:.86rem}body{padding-top:56px}.top{top:56px!important}}
+.alt-preis{display:block;color:#8a1f2b;font-size:1rem;margin-top:6px}.alt-preis s{color:#6b6b60}
+.paket-preis-alt{font-size:1.1rem;color:#6b6b60;text-align:center;margin:0}.paket-preis-alt s{text-decoration-thickness:2px}
+.rn{position:relative;margin:0;padding:clamp(54px,9vh,100px) var(--m);background:radial-gradient(90% 120% at 50% 0%,#2a1630 0%,#150d1d 70%);color:#f1e7d3;text-align:center;overflow:hidden}
+.rn::before{content:"";position:absolute;inset:0;background:radial-gradient(2px 2px at 12% 20%,#f4d98a,transparent),radial-gradient(2px 2px at 78% 30%,#f4d98a,transparent),radial-gradient(1.5px 1.5px at 40% 70%,#fff,transparent),radial-gradient(2px 2px at 90% 80%,#f4d98a,transparent),radial-gradient(1.5px 1.5px at 22% 85%,#fff,transparent);opacity:.7;pointer-events:none}
+.rn>*{position:relative}.rn .rn-ey{font-family:var(--serif);letter-spacing:.18em;text-transform:uppercase;font-size:.85rem;color:#e6c36a}
+.rn h2{font-family:var(--serif);font-size:clamp(2rem,5vw,3.6rem);line-height:1.05;margin:.35em auto .3em;max-width:18ch;color:#fff6e2}
+.rn p.rn-t{max-width:40rem;margin:0 auto 1.4em;font-size:var(--step-lead);line-height:1.4;color:#e8dcc4}
+.rn .rn-b{display:inline-flex;align-items:center;min-height:60px;padding:0 32px;border-radius:999px;background:linear-gradient(180deg,#e6c36a,#c19a45);color:#1e1608;font-family:var(--serif);font-size:1.25rem;font-weight:600;text-decoration:none;box-shadow:0 14px 34px -10px rgba(230,195,106,.55)}
+.rn .rn-k{margin-top:1.1em;font-size:.95rem;color:#c9bca2}.rn .rn-k a{color:#f4d98a}
+.gift{margin:clamp(26px,5vh,48px) auto 0;max-width:1180px;padding:clamp(20px,3vw,34px) clamp(20px,3.4vw,48px);border-radius:14px;border:1px dashed rgba(176,141,74,.7);background:#fffaf0;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.gift h3{font-family:var(--serif);font-size:clamp(1.3rem,2.4vw,1.9rem)}.gift p{margin:.3em 0 0;max-width:46ch;color:var(--soft)}
 </style>
 </head>
 <body class="nojs">
 
+<div class="aktion" id="aktion" role="region" aria-label="Weihnachtsangebot"><span><b>Weihnachtspreis:</b> Beide Bücher nur 25 € statt 35 €. Endet in <span class="aktion-zeit">…</span></span><a href="#buch">Jetzt sichern</a></div>
 <header class="top">
   <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none" stroke="#B8913F" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M21 5.5a11 11 0 1 0 5.5 18.3A9.5 9.5 0 0 1 21 5.5Z" fill="#E9CE8E" fill-opacity=".55"/><path d="M5 7l1.6 1.6M3.5 12h2.3M8 4v2.3"/></svg>Lenormand &amp; Tarot</a>
-  <nav id="hnav" aria-label="Hauptmenü"><a href="#legung" data-hero-tk>Tageskarte</a><a href="/lernen/">Lernen</a><a href="#buch">Bücher</a><a href="#karten">Karten</a><a href="#decks">Decks</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></nav><button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="hnav" aria-label="Menü"><i></i><i></i></button>
+  <nav id="hnav" aria-label="Hauptmenü"><a href="#legung" data-hero-tk>Tageskarte</a><a href="/lernen/">Lernen</a><a href="/rauhnaechte/">Rauhnächte</a><a href="#buch">Bücher</a><a href="#karten">Karten</a><a href="#decks">Decks</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></nav><button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="hnav" aria-label="Menü"><i></i><i></i></button>
 </header>
 
 <main id="top">
@@ -525,10 +545,18 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
   </div>
 </section>
 
+<section class="rn" id="rauhnaechte" aria-labelledby="rn-h">
+  <p class="rn-ey">Die Rauhnächte beginnen am 24. Dezember</p>
+  <h2 id="rn-h">Zwölf Nächte. Zwölf Karten. Eine ist heute Nacht für dich.</h2>
+  <p class="rn-t">Zwischen den Jahren wird es still. Viele nutzen diese Tage, um zu fragen, was kommt. Ziehe jetzt deine zwölf Karten. Jede öffnet sich in ihrer Nacht, und keine verrät vorher, was sie sagt.</p>
+  <a class="rn-b" href="/rauhnaechte/">Meine zwölf Karten ziehen, gratis</a>
+  <p class="rn-k">Zu jeder Nacht die Deutung. <a href="#buch">Das ganze Wissen dazu im Buch</a>, jetzt zum Weihnachtspreis.</p>
+</section>
+
 <section class="price" id="buch" aria-labelledby="price-h">
   <div class="kopf rv">
     <h2 id="price-h">Die Bücher</h2>
-    <p class="txt">Lenormand und Tarot, jeweils als PDF und sofort lesbar. Die Karten dazu sind gratis.</p>
+    <p class="txt">Lenormand und Tarot, jeweils als PDF und sofort lesbar. <b>Bis zum 23.12. zum Weihnachtspreis</b>, danach gilt wieder der normale Preis. Die Karten dazu sind gratis.</p>
   </div>
 
   <div class="buecher">
@@ -537,13 +565,13 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
         <p class="eyebrow-b">Lenormand</p>
         <h3 class="titel-b">36 Schlüssel zum Unsichtbaren</h3>
         <div class="fig">
-          <span class="n">15</span><span class="cur">€</span><span class="per">als PDF</span>
+          <span class="n" data-reg="15">12</span><span class="cur">€</span><span class="per">als PDF<span class="alt-preis akt">statt <s>15 €</s>, nur bis 23.12.</span></span>
           <div class="cover card" style="background:none;border-radius:6px"><span class="siegel" aria-hidden="true"><b>144</b>Seiten</span><img src="/img/cover-lenormand.jpg" alt="Buchcover: 36 Schlüssel zum Unsichtbaren, Lenormand" width="720" height="1152"></div>
         </div>
         <ul class="vorteile"><li><b>Alle 36 Karten</b> im Kartenlexikon, mit Liebe, Beruf und Kombinationen</li><li><b>Legungen</b> von der Tageskarte bis zur Großen Tafel</li><li><b>30-Tage-Plan</b>, Beispiel-Deutungen, häufige Fehler</li><li><b>Vorher prüfen:</b> 14 Seiten Leseprobe kostenlos</li></ul>
         
         <div class="acts">
-          <a class="btn kauf" href="/api/kaufen?p=lenormand">Jetzt kaufen, 15 €</a>
+          <a class="btn kauf" href="/api/kaufen?p=lenormand" data-reg="Jetzt kaufen, 15 €">Jetzt kaufen, 12 €</a>
           <a class="btn alt" href="/api/probe?f=lenormand-de&u=buch" target="_blank" rel="noopener">Leseprobe</a>
         </div>
         <p class="klein"><a href="https://www.amazon.de/dp/B0HQ1GQFWC" target="_blank" rel="noopener">Auch gedruckt bei Amazon</a></p>
@@ -555,13 +583,13 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
         <p class="eyebrow-b">Tarot</p>
         <h3 class="titel-b">Der erste Schritt ins Tarot</h3>
         <div class="fig">
-          <span class="n">20</span><span class="cur">€</span><span class="per">als PDF</span>
+          <span class="n" data-reg="20">15</span><span class="cur">€</span><span class="per">als PDF<span class="alt-preis akt">statt <s>20 €</s>, nur bis 23.12.</span></span>
           <div class="cover card" style="background:none;border-radius:6px"><span class="siegel" aria-hidden="true"><b>348</b>Seiten</span><img src="/img/cover-tarot-de.jpg" alt="Buchcover: Der erste Schritt ins Tarot" width="720" height="1080"></div>
         </div>
         <ul class="vorteile"><li><b>Alle 78 Karten</b>, jede mit Bild, zwei Textseiten und Notizseite</li><li><b>Übungsweg</b> für jede Karte, vom ersten Blick bis zur Deutung</li><li><b>Das Deck gratis</b> zum Ausdrucken, am Bildschirm auch ohne Druck lesbar</li><li><b>Vorher prüfen:</b> 14 Seiten Leseprobe kostenlos</li></ul>
         <p class="proseite">Nur als PDF, zum Selbstdrucken.</p>
         <div class="acts">
-          <a class="btn kauf" href="/api/kaufen?p=tarot">Jetzt kaufen, 20 €</a>
+          <a class="btn kauf" href="/api/kaufen?p=tarot" data-reg="Jetzt kaufen, 20 €">Jetzt kaufen, 15 €</a>
           <a class="btn alt" href="/api/probe?f=tarot-de&u=buch" target="_blank" rel="noopener">Leseprobe</a>
         </div>
         <p class="klein"><a href="#tarot-drucken">So druckst du das Buch selbst</a></p>
@@ -578,11 +606,13 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
       <p class="vertrauen"><span>Sofort-Download</span><span>Sichere Zahlung über Stripe</span><span>Leseproben gratis</span></p>
     </div>
     <div class="paket-kauf">
-      <div class="paket-preis"><span class="n">35</span><span class="cur">€</span></div>
+      <p class="paket-preis-alt akt">statt <s>35 €</s></p><div class="paket-preis"><span class="n" data-reg="35">25</span><span class="cur">€</span></div><p class="paket-preis-alt akt"><b>10 € gespart, nur bis 23.12.</b></p>
       <a class="btn kauf" href="/api/kaufen?p=paket">Beide Bücher kaufen</a>
     </div>
   </div>
   <p class="note-kauf note-mitte">Du zahlst sicher über Stripe, der Download startet sofort danach. Als Kleinunternehmer nach § 19 UStG berechne ich keine Umsatzsteuer. Mit dem Beginn des Downloads erlischt dein Widerrufsrecht, dem stimmst du vor der Zahlung ausdrücklich zu. Mehr dazu in den <a href="/verkaufsbedingungen/">Verkaufsbedingungen</a> und der <a href="/widerruf/">Widerrufsbelehrung</a>.</p>
+
+  <div class="gift rv"><div><h3>Noch ein Geschenk gesucht?</h3><p>PDF kaufen, Gutschein mit deinem Namen ausdrucken, fertig. Kein Versand, auch am 24.12. um 18 Uhr noch pünktlich.</p></div><a class="btn kauf" href="/geschenk/">Als Geschenk verschenken</a></div>
 
   <div class="why rv" id="tarot-drucken">
     <div>
@@ -709,7 +739,7 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 </script>
 
 
-<div class="kaufleiste" id="kaufleiste" aria-hidden="true"><span><b>Das Lenormand-Buch</b> · PDF · 144 Seiten</span><a class="btn kauf" href="/api/kaufen?p=lenormand" tabindex="-1">Jetzt kaufen, 15 €</a></div>
+<div class="kaufleiste" id="kaufleiste" aria-hidden="true"><span><b class="akt">Weihnachtspreis bis 23.12.:</b> Lenormand-Buch · PDF · 144 Seiten</span><a class="btn kauf" href="/api/kaufen?p=lenormand" tabindex="-1" data-reg="Jetzt kaufen, 15 €">Jetzt kaufen, 12 €</a></div>
 <footer>
   <div class="mark" role="img" aria-label="Cartae"><span>C</span><span>A</span><span>R</span><span>T</span><span>A</span><span>E</span></div>
   <div class="cols">
@@ -764,7 +794,7 @@ document.body.classList.remove('nojs');
   }).catch(function(){});
 })();
 </script>
-<script>window.CARTAE_T={"viewL": "Lenormand %s ansehen", "viewT": "Tarot %s ansehen", "altL": "Lenormandkarte ", "altT": "Tarotkarte ", "kaufL": "Alle 36 Karten im Buch, 15 €", "kaufT": "Alle 78 Karten im Buch, 20 €", "buch": "#buch", "urlL": "/api/kaufen?p=lenormand", "urlT": "/api/kaufen?p=tarot"};</script>
+<script>window.CARTAE_T={"viewL": "Lenormand %s ansehen", "viewT": "Tarot %s ansehen", "altL": "Lenormandkarte ", "altT": "Tarotkarte ", "kaufL": "Alle 36 Karten im Buch, 12 € bis 23.12.", "kaufT": "Alle 78 Karten im Buch, 15 € bis 23.12.", "buch": "#buch", "urlL": "/api/kaufen?p=lenormand", "urlT": "/api/kaufen?p=tarot"};</script>
 <script>
 (function(){
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -798,8 +828,8 @@ document.body.classList.remove('nojs');
     document.getElementById('lb-kw').textContent=k.kw||'';
     document.getElementById('lb-kern').textContent=k.kern||'';
     var kauf=document.getElementById('lb-kauf'),mehr=document.getElementById('lb-mehr');
-    if(k.typ==='l'){kauf.textContent=C.kaufL||'Alle 36 Karten im Buch, 15 €';kauf.href=C.urlL||'/api/kaufen?p=lenormand';}
-    else{kauf.textContent=C.kaufT||'Alle 78 Karten im Buch, 20 €';kauf.href=C.urlT||'/api/kaufen?p=tarot';}
+    if(k.typ==='l'){kauf.textContent=C.kaufL||'Alle 36 Karten im Buch, 12 €';kauf.href=C.urlL||'/api/kaufen?p=lenormand';}
+    else{kauf.textContent=C.kaufT||'Alle 78 Karten im Buch, 15 €';kauf.href=C.urlT||'/api/kaufen?p=tarot';}
     mehr.href=C.buch||'#buch';
     img.alt=(k.typ==='l'?(C.altL||'Lenormandkarte '):(C.altT||'Tarotkarte '))+k.name;
   }
@@ -958,5 +988,6 @@ document.body.classList.remove('nojs');
   });
 })();
 </script>
+<script src="/cartae-aktion.js"></script>
 </body>
 </html>
