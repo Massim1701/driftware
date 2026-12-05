@@ -114,6 +114,9 @@ def append_and_push(entries, token):
 
 
 def dispatch_fehlende(fg_token):
+    # 05.12.2026 ABGESCHALTET (Massimo): kein Start der Verarbeitung mehr, sie wuerde bei YouTube suchen.
+    log("Jetzt-einbauen-Wunsch: Verarbeitung abgeschaltet (keine YouTube-Suche), nichts gestartet")
+    return
     try:
         last = float(open(STATE_FILE).read())
     except Exception:
