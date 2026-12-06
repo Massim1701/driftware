@@ -185,6 +185,23 @@ ul.card-list li::before{content:"";position:absolute;left:0;top:.42em;width:11px
 .buch .fig .cover{width:clamp(84px,8.6vw,118px);top:0}
 .buch .fig .siegel{width:58px;height:58px;left:-24px;top:-22px;font-size:.5rem}
 .buch .fig .siegel b{font-size:1.1rem}
+@media (min-width:901px){
+.buecher{gap:clamp(20px,2.4vw,36px)}
+.buecher .rahmen{border-width:clamp(18px,2vw,28px);border-image:url(/img/barock-rahmen.svg) 100 / clamp(18px,2vw,28px) round}
+.buecher .rahmen::before,.buecher .rahmen::after{width:clamp(70px,7vw,100px)}
+.buecher .rahmen::before{top:calc(clamp(18px,2vw,28px) * -0.55)}.buecher .rahmen::after{bottom:calc(clamp(18px,2vw,28px) * -0.55)}
+.buch .rahmen{padding:clamp(6px,.8vw,10px)}
+.passepartout{padding:clamp(8px,1vw,12px)}
+.passepartout .blatt{padding:clamp(14px,1.5vw,20px)}
+.titel-b{font-size:clamp(1.15rem,1.5vw,1.4rem);max-width:none}
+.buch .fig{flex-wrap:wrap;min-height:0;justify-content:center;align-items:flex-end}
+.buch .fig .cover{order:-1;position:relative;right:auto;top:auto;width:100%;transform:none;margin:0 0 14px}
+.buch .fig .cover.card{box-shadow:none;background:none}
+.buch .fig .cover img{display:block;margin:0 auto;width:clamp(100px,9vw,130px);height:auto;transform:rotate(3deg);box-shadow:0 14px 30px rgba(60,40,10,.35),0 0 0 3px rgba(176,141,74,.55)}
+.buch .fig .siegel{left:calc(50% - clamp(50px,4.5vw,65px) - 18px);top:-14px}
+.buch .fig .n{font-size:clamp(2.6rem,3.6vw,3.4rem)}.buch .fig .cur{font-size:clamp(1.3rem,1.8vw,1.7rem)}.buch .fig .per{font-size:.95rem;margin-left:8px;margin-top:0;align-self:flex-end}
+}
+
 .buch .vorteile{max-width:none;font-size:1rem;margin-top:10px}
 .buch .acts{margin-top:auto;padding-top:18px}
 .buch .klein{margin-top:12px;font-size:var(--step-small);color:var(--soft)}
