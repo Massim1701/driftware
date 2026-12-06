@@ -4,7 +4,9 @@
   var T = {
     de: { t: "Neu: Das 6. und 7. Buch Moses, kommentiert", l: "PDF ansehen", u: "/#moses-drucken" },
     en: { t: "New: The 6th and 7th Books of Moses, annotated", l: "See the PDF", u: "/en/#moses-print" },
-    es: { t: "Nuevo: Los libros 6.º y 7.º de Moisés, comentados", l: "Ver el PDF", u: "/es/#moses-imprimir" }
+    es: { t: "Nuevo: Los libros 6.º y 7.º de Moisés, comentados", l: "Ver el PDF", u: "/es/#moses-imprimir" },
+    it: { t: "Novità: I libri 6º e 7º di Mosè, commentati", l: "Vedi il PDF", u: "/it/#moses-stampa" },
+    fr: { t: "Nouveau : Les 6ᵉ et 7ᵉ livres de Moïse, commentés", l: "Voir le PDF", u: "/fr/#moses-imprimer" }
   }[L];
   if (!T || false) return;
   var bar = document.createElement("div");
