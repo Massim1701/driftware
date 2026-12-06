@@ -170,7 +170,7 @@ ul.card-list li::before{content:"";position:absolute;left:0;top:.42em;width:11px
 @media (max-width:700px){.vorteile{max-width:none}.kaufleiste span{display:none}.kaufleiste .btn.kauf{width:100%}.fig .siegel{left:-8px}}
 
 /* Zwei Buecher, Passepartout, Buendelangebot */
-.buecher{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);max-width:1180px;margin:0 auto}
+.buecher{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);max-width:1180px;margin:0 auto}
 .buch{position:relative}
 .buch::after{content:"";position:absolute;left:6%;right:6%;bottom:-26px;height:34px;background:radial-gradient(ellipse at center,rgba(50,32,8,.22),rgba(50,32,8,0) 70%);filter:blur(6px);z-index:-1}
 .buch .rahmen{max-width:none;padding:clamp(8px,1.2vw,14px);height:100%}
@@ -202,6 +202,7 @@ ul.card-list li::before{content:"";position:absolute;left:0;top:.42em;width:11px
 .paket-preis .n{font-size:clamp(3.4rem,5.4vw,5rem);font-weight:600;letter-spacing:-.05em;color:var(--ink)}
 .paket-preis .cur{font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:600;margin-left:.1em}
 .note-mitte{margin:22px auto 0;text-align:center;max-width:70ch}
+.buecher.zwei{max-width:790px}
 @media (max-width:900px){.buecher{grid-template-columns:1fr}.paket{grid-template-columns:1fr;text-align:center;justify-items:center}.paket-bilder{margin:0 auto}.paket-text h3{margin:0 auto}}
 
 /* Kartengalerie und Grossansicht */
@@ -622,25 +623,8 @@ body{padding-top:40px}.top{top:40px!important}
         <p class="klein"><a href="#tarot-drucken">How to print the book yourself</a></p>
       </div></div></div>
     </article>
-  </div>
 
-  <div class="paket rv" role="group" aria-label="Both books together">
-    <div class="paket-bilder" aria-hidden="true"><img src="/img/cover-sch-en.jpg" alt="" width="720" height="1152"><img src="/img/cover-tarot-en.jpg" alt="" width="720" height="1080"></div>
-    <div class="paket-text">
-      <p class="eyebrow-b">Both books together</p>
-      <h3>Lenormand and Tarot in one order.</h3>
-      <p>Two PDF books, 492 pages in total, one click, both downloads at once.</p>
-      <p class="vertrauen"><span>Instant download</span><span>Secure payment via Stripe</span><span>Free samples</span></p>
-    </div>
-    <div class="paket-kauf">
-      <div class="paket-preis"><span class="n" data-reg="35">29.99</span><span class="cur">€</span></div><p class="paket-preis-alt akt"><b>14 % off, until 31 Dec</b></p>
-      <a class="btn kauf" href="/api/kaufen?p=paket-en">Buy both books</a>
-    </div>
-  </div>
-  <p class="note-kauf note-mitte">You pay securely through Stripe and the download starts right after. As a small business under German law (§ 19 UStG) I do not charge VAT. When the download begins your right of withdrawal ends, which you expressly agree to before paying. More in the <a href="/en/terms/">terms of sale</a> and the <a href="/en/withdrawal/">withdrawal information</a>.</p>
-
-  <div class="buecher" style="grid-template-columns:minmax(0,calc(50% - 28px));justify-content:center;margin-top:clamp(24px,4vw,56px)">
-    <article class="buch rv" aria-label="The 6th and 7th Books of Moses">
+    <article class="buch rv" data-d="2" aria-label="The 6th and 7th Books of Moses">
       <div class="rahmen"><div class="passepartout"><div class="blatt">
         <p class="eyebrow-b">Source work</p>
         <h3 class="titel-b">The 6th and 7th Books of Moses</h3>
@@ -658,6 +642,21 @@ body{padding-top:40px}.top{top:40px!important}
       </div></div></div>
     </article>
   </div>
+
+  <div class="paket rv" role="group" aria-label="Both books together">
+    <div class="paket-bilder" aria-hidden="true"><img src="/img/cover-sch-en.jpg" alt="" width="720" height="1152"><img src="/img/cover-tarot-en.jpg" alt="" width="720" height="1080"></div>
+    <div class="paket-text">
+      <p class="eyebrow-b">Both books together</p>
+      <h3>Lenormand and Tarot in one order.</h3>
+      <p>Two PDF books, 492 pages in total, one click, both downloads at once.</p>
+      <p class="vertrauen"><span>Instant download</span><span>Secure payment via Stripe</span><span>Free samples</span></p>
+    </div>
+    <div class="paket-kauf">
+      <div class="paket-preis"><span class="n" data-reg="35">29.99</span><span class="cur">€</span></div><p class="paket-preis-alt akt"><b>14 % off, until 31 Dec</b></p>
+      <a class="btn kauf" href="/api/kaufen?p=paket-en">Buy both books</a>
+    </div>
+  </div>
+  <p class="note-kauf note-mitte">You pay securely through Stripe and the download starts right after. As a small business under German law (§ 19 UStG) I do not charge VAT. When the download begins your right of withdrawal ends, which you expressly agree to before paying. More in the <a href="/en/terms/">terms of sale</a> and the <a href="/en/withdrawal/">withdrawal information</a>.</p>
 
   <div class="why rv" id="tarot-drucken">
     <div>
