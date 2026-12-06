@@ -15,4 +15,15 @@
   a.style.cssText = "color:#0c0c10;background:#e6c978;padding:4px 14px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap";
   bar.appendChild(s); bar.appendChild(a);
   document.body.insertBefore(bar, document.body.firstChild);
+  // Seitenkopf (.top, absolut ueber dem Hero) unter die Leiste schieben
+  function nudge() {
+    var top = document.querySelector(".top");
+    if (!top || getComputedStyle(top).position !== "absolute") return;
+    var h = bar.offsetHeight || 0;
+    if (!top.hasAttribute("data-m0")) top.setAttribute("data-m0", parseFloat(getComputedStyle(top).top) || 0);
+    top.style.setProperty("top", (parseFloat(top.getAttribute("data-m0")) + h) + "px", "important");
+  }
+  nudge();
+  window.addEventListener("resize", nudge);
+  window.addEventListener("load", nudge);
 })();
