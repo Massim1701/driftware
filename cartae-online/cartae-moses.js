@@ -3,7 +3,8 @@
   var L = (document.documentElement.lang || "de").slice(0, 2);
   var T = {
     de: { t: "Neu: Das 6. und 7. Buch Moses, kommentiert", l: "PDF ansehen", u: "/#moses-drucken" },
-    en: { t: "New: The 6th and 7th Books of Moses, annotated", l: "See the PDF", u: "/en/#moses-print" }
+    en: { t: "New: The 6th and 7th Books of Moses, annotated", l: "See the PDF", u: "/en/#moses-print" },
+    es: { t: "Nuevo: Los libros 6.º y 7.º de Moisés, comentados", l: "Ver el PDF", u: "/es/#moses-imprimir" }
   }[L];
   if (!T || false) return;
   var bar = document.createElement("div");
