@@ -558,7 +558,7 @@ body{padding-top:40px}.top{top:40px!important}
 .pill.rnpill{background:linear-gradient(180deg,#14307a,#0a1a4d);color:#f4d98a;border:1px solid rgba(244,217,138,.6);margin-top:14px;box-shadow:0 10px 26px -8px rgba(10,26,77,.6)}.pill.rnpill:hover{filter:brightness(1.15)}
 .gift{margin:clamp(26px,5vh,48px) auto 0;max-width:1180px;padding:clamp(20px,3vw,34px) clamp(20px,3.4vw,48px);border-radius:14px;border:1px dashed rgba(176,141,74,.7);background:#fffaf0;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
 .gift h3{font-family:var(--serif);font-size:clamp(1.3rem,2.4vw,1.9rem)}.gift p{margin:.3em 0 0;max-width:46ch;color:var(--soft)}
-.tkm{display:inline-flex;align-items:center;min-height:34px;padding:0 16px;border-radius:999px;border:1.5px solid #2C5A44;color:#1E3328;background:rgba(251,246,236,.7);font-family:var(--serif,Georgia,serif);font-size:clamp(.95rem,1.6vw,1.1rem);text-decoration:none;transition:transform .4s cubic-bezier(.32,.72,0,1),background .3s}.tkm:hover{background:#fff;transform:translateY(-2px)}.tkm:active{transform:scale(.97)}.hintzeile{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;margin:0 0 clamp(10px,1.6vw,16px)}.hintzeile .hint{margin:0!important}.cta .tkm{margin-top:10px}.blick{margin:14px 0 4px}.blick .bt{font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px;opacity:.75}.blick .bz{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.blick a{display:block;border-radius:4px;overflow:hidden;box-shadow:0 1px 6px rgba(30,51,40,.25);transition:transform .4s cubic-bezier(.32,.72,0,1)}.blick a:hover{transform:translateY(-3px)}.blick img{display:block;width:100%;height:auto;background:#fff}.tl{background:#FBF6EC;color:#1E3328;padding:clamp(28px,3.5vw,48px) var(--m,24px);text-align:center}.tl h2{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:clamp(1.6rem,2.6vw,2.2rem);margin:0 0 10px}.tl p{max-width:38em;margin:0 auto 16px;line-height:1.5;font-family:var(--serif,Georgia,serif);font-size:clamp(1rem,1.3vw,1.12rem)}.tl a.tl-go{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:#1E3328;color:#FBF6EC;text-decoration:none;font:600 1.05rem var(--serif,Georgia,serif);transition:transform .4s cubic-bezier(.32,.72,0,1)}.tl a.tl-go:hover{transform:translateY(-2px)}.tl a.tl-go:focus-visible{outline:3px solid #D4AE5E;outline-offset:3px}</style>
+.tkm{display:inline-flex;align-items:center;min-height:34px;padding:0 16px;border-radius:999px;border:1.5px solid #2C5A44;color:#1E3328;background:rgba(251,246,236,.7);font-family:var(--serif,Georgia,serif);font-size:clamp(.95rem,1.6vw,1.1rem);text-decoration:none;transition:transform .4s cubic-bezier(.32,.72,0,1),background .3s}.tkm:hover{background:#fff;transform:translateY(-2px)}.tkm:active{transform:scale(.97)}.hintzeile{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;margin:0 0 clamp(10px,1.6vw,16px)}.hintzeile .hint{margin:0!important}.cta .tkm{margin-top:10px}.blick{margin:14px 0 4px}.blick .bt{font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px;opacity:.75}.blick .bz{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.blick a{display:block;border-radius:4px;overflow:hidden;box-shadow:0 1px 6px rgba(30,51,40,.25);transition:transform .4s cubic-bezier(.32,.72,0,1)}.blick a:hover{transform:translateY(-3px)}.blick img{display:block;width:100%;height:auto;background:#fff}.tl{background:#FBF6EC;color:#1E3328;padding:clamp(28px,3.5vw,48px) var(--m,24px);text-align:center}.tl h2{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:clamp(1.6rem,2.6vw,2.2rem);margin:0 0 10px}.tl p{max-width:38em;margin:0 auto 16px;line-height:1.5;font-family:var(--serif,Georgia,serif);font-size:clamp(1rem,1.3vw,1.12rem)}.tl a.tl-go{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:#1E3328;color:#FBF6EC;text-decoration:none;font:600 1.05rem var(--serif,Georgia,serif);transition:transform .4s cubic-bezier(.32,.72,0,1)}.tl a.tl-go:hover{transform:translateY(-2px)}.tl a.tl-go:focus-visible{outline:3px solid #D4AE5E;outline-offset:3px}.sicher{font-size:.82rem;line-height:1.4;margin:8px 0 0;opacity:.8}</style>
 </head>
 <body class="nojs">
 
@@ -640,6 +640,7 @@ body{padding-top:40px}.top{top:40px!important}
           <a class="btn kauf" href="/api/kaufen?p=lenormand">Jetzt kaufen, 15 €</a>
           <a class="btn alt" href="/api/probe?f=lenormand-de&u=buch" target="_blank" rel="noopener">Leseprobe</a>
         </div>
+        <p class="sicher">Sicher bezahlen über Stripe. Auf der Zahlungsseite steht „Driftware“, der Verlag hinter Cartae. Download-Link sofort per Mail, keine Versandkosten.</p>
         <p class="klein"><a href="https://www.amazon.de/dp/B0HQ1GQFWC" target="_blank" rel="noopener">Auch gedruckt bei Amazon</a></p>
       </div></div></div>
     </article>
@@ -659,6 +660,7 @@ body{padding-top:40px}.top{top:40px!important}
           <a class="btn kauf" href="/api/kaufen?p=tarot">Jetzt kaufen, 20 €</a>
           <a class="btn alt" href="/api/probe?f=tarot-de&u=buch" target="_blank" rel="noopener">Leseprobe</a>
         </div>
+        <p class="sicher">Sicher bezahlen über Stripe. Auf der Zahlungsseite steht „Driftware“, der Verlag hinter Cartae. Download-Link sofort per Mail, keine Versandkosten.</p>
         <p class="klein"><a href="#tarot-drucken">So druckst du das Buch selbst</a></p>
       </div></div></div>
     </article>
@@ -677,6 +679,7 @@ body{padding-top:40px}.top{top:40px!important}
           <a class="btn kauf" href="/api/kaufen?p=moses">Jetzt kaufen, 19,90 €</a>
           <a class="btn alt" href="/api/probe?f=moses-de&u=buch" target="_blank" rel="noopener">Leseprobe</a>
         </div>
+        <p class="sicher">Sicher bezahlen über Stripe. Auf der Zahlungsseite steht „Driftware“, der Verlag hinter Cartae. Download-Link sofort per Mail, keine Versandkosten.</p>
         <p class="klein"><a href="https://www.amazon.de/dp/B0HV4ZRFQQ" target="_blank" rel="noopener">Auch gedruckt bei Amazon</a></p>
         <p class="klein"><a href="#moses-drucken">Mehr zum Buch</a></p>
       </div></div></div>
