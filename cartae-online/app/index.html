@@ -3,7 +3,7 @@
 <title>Cartae App: Lenormand legen und deuten | Cartae</title><meta name="description" content="Die Cartae-App für iPhone: Tageskarte und Lenormand-Legungen mit eigener Deutung in vier Sprachen. Ohne Konto, ohne Werbung, einmal kaufen."><meta name="robots" content="index, follow">
 <link rel="canonical" href="https://cartae.online/app/"><link rel="alternate" hreflang="de" href="https://cartae.online/app/"><link rel="alternate" hreflang="en" href="https://cartae.online/en/app/"><link rel="alternate" hreflang="es" href="https://cartae.online/es/app/"><link rel="alternate" hreflang="it" href="https://cartae.online/it/app/"><link rel="alternate" hreflang="fr" href="https://cartae.online/fr/app/"><link rel="alternate" hreflang="x-default" href="https://cartae.online/app/">
 <meta property="og:title" content="Cartae App: Lenormand legen und deuten | Cartae"><meta property="og:description" content="Die Cartae-App für iPhone: Tageskarte und Lenormand-Legungen mit eigener Deutung in vier Sprachen. Ohne Konto, ohne Werbung, einmal kaufen."><meta property="og:type" content="website"><meta property="og:url" content="https://cartae.online/app/">
-<style>:root{--ground:#46705A;--ink:#F6F1E3;--soft:#E1EAE3;--green:#FFF8E6;--sage:#F1DDA6;--gold:#E3C277;--line:rgba(255,246,226,.28);--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--m:clamp(20px,4vw,56px);--ease:cubic-bezier(.2,.7,.2,1)}
+<style>:root{--ground:#E3EAD2;--ink:#1F2B25;--soft:#53625A;--green:#1F4130;--sage:#46705A;--gold:#8A6A1F;--line:rgba(31,43,37,.2);--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--m:clamp(20px,4vw,56px);--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--ground);color:var(--ink);font:400 1.125rem/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
 a{color:var(--sage)}
@@ -17,7 +17,7 @@ header nav a{margin-left:clamp(10px,2.2vw,22px);font-size:1.35rem;line-height:1;
 header nav a:hover,header nav a[aria-current]{color:var(--sage)}
 header nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--gold);text-decoration-thickness:2px}
 h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;margin:0;color:var(--green)}
-.hero{position:relative;overflow:hidden;background:#46705A}
+.hero{position:relative;overflow:hidden;background:#E3EAD2}
 .hero .foto{display:none}
 .hero .foto img{width:100%;height:100%;object-fit:cover}
 .hero .foto.l{left:0;top:10%;height:62%;aspect-ratio:158/440;-webkit-mask-image:linear-gradient(90deg,#000 40%,transparent 100%),linear-gradient(180deg,transparent 0,#000 18%,#000 72%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#000 40%,transparent 100%),linear-gradient(180deg,transparent 0,#000 18%,#000 72%,transparent 100%);mask-composite:intersect}
@@ -27,22 +27,22 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;margin:0
 h1{font-style:italic;font-size:clamp(2.6rem,5.2vw,4.4rem);line-height:1.04;margin:0 0 20px;color:var(--green);text-wrap:balance}
 .lead{margin:0 0 28px;max-width:30em;font-size:clamp(1.15rem,1.05rem + .45vw,1.35rem);line-height:1.5;color:var(--ink)}
 .pills{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
-.pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:999px;font-size:1rem;font-weight:600;text-decoration:none;letter-spacing:.01em;border:1px solid rgba(255,246,226,.38);background:rgba(255,246,226,.08);color:#fff6e2;transition:background .2s var(--ease),transform .2s var(--ease)}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:999px;font-size:1rem;font-weight:600;text-decoration:none;letter-spacing:.01em;border:1px solid rgba(31,65,48,.45);background:rgba(255,255,255,.35);color:#1F4130;transition:background .2s var(--ease),transform .2s var(--ease)}
 .pill.soon{cursor:default}
-.pill.android{background:#fff6e2;color:#2f4a3b;border-color:#fff6e2}
-.pill.android:hover{background:#fff;transform:translateY(-1px)}.pill:active{transform:scale(.97)}
+.pill.android{background:#46705A;color:#fff;border-color:#46705A}
+.pill.android:hover{background:#3b6049;transform:translateY(-1px)}.pill:active{transform:scale(.97)}
 .pills+.sub,.sub+.sub{margin-top:6px}
 .store{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:0 0 12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border-radius:10px;background:linear-gradient(180deg,#c9a24f,#a8802f);color:#fff;font-size:1.05rem;font-weight:600;text-decoration:none;transition:transform .2s var(--ease),filter .2s var(--ease)}
 .btn:hover{filter:brightness(1.07)}.btn:active{transform:scale(.97)}
 .btn.soon{background:transparent;color:var(--green);border:1.5px solid var(--green);cursor:default}
-.btn.soon:hover{filter:none}.btn.line{background:transparent;color:var(--green);border:1.5px solid var(--green)}.btn.line:hover{background:rgba(255,246,226,.08);filter:none}
+.btn.soon:hover{filter:none}.btn.line{background:transparent;color:var(--green);border:1.5px solid var(--green)}.btn.line:hover{background:rgba(31,65,48,.08);filter:none}
 .sub{margin:0;font-size:.95rem;color:var(--soft)}
 .plat{margin:12px 0 0;max-width:34em;font-size:.95rem;color:var(--soft)}
 .plat.wichtig{margin-top:0;font-size:1.05rem;color:var(--ink);border-left:3px solid var(--gold);padding-left:14px}
 .phone{justify-self:center;width:min(250px,64vw);margin-bottom:-2px;position:relative}
 .phone::after{content:"";position:absolute;top:17px;left:50%;transform:translateX(-50%);width:32%;height:3.4%;min-height:17px;background:#0b0f0c;border-radius:999px}
-.phone img{border-radius:34px 34px 0 0;border:7px solid #1F4130;border-bottom:0;outline:1px solid rgba(241,221,166,.45)}
+.phone img{border-radius:34px 34px 0 0;border:7px solid #1F4130;border-bottom:0;outline:1px solid rgba(31,65,48,.25)}
 section{padding:clamp(56px,9vh,96px) 0 0}
 h2{font-size:clamp(1.8rem,3.2vw,2.6rem);margin:0 0 28px}
 .liste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--m)}
