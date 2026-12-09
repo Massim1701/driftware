@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appli Cartae : tirages de Lenormand | Cartae</title><meta name="description" content="L&#x27;appli Cartae pour iPhone : carte du jour et tirages de Lenormand avec interprétations propres en quatre langues. Sans compte, sans publicité, achat unique."><meta name="robots" content="index, follow">
+<link rel="canonical" href="https://cartae.online/fr/app/"><link rel="alternate" hreflang="de" href="https://cartae.online/app/"><link rel="alternate" hreflang="en" href="https://cartae.online/en/app/"><link rel="alternate" hreflang="es" href="https://cartae.online/es/app/"><link rel="alternate" hreflang="it" href="https://cartae.online/it/app/"><link rel="alternate" hreflang="fr" href="https://cartae.online/fr/app/"><link rel="alternate" hreflang="x-default" href="https://cartae.online/app/">
+<meta property="og:title" content="Appli Cartae : tirages de Lenormand | Cartae"><meta property="og:description" content="L&#x27;appli Cartae pour iPhone : carte du jour et tirages de Lenormand avec interprétations propres en quatre langues. Sans compte, sans publicité, achat unique."><meta property="og:type" content="website"><meta property="og:url" content="https://cartae.online/fr/app/">
+<style>:root{--ground:#F3F5F1;--ink:#1F2B25;--soft:#53625A;--sage:#46705A;--sage-l:#DCE8DF;--sage-m:#BCD2C3;--sky:#D3E3E8;--moss:#E3EAD2;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.125rem/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+a{color:var(--sage)}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:22px 20px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:600;font-size:1.35rem;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.brand svg{width:26px;height:26px}
+header a.back{font-size:.95rem;color:var(--soft);text-decoration:none}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.05;margin:0}
+.hero{background:linear-gradient(120deg,var(--sage-l) 0%,var(--sky) 45%,#EADFE8 100%);border-radius:0 0 28px 28px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding-top:34px;padding-bottom:0}
+.eyebrow{font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sage);font-weight:600;margin:0 0 14px}
+h1{font-size:clamp(2.4rem,5.4vw,4.2rem);margin:0 0 18px}
+.lead{font-size:clamp(1.15rem,1.05rem + .5vw,1.4rem);color:var(--soft);margin:0 0 26px;max-width:34em}
+.store{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:12px;background:var(--sage);color:#fff;font-size:1.05rem;font-weight:600;text-decoration:none;transition:background .2s var(--ease),transform .2s var(--ease)}
+.btn:hover{background:#385C49}.btn:active{transform:scale(.97)}
+.btn.soon{background:#fff;color:var(--ink);border:1.5px solid var(--sage);cursor:default}
+.btn.soon:hover{background:#fff}.btn.alt{background:var(--sage-l);color:var(--ink)}.btn.alt:hover{background:var(--sage-m)}
+.sub{font-size:.95rem;color:var(--soft);margin:0}
+.plat{font-size:.95rem;color:var(--soft);margin:10px 0 0;max-width:34em}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:0;position:relative;height:420px;overflow:hidden}
+.phones img{flex:none;border-radius:26px 26px 0 0;box-shadow:0 14px 40px rgba(31,43,37,.22);border:6px solid #1F2B25;border-bottom:0;width:170px;position:relative}
+.phones img:nth-child(1){transform:rotate(-4deg);z-index:1;margin-bottom:-6px}
+.phones img:nth-child(2){z-index:2;width:196px;margin:0 -26px}
+.phones img:nth-child(3){transform:rotate(4deg);z-index:1;margin-bottom:-6px}
+section{padding:56px 0 0}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.f{background:#fff;border-radius:16px;padding:20px 20px 22px;border:1px solid #E1E8E2}
+.f h3{font-size:1.15rem;letter-spacing:-.02em;line-height:1.2;margin-bottom:8px}
+.f p{margin:0;font-size:.98rem;line-height:1.5;color:var(--soft)}
+.f:nth-child(4n+1){background:var(--sage-l);border-color:transparent}.f:nth-child(4n+2){background:var(--sky);border-color:transparent}
+.f:nth-child(4n+3){background:var(--moss);border-color:transparent}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+ol.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #E1E8E2;border-radius:16px;padding:20px 20px 22px 66px}
+ol.steps li::before{content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;background:var(--sage);color:#fff;font-weight:600;display:grid;place-items:center}
+ol.steps h3{font-size:1.1rem;letter-spacing:-.02em;line-height:1.2;margin-bottom:6px}
+ol.steps p{margin:0;font-size:.98rem;line-height:1.5;color:var(--soft)}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:0 0 auto;width:210px;scroll-snap-align:start}
+.shots img{border-radius:20px;border:1px solid #D5DED7;box-shadow:0 8px 24px rgba(31,43,37,.12)}
+.shots figcaption{font-size:.88rem;color:var(--soft);margin-top:8px;line-height:1.35}
+.note{background:var(--sage-l);border-radius:14px;padding:20px 24px;margin-top:56px}
+.note p{margin:0 0 6px}
+.more{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-top:30px;padding:24px 28px;background:#fff;border:1px solid #E1E8E2;border-radius:16px}
+.more h3{font-size:1.3rem;margin-bottom:4px}.more p{margin:0;color:var(--soft)}
+footer{background:var(--ink);color:#E9EFEA;margin-top:64px;padding:30px 0 50px;font-size:.95rem}
+footer a{color:#E9EFEA;margin-right:18px}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.phones{height:340px}.phones img{width:136px}.phones img:nth-child(2){width:156px;margin:0 -20px}.grid{grid-template-columns:repeat(2,1fr)}ol.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,ol.steps{grid-template-columns:1fr}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}</style></head><body>
+<header><div class="wrap"><a class="brand" href="/fr/"><svg viewBox="0 0 32 32" fill="none" stroke="#B8913F" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M21 5.5a11 11 0 1 0 5.5 18.3A9.5 9.5 0 0 1 21 5.5Z" fill="#E9CE8E" fill-opacity=".55"/><path d="M5 7l1.6 1.6M3.5 12h2.3M8 4v2.3"/></svg>Lenormand &amp; Tarot</a><a class="back" href="/fr/">← Retour</a></div></header>
+<main>
+<div class="hero"><div class="wrap"><div>
+<p class="eyebrow">L&#x27;appli pour ton iPhone</p><h1>Cartae, l&#x27;appli du Lenormand</h1><p class="lead">Pose une question, mélange le jeu toi-même et découvre les cartes une à une. Avec une interprétation pour chaque carte et chaque paire de cartes. Sans compte et sans publicité.</p>
+<div class="store"><span class="btn soon" role="note">Bientôt sur l&#x27;App Store</span><p class="sub">Nous attendons l&#x27;approbation d&#x27;Apple. Le lien apparaîtra ici dès qu&#x27;elle sera là.</p></div><p class="plat">Pour iPhone (iOS). L&#x27;appli existe en allemand, anglais, espagnol et italien. Elle n&#x27;est pas disponible dans l&#x27;App Store français pour le moment.</p></div>
+<div class="phones" aria-hidden="false"><img src="/img/app/app-2-frage-stapel.webp" alt="Écran d&#x27;accueil avec la carte du jour et les tirages" width="260" height="565"><img src="/img/app/app-4-deutung.webp" alt="Saisir une question et mélanger le jeu" width="260" height="565" loading="lazy"><img src="/img/app/app-5-deutung-text.webp" alt="Cartes dévoilées d&#x27;un tirage à trois" width="260" height="565" loading="lazy"></div></div></div>
+<div class="wrap">
+<section aria-labelledby="can"><h2 id="can">Ce que fait l&#x27;appli</h2><div class="grid"><div class="f"><h3>36 cartes du Lenormand</h3><p>Chaque carte avec image, mots-clés et message central.</p></div><div class="f"><h3>630 paires de cartes</h3><p>Que signifie le fait que deux cartes se touchent ? L&#x27;appli te l&#x27;explique.</p></div><div class="f"><h3>9 tirages</h3><p>Carte du jour, tirage à trois, tirage à cinq, carré de neuf, fer à cheval, croix de décision, tirage de couple, tirage de l&#x27;année et Grand Tableau.</p></div><div class="f"><h3>Interprétation par thème</h3><p>Si tu veux, va plus loin : amour, travail et argent, temps et durée, chance et avertissement.</p></div><div class="f"><h3>Ton propre jeu</h3><p>Pose les cartes toi-même, saisis leurs numéros et reçois l&#x27;interprétation. Mauvaise carte ? Un appui suffit pour la changer.</p></div><div class="f"><h3>Lecture à voix haute</h3><p>L&#x27;interprétation t&#x27;est lue avec une voix féminine ou masculine de ton appareil.</p></div><div class="f"><h3>Quatre langues</h3><p>Allemand, anglais, espagnol et italien.</p></div><div class="f"><h3>Tes données restent chez toi</h3><p>Sans compte, sans publicité, sans suivi. Les questions et les tirages ne nous sont pas envoyés.</p></div></div></section>
+<section aria-labelledby="how"><h2 id="how">Comment utiliser l&#x27;appli</h2><ol class="steps"><li><h3>Choisis un tirage</h3><p>Sur l&#x27;écran d&#x27;accueil, touche la carte du jour ou un tirage.</p></li><li><h3>Pose une question</h3><p>Pense à une question et écris-la si tu veux. Le champ peut aussi rester vide.</p></li><li><h3>Mélange et tire</h3><p>Garde le doigt sur le jeu, mélange et relâche quand cela te semble juste.</p></li><li><h3>Découvre et lis</h3><p>Les cartes se dévoilent une à une, avec leur interprétation et les combinaisons avec les cartes voisines.</p></li><li><h3>Va plus loin et écoute</h3><p>Choisis un thème pour plus de détails ou touche Lire à voix haute.</p></li><li><h3>Ou avec ton propre jeu</h3><p>En haut, passe de Tirer à Saisir, pose les cartes toi-même et saisis leurs numéros.</p></li></ol></section>
+<section aria-label="Screenshots"><div class="shots"><figure><img src="/img/app/app-1-menue.webp" alt="Écran d&#x27;accueil avec la carte du jour et les tirages" width="260" height="565" loading="lazy"><figcaption>Écran d&#x27;accueil avec la carte du jour et les tirages</figcaption></figure><figure><img src="/img/app/app-2-frage-stapel.webp" alt="Saisir une question et mélanger le jeu" width="260" height="565" loading="lazy"><figcaption>Saisir une question et mélanger le jeu</figcaption></figure><figure><img src="/img/app/app-4-deutung.webp" alt="Cartes dévoilées d&#x27;un tirage à trois" width="260" height="565" loading="lazy"><figcaption>Cartes dévoilées d&#x27;un tirage à trois</figcaption></figure><figure><img src="/img/app/app-5-deutung-text.webp" alt="Interprétation des cartes et paires avec lecture à voix haute" width="260" height="565" loading="lazy"><figcaption>Interprétation des cartes et paires avec lecture à voix haute</figcaption></figure><figure><img src="/img/app/app-6-eingeben.webp" alt="Saisir ses propres cartes par numéro" width="260" height="565" loading="lazy"><figcaption>Saisir ses propres cartes par numéro</figcaption></figure></div></section>
+<div class="note"><p>Cartae est un outil de réflexion et de divertissement. Les interprétations ne sont pas des prédictions et ne remplacent aucun conseil médical, juridique ou financier.</p><p><a href="/fr/avertissement/">En savoir plus : Avertissement sur les cartes</a></p></div>
+<div class="more"><div><h3>Tu préfères le papier ?</h3><p>Toutes les cartes existent aussi à imprimer gratuitement et en livres.</p></div><a class="btn alt" href="/fr/">Vers la page d&#x27;accueil</a></div>
+</div></main>
+<footer><div class="wrap"><a href="/fr/">Cartae</a><a href="/fr/confidentialite/">Confidentialité</a><a href="/fr/avertissement/">Avertissement sur les cartes</a><a href="/impressum.html">Mentions légales (en allemand)</a><br><br>© 2026 Driftware</div></footer>
+</body></html>
