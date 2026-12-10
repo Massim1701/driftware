@@ -1,3 +1,17 @@
+// Impressum auf cartae.online: Rücklink führt zu Cartae statt zu Driftware (Text kommt aus gemeinsamer Quelle)
+(function () {
+  if (location.pathname !== "/impressum.html") return;
+  function fix() {
+    var a = document.querySelector("a.back");
+    if (!a) return;
+    var m = (document.referrer || "").match(/^https?:\/\/cartae\.online\/(en|es|it|fr)(\/|$)/);
+    var lang = m ? m[1] : "de";
+    var T = { de: "← Zurück zu Cartae", en: "← Back to Cartae", es: "← Volver a Cartae", it: "← Torna a Cartae", fr: "← Retour à Cartae" };
+    a.href = lang === "de" ? "/" : "/" + lang + "/";
+    a.textContent = T[lang];
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fix); else fix();
+})();
 (function () {
   if (document.getElementById("cartae-hinweis")) return;
   // Weihnachtsaktion: bis einschliesslich 27.12.2026, danach zeigt das Skript nichts mehr an
