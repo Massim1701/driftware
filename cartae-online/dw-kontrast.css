@@ -1,0 +1,5 @@
+/* Farbkontrast (WCAG AA, 4,5:1 normaler Text / 3:1 grosser Text). Nur Textfarben, kein Layout.
+   Gemessen am 08.12.2026 auf cartae.online. Weisse Schrift auf Gold hatte 2,1 bis 3,6:1. */
+.pill.gold,.pill.gold *,.btn.kauf,.btn.kauf *{color:#2a1d08!important;text-shadow:none!important}
+#naechte .btn.alt{color:#fff8e6!important;border-color:#f4d98a!important}
+.pr.akt s{color:#5f4f2a!important}

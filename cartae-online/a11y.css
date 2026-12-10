@@ -1,0 +1,9 @@
+/* Barrierefreiheit: sichtbarer Fokus, Skip-Link, weniger Bewegung. Keine Farbänderung am Design. */
+:focus-visible{outline:3px solid #1a56db;outline-offset:3px;border-radius:3px}
+.dunkel :focus-visible,[data-dunkel] :focus-visible{outline-color:#ffd54a}
+:focus:not(:focus-visible){outline:none}
+.dw-skip{position:absolute;left:-9999px;top:0;z-index:10000;background:#111;color:#fff;padding:.75rem 1.1rem;font:600 1rem/1.2 system-ui,sans-serif;border-radius:0 0 .5rem 0;text-decoration:none}
+.dw-skip:focus{left:0}
+a,button,input,select,textarea,summary,[tabindex]{scroll-margin-top:5rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media (forced-colors:active){:focus-visible{outline:3px solid CanvasText}}

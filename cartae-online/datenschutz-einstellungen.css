@@ -1,0 +1,6 @@
+.dw-cb{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:640px;margin:0 auto;background:#fff;color:#1b1b1f;border:1px solid #767680;border-radius:14px;padding:18px 20px;box-shadow:0 8px 30px rgba(0,0,0,.25);font:16px/1.5 system-ui,sans-serif}
+.dw-cb[hidden]{display:none}.dw-cb h2{font-size:1.1rem;margin:0 0 .4rem;color:#1b1b1f}.dw-cb p{margin:.3rem 0 .8rem;color:#1b1b1f}
+.dw-cb a{color:#0b3d91;text-decoration:underline}
+.dw-cb .zeile{display:flex;gap:10px;flex-wrap:wrap}
+.dw-cb button{flex:1 1 150px;min-height:46px;padding:10px 14px;border-radius:10px;border:2px solid #1b1b1f;background:#fff;color:#1b1b1f;font:600 1rem system-ui,sans-serif;cursor:pointer}
+.dw-cb button:hover{background:#eceef3}
