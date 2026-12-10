@@ -1,3 +1,12 @@
+# OpenAI: Suche und Link-Abrufe erlaubt, Modelltraining gesperrt
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
 User-agent: GPTBot
 Disallow: /
 
