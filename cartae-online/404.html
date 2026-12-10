@@ -1,0 +1,41 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Seite nicht gefunden | Cartae</title><link rel="icon" href="/favicon.ico">
+<style>
+:root{--ground:#F3F5F1;--ink:#1F2B25;--soft:#53625A;--sage:#46705A;--sage-l:#DCE8DF;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--m:clamp(16px,3vw,40px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--serif);min-height:100vh;display:flex;flex-direction:column;line-height:1.55}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:var(--m);max-width:40rem;margin:0 auto;width:100%}
+.nr{font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin:0 0 .4em}
+h1{font-size:clamp(2rem,1.4rem + 3vw,3.4rem);line-height:1.1;margin:0 0 .5em;font-weight:600}
+p{font-size:1.15rem;color:var(--soft);margin:0 0 1.2em}
+ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px}
+a.k{display:inline-block;padding:.7em 1.3em;border-radius:999px;background:var(--sage-l);color:var(--ink);text-decoration:none;font-size:1.05rem;border:1px solid transparent}
+a.k:first-child,li:first-child a.k{background:var(--sage);color:#fff}
+a.k:hover,a.k:focus-visible{border-color:var(--sage);outline:none}
+footer{padding:18px var(--m);font-size:.95rem;display:flex;gap:18px;flex-wrap:wrap}footer a{color:var(--soft)}
+</style></head><body>
+<main>
+<p class="nr">404</p>
+<h1 id="t">Diese Seite gibt es nicht</h1>
+<p id="p">Die Adresse stimmt nicht oder die Seite ist umgezogen. Hier geht es weiter:</p>
+<ul id="l">
+<li><a class="k" href="/">Zur Startseite</a></li>
+<li><a class="k" href="/karten/">Lenormand-Karten</a></li>
+<li><a class="k" href="/tarot-karten/">Tarot-Karten</a></li>
+<li><a class="k" href="/tageskarte/">Tageskarte per Mail</a></li>
+</ul>
+</main>
+<footer><a href="/">Cartae</a><a href="/impressum.html">Impressum</a><a href="/privacy.html">Datenschutz</a></footer>
+<script>
+(function(){
+var T={
+en:{t:"This page does not exist",p:"The address is wrong or the page has moved. Here is where to go next:",l:[["/en/","Home"],["/en/lenormand-cards/","Lenormand cards"],["/en/tarot-cards/","Tarot cards"],["/en/tageskarte/","Daily card by email"]],d:"Page not found | Cartae"},
+es:{t:"Esta página no existe",p:"La dirección es incorrecta o la página se ha movido. Aquí puedes seguir:",l:[["/es/","Inicio"],["/es/cartas-lenormand/","Cartas Lenormand"],["/es/cartas-de-tarot/","Cartas de tarot"],["/es/tageskarte/","Carta diaria por correo"]],d:"Página no encontrada | Cartae"},
+it:{t:"Questa pagina non esiste",p:"L’indirizzo non è corretto o la pagina è stata spostata. Da qui puoi continuare:",l:[["/it/","Home"],["/it/carte-lenormand/","Carte Lenormand"],["/it/carte-dei-tarocchi/","Carte dei tarocchi"],["/it/tageskarte/","Carta del giorno via email"]],d:"Pagina non trovata | Cartae"},
+fr:{t:"Cette page n’existe pas",p:"L’adresse est incorrecte ou la page a été déplacée. Voici où continuer :",l:[["/fr/","Accueil"],["/fr/cartes-lenormand/","Cartes Lenormand"],["/fr/cartes-de-tarot/","Cartes de tarot"],["/fr/tageskarte/","Carte du jour par e-mail"]],d:"Page introuvable | Cartae"}};
+var m=location.pathname.match(/^\/(en|es|it|fr)(\/|$)/);if(!m)return;var x=T[m[1]];
+document.documentElement.lang=m[1];document.title=x.d;
+document.getElementById("t").textContent=x.t;document.getElementById("p").textContent=x.p;
+document.getElementById("l").innerHTML=x.l.map(function(a){return '<li><a class="k" href="'+a[0]+'">'+a[1]+'</a></li>'}).join("");
+})();
+</script></body></html>
