@@ -46,8 +46,7 @@ def main():
                  "kitchen-king/index.html", "kitchen-king/anleitung.html", "kitchen-king/privacy.html"):
         if os.path.exists(page) and not noindex(page):
             entries.append(("/" + page.replace("index.html", ""), [page]))
-    for page in ("cartae/index.html", "cartae/en/index.html", "lenormand/index.html", "lenormand/en/index.html", "Tarot/index.html", "Tarot/en/index.html", "cartae/es/index.html", "Tarot/es/index.html", "lenormand/es/index.html"):
-        entries.append(("/" + page.replace("index.html", ""), [page]))
+    # Cartae-Pfade auf dieser Domain sind seit 30.11. entfernt (404), nicht in die Sitemap
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, files in entries:
         out.append("  <url>")
