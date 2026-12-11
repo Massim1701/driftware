@@ -640,36 +640,7 @@ body{padding-top:40px}.top{top:40px!important}
     <p class="txt">Lenormand und Tarot, jeweils als PDF und sofort lesbar. <b>Beide Bücher bis zum 31.12. für 29,99 € statt 35 €</b>, danach gilt wieder der normale Preis. Die Karten dazu sind gratis. Neu dazu: Das 6. und 7. Buch Moses, als kommentiertes Quellenwerk.</p>
   </div>
 
-  <div class="einstieg rv" id="einstieg">
-    <style>
-    .einstieg{max-width:900px;margin:0 auto clamp(24px,4vh,36px);padding:clamp(16px,2.4vw,24px);border-radius:14px;background:var(--sage-l);display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:clamp(14px,2.4vw,28px);align-items:center}
-    .einstieg .eb{font-size:var(--step-small);font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--sage);margin:0 0 6px}
-    .einstieg h3{font-size:clamp(1.25rem,1rem + .9vw,1.6rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px;color:var(--ink)}
-    .einstieg p{margin:0 0 .6em}
-    .einstieg ul{list-style:none;margin:.6em 0 0;padding:0;font-size:var(--step-small)}
-    .einstieg li{position:relative;padding:.2em 0 .2em 22px}
-    .einstieg li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--sage)}
-    .einstieg .kauf-spalte{text-align:center}.einstieg .kauf{white-space:nowrap}
-    .einstieg .preis{font-size:clamp(2.4rem,4vw,3.4rem);font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--ink)}
-    .einstieg .preis small{font-size:.5em;margin-left:.1em}
-    .einstieg .per{display:block;font-size:var(--step-small);color:var(--soft);margin:4px 0 14px}
-    .einstieg .weiter{font-size:.78rem;line-height:1.35;color:var(--soft);margin:8px 0 0}
-    @media (max-width:720px){.einstieg{grid-template-columns:1fr}.einstieg .kauf-spalte{text-align:left}}
-    </style>
-    <div>
-      <p class="eb">Für den Einstieg</p>
-      <h3>Lenormand lernen: die Einsteiger-Broschüre</h3>
-      <p>Du willst Lenormand erst einmal kennenlernen und nicht gleich viel investieren? Diese kurze Anleitung zeigt dir, wie du Karten liest, und lässt dich vom ersten Tag an legen.</p>
-      <ul><li><b>Grundlagen:</b> Herkunft, Aufbau des Decks, gute Fragen, so deutest du</li><li><b>5 Legungen</b> mit Anleitung, von der Tageskarte bis zum Entscheidungskreuz</li><li><b>30-Tage-Plan</b>, Beispiel-Deutungen und häufige Anfängerfehler</li><li>Die Bedeutung der 36 Karten liest du <b>kostenlos</b> auf der Seite nach</li></ul>
-    </div>
-    <div class="kauf-spalte">
-      <span class="preis">4,95<small>€</small></span><span class="per">als PDF (32 Seiten)</span>
-      <a class="btn kauf" href="/api/kaufen?p=lenormand-start" >Jetzt kaufen, 4,95 €</a>
-      <p class="weiter">Mehr willst du später? Das Buch mit Kartenlexikon gibt es weiter unten, es enthält diese Grundlagen ebenfalls.</p>
-      <p class="weiter">Gratis dazu: <a href="#tageskarte-abo">Tageskarte per Mail</a> · <a href="#" id="einst-umfrage">Umfrage mit Verlosung</a></p>
-      <script>(function(){var a=document.getElementById("einst-umfrage");if(!a)return;a.addEventListener("click",function(e){e.preventDefault();var k=document.getElementById("cu-knopf");if(k)k.click();});window.addEventListener("load",function(){setTimeout(function(){if(!document.getElementById("cu-knopf")){var s=a.previousSibling;a.parentNode.removeChild(a);if(s&&s.nodeType===3)s.textContent=s.textContent.replace(/\s*·\s*$/,"");}},1500);});})();</script>
-    </div>
-  </div>
+  
 
   <div class="buecher">
     <article class="buch rv" aria-label="36 Schlüssel zum Unsichtbaren">
@@ -745,6 +716,37 @@ body{padding-top:40px}.top{top:40px!important}
     <div class="paket-kauf">
       <p class="paket-preis-alt akt">statt <s>35 €</s></p><div class="paket-preis"><span class="n" data-reg="35">29,99</span><span class="cur">€</span></div><p class="paket-preis-alt akt"><b>14 % gespart, nur bis 31.12.</b></p>
       <a class="btn kauf" href="/api/kaufen?p=paket">Beide Bücher kaufen</a>
+    </div>
+  </div>
+
+  <div class="einstieg rv" id="einstieg">
+    <style>
+    .einstieg{max-width:900px;margin:0 auto clamp(24px,4vh,36px);padding:clamp(16px,2.4vw,24px);border-radius:14px;background:var(--sage-l);display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:clamp(14px,2.4vw,28px);align-items:center}
+    .einstieg .eb{font-size:var(--step-small);font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--sage);margin:0 0 6px}
+    .einstieg h3{font-size:clamp(1.25rem,1rem + .9vw,1.6rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px;color:var(--ink)}
+    .einstieg p{margin:0 0 .6em}
+    .einstieg ul{list-style:none;margin:.6em 0 0;padding:0;font-size:var(--step-small)}
+    .einstieg li{position:relative;padding:.2em 0 .2em 22px}
+    .einstieg li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--sage)}
+    .einstieg .kauf-spalte{text-align:center}.einstieg .kauf{white-space:nowrap}
+    .einstieg .preis{font-size:clamp(2.4rem,4vw,3.4rem);font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--ink)}
+    .einstieg .preis small{font-size:.5em;margin-left:.1em}
+    .einstieg .per{display:block;font-size:var(--step-small);color:var(--soft);margin:4px 0 14px}
+    .einstieg .weiter{font-size:.78rem;line-height:1.35;color:var(--soft);margin:8px 0 0}
+    @media (max-width:720px){.einstieg{grid-template-columns:1fr}.einstieg .kauf-spalte{text-align:left}}
+    </style>
+    <div>
+      <p class="eb">Für den Einstieg</p>
+      <h3>Lenormand lernen: die Einsteiger-Broschüre</h3>
+      <p>Du willst Lenormand erst einmal kennenlernen und nicht gleich viel investieren? Diese kurze Anleitung zeigt dir, wie du Karten liest, und lässt dich vom ersten Tag an legen.</p>
+      <ul><li><b>Grundlagen:</b> Herkunft, Aufbau des Decks, gute Fragen, so deutest du</li><li><b>5 Legungen</b> mit Anleitung, von der Tageskarte bis zum Entscheidungskreuz</li><li><b>30-Tage-Plan</b>, Beispiel-Deutungen und häufige Anfängerfehler</li><li>Die Bedeutung der 36 Karten liest du <b>kostenlos</b> auf der Seite nach</li></ul>
+    </div>
+    <div class="kauf-spalte">
+      <span class="preis">4,95<small>€</small></span><span class="per">als PDF (32 Seiten)</span>
+      <a class="btn kauf" href="/api/kaufen?p=lenormand-start" >Jetzt kaufen, 4,95 €</a>
+      <p class="weiter">Mehr willst du später? Das Buch mit Kartenlexikon gibt es weiter oben, es enthält diese Grundlagen ebenfalls.</p>
+      <p class="weiter">Gratis dazu: <a href="#tageskarte-abo">Tageskarte per Mail</a> · <a href="#" id="einst-umfrage">Umfrage mit Verlosung</a></p>
+      <script>(function(){var a=document.getElementById("einst-umfrage");if(!a)return;a.addEventListener("click",function(e){e.preventDefault();var k=document.getElementById("cu-knopf");if(k)k.click();});window.addEventListener("load",function(){setTimeout(function(){if(!document.getElementById("cu-knopf")){var s=a.previousSibling;a.parentNode.removeChild(a);if(s&&s.nodeType===3)s.textContent=s.textContent.replace(/\s*·\s*$/,"");}},1500);});})();</script>
     </div>
   </div>
   <p class="note-kauf note-mitte">Du zahlst sicher über Stripe, der Download startet sofort danach. Als Kleinunternehmer nach § 19 UStG berechne ich keine Umsatzsteuer. Mit dem Beginn des Downloads erlischt dein Widerrufsrecht, dem stimmst du vor der Zahlung ausdrücklich zu. Mehr dazu in den <a href="/verkaufsbedingungen/">Verkaufsbedingungen</a> und der <a href="/widerruf/">Widerrufsbelehrung</a>.</p>
