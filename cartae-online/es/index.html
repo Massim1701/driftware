@@ -580,6 +580,37 @@ body{padding-top:40px}.top{top:40px!important}
     <p class="txt">Lenormand y tarot, cada uno en PDF y legible al instante. Las cartas son gratis.</p>
   </div>
 
+  <div class="einstieg rv" id="einstieg">
+    <style>
+    .einstieg{max-width:980px;margin:0 auto clamp(28px,5vh,48px);padding:clamp(20px,3.4vw,34px);border-radius:14px;background:var(--sage-l);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(16px,3vw,36px);align-items:center}
+    .einstieg .eb{font-size:var(--step-small);font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--sage);margin:0 0 6px}
+    .einstieg h3{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px;color:var(--ink)}
+    .einstieg p{margin:0 0 .6em}
+    .einstieg ul{list-style:none;margin:.6em 0 0;padding:0;font-size:var(--step-small)}
+    .einstieg li{position:relative;padding:.2em 0 .2em 22px}
+    .einstieg li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--sage)}
+    .einstieg .kauf-spalte{text-align:center}
+    .einstieg .preis{font-size:clamp(2.4rem,4vw,3.4rem);font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--ink)}
+    .einstieg .preis small{font-size:.5em;margin-left:.1em}
+    .einstieg .per{display:block;font-size:var(--step-small);color:var(--soft);margin:4px 0 14px}
+    .einstieg .weiter{font-size:var(--step-small);color:var(--soft);margin-top:12px}
+    @media (max-width:720px){.einstieg{grid-template-columns:1fr}.einstieg .kauf-spalte{text-align:left}}
+    </style>
+    <div>
+      <p class="eb">Para empezar</p>
+      <h3>Aprende Lenormand: el folleto de iniciación</h3>
+      <p>¿Quieres conocer el Lenormand sin invertir mucho? Esta guía corta te enseña a leer las cartas y te deja echarlas desde el primer día.</p>
+      <ul><li><b>Fundamentos:</b> origen, estructura de la baraja, buenas preguntas, cómo interpretar</li><li><b>5 tiradas</b> con instrucciones, de la carta del día a la cruz de decisión</li><li><b>Plan de 30 días</b>, lecturas de ejemplo y errores típicos de principiante</li><li>El significado de las 36 cartas lo lees <b>gratis</b> en la web</li></ul>
+    </div>
+    <div class="kauf-spalte">
+      <span class="preis"><span class="pn">4,95</span><small class="pc">€</small></span><span class="per">en PDF (32 páginas)</span>
+      <a class="btn kauf" href="/api/kaufen?p=lenormand-start-es">Comprar ahora, 4,95 €</a>
+      <p class="weiter">¿Quieres más más adelante? El libro con lexicón de cartas está más abajo.</p>
+      <p class="weiter">Además, gratis: <a href="#tageskarte-abo">Carta del día por correo</a> · <a href="#" id="einst-umfrage">Encuesta con sorteo</a></p>
+      <script>(function(){var a=document.getElementById("einst-umfrage");if(!a)return;a.addEventListener("click",function(e){e.preventDefault();var k=document.getElementById("cu-knopf");if(k)k.click();});window.addEventListener("load",function(){setTimeout(function(){if(!document.getElementById("cu-knopf")){var s=a.previousSibling;a.parentNode.removeChild(a);if(s&&s.nodeType===3)s.textContent=s.textContent.replace(/\s*·\s*$/,"");}},1500);});})();</script>
+    </div>
+  </div>
+
   <div class="buecher">
     <article class="buch rv" aria-label="36 Llaves de lo Invisible">
       <div class="rahmen"><div class="passepartout"><div class="blatt">
