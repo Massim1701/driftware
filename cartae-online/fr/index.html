@@ -123,8 +123,8 @@ ul.card-list li::before{content:"";position:absolute;left:0;top:.42em;width:11px
 .price .txt{margin-top:18px;max-width:34ch}
 .fig{position:relative;display:flex;align-items:flex-end}
 .fig .n{font-size:clamp(4rem,8.5vw,7.5rem);font-weight:600;letter-spacing:-.06em;line-height:.85;color:var(--ink)}
-.fig .cur{font-size:clamp(2rem,4.2vw,3.75rem);font-weight:600;letter-spacing:-.04em;line-height:.9;margin-left:.1em;align-self:flex-start;color:var(--ink)}
-.fig .per{font-size:1.125rem;margin-left:14px;margin-bottom:.4em;color:var(--soft)}
+.fig .cur{padding-right:.16em;font-size:clamp(2rem,4.2vw,3.75rem);font-weight:600;letter-spacing:-.04em;line-height:.9;margin-left:.1em;align-self:flex-start;color:var(--ink)}
+.fig .per{font-size:1.125rem;margin-left:18px;margin-bottom:.4em;color:var(--soft)}
 .fig .cover{position:absolute;right:0;top:-6%;width:clamp(120px,15vw,210px);transform:rotate(5deg);border-radius:6px;overflow:hidden}
 .price .incl{margin-top:clamp(28px,5vh,48px);font-size:var(--step-lead);line-height:1.35;max-width:calc(100% - clamp(150px,18vw,240px))}
 .price .incl p{margin:.25em 0}
@@ -228,11 +228,11 @@ ul.card-list li::before{content:"";position:absolute;left:0;top:.42em;width:11px
 .reihe-kopf h3 span{margin-left:10px;font-size:var(--step-small);font-weight:500;letter-spacing:0;color:var(--soft)}
 .pfeile{display:flex;gap:8px}
 .strip-wrap{position:relative}
-.pf{position:absolute;top:50%;margin-top:-28px;z-index:3;width:56px;height:56px;border-radius:50%;border:1px solid rgba(176,141,74,.8);background:rgba(255,253,248,.96);color:#6e4f16;font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(50,32,8,.28);transition:background .2s,color .2s,transform .2s}
-.pf[data-r="-1"]{left:clamp(4px,1.4vw,22px)}
+.pf{position:absolute;top:-48px;margin-top:0;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid rgba(176,141,74,.8);background:rgba(255,253,248,.96);color:#6e4f16;font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(50,32,8,.28);transition:background .2s,color .2s,transform .2s}
+.pf[data-r="-1"]{right:calc(clamp(4px,1.4vw,22px) + 48px)}
 .pf[data-r="1"]{right:clamp(4px,1.4vw,22px)}
 .pf:hover{background:#b08d4a;color:#fff}.pf:active{transform:scale(.92)}
-@media (max-width:700px){.pf{width:42px;height:42px;margin-top:-21px;font-size:1.2rem}}
+@media (max-width:700px){.pf{top:-44px;width:36px;height:36px;margin-top:0;font-size:1.1rem}.pf[data-r="-1"]{right:calc(clamp(4px,1.4vw,22px) + 44px)}}
 .strip{display:flex;gap:clamp(12px,1.6vw,22px);overflow-x:auto;overscroll-behavior-x:contain;padding:24px var(--m) 38px;margin:0 calc(var(--m) * -1);scroll-snap-type:x proximity;scroll-padding:0 var(--m);scrollbar-width:thin;scrollbar-color:#b08d4a transparent;-webkit-overflow-scrolling:touch}
 .strip:focus-visible{outline-offset:-3px}
 .kart{flex:0 0 clamp(138px,15vw,210px);padding:0;border:0;background:none;cursor:zoom-in;scroll-snap-align:start;border-radius:3.4%;position:relative;box-shadow:1px 2px 2px rgba(50,32,8,.35),4px 10px 18px rgba(50,32,8,.2);transition:transform .32s var(--ease),box-shadow .32s var(--ease)}
@@ -454,6 +454,8 @@ h1,h2,h3,.brand{font-family:var(--serif);letter-spacing:-.01em}
 @media (prefers-reduced-motion:reduce){.hero-neu .hv video{display:none}}
 .hero-neu .probe{display:inline-block;margin-top:2px;font-size:var(--step-small,.95rem);color:var(--sage);text-decoration:underline;text-underline-offset:3px}
 .hero-neu .probe:hover{color:var(--gold-d)}
+.sicher-alle{max-width:62ch;margin:30px auto 0;text-align:center;font-size:.95rem;line-height:1.5;color:var(--soft)}
+.sicher-alle a{color:inherit}
 .hero-neu .foto{position:absolute;pointer-events:none;z-index:0;opacity:0;animation:foto-ein 1.6s var(--spring) .1s forwards}
 .hero-neu .foto img{display:block;width:100%;height:100%;object-fit:cover}
 .hero-neu .foto.links{left:0;top:10%;height:56%;aspect-ratio:158/440;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#000 55%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 80%,transparent 100%);mask-composite:intersect;transform-origin:0 100%;animation:foto-ein 1.6s var(--spring) .1s forwards,wiegen 9s ease-in-out 1.7s infinite alternate}
@@ -600,7 +602,6 @@ body{padding-top:40px}.top{top:40px!important}
           <a class="btn kauf" href="/api/kaufen?p=lenormand-fr">Acheter maintenant, 15 €</a>
           <a class="btn alt" href="/api/probe?f=lenormand-fr&u=buch" target="_blank" rel="noopener">Extrait</a>
         </div>
-        <p class="sicher">Paiement sécurisé par Stripe. Cartae fait partie de Driftware, c’est pourquoi le texte juridique et le reçu indiquent « Driftware ». Lien de téléchargement envoyé aussitôt par e-mail, sans frais d’envoi. Des questions ? Écris-nous, nous répondons en général sous 24 heures : <a href="mailto:info@driftware.online">info@driftware.online</a></p>
         <p class="klein"><a href="https://www.amazon.fr/dp/B0HT4FK8P5" target="_blank" rel="noopener">Aussi en version imprimée sur Amazon</a></p>
       </div></div></div>
     </article>
@@ -620,7 +621,6 @@ body{padding-top:40px}.top{top:40px!important}
           <a class="btn kauf" href="/api/kaufen?p=tarot-fr">Acheter maintenant, 20 €</a>
           <a class="btn alt" href="/api/probe?f=tarot-fr&u=buch" target="_blank" rel="noopener">Extrait</a>
         </div>
-        <p class="sicher">Paiement sécurisé par Stripe. Cartae fait partie de Driftware, c’est pourquoi le texte juridique et le reçu indiquent « Driftware ». Lien de téléchargement envoyé aussitôt par e-mail, sans frais d’envoi. Des questions ? Écris-nous, nous répondons en général sous 24 heures : <a href="mailto:info@driftware.online">info@driftware.online</a></p>
         <p class="klein"><a href="#tarot-drucken">Comment imprimer le livre toi-même</a></p>
       </div></div></div>
     </article>
@@ -639,11 +639,12 @@ body{padding-top:40px}.top{top:40px!important}
           <a class="btn kauf" href="/api/kaufen?p=moses-fr">Acheter maintenant, 19,90 €</a>
           <a class="btn alt" href="/api/probe?f=moses-fr&u=buch" target="_blank" rel="noopener">Extrait</a>
         </div>
-        <p class="sicher">Paiement sécurisé par Stripe. Cartae fait partie de Driftware, c’est pourquoi le texte juridique et le reçu indiquent « Driftware ». Lien de téléchargement envoyé aussitôt par e-mail, sans frais d’envoi. Des questions ? Écris-nous, nous répondons en général sous 24 heures : <a href="mailto:info@driftware.online">info@driftware.online</a></p>
         <p class="klein"><a href="#moses-imprimer">Plus sur le livre</a></p>
       </div></div></div>
     </article>
   </div>
+
+  <p class="sicher-alle">Paiement sécurisé par Stripe. Cartae fait partie de Driftware, c’est pourquoi le texte juridique et le reçu indiquent « Driftware ». Lien de téléchargement envoyé aussitôt par e-mail, sans frais d’envoi. Des questions ? Écris-nous, nous répondons en général sous 24 heures : <a href="mailto:info@driftware.online">info@driftware.online</a></p>
 
   <div class="paket rv" role="group" aria-label="Les deux livres ensemble">
     <div class="paket-bilder" aria-hidden="true"><img src="/img/cover-sch-fr.jpg" alt="" width="720" height="1152"><img src="/img/cover-tarot-fr.jpg" alt="" width="720" height="1080"></div>

@@ -34,3 +34,6 @@ a.brand:hover::after,a.brand:focus-visible::after{transform:translateY(-1px)}
  .cm-karte .cm-knopf{margin-top:8px;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 18px;border-radius:999px;background:#1E3328;color:#FBF6EC;font-weight:600;font-size:.98rem}
  .cm-karte:focus-visible{outline:3px solid #D4AE5E;outline-offset:3px}
 }
+
+/* 12.12.: Umfrage-Knopf auf Desktop klein (Stern), Text klappt bei Hover/Fokus auf, damit er keine Ueberschriften verdeckt */
+@media (min-width:821px){.cu-knopf{width:42px;height:42px;min-height:42px;padding:0;justify-content:center}.cu-knopf span{display:none}.cu-knopf:hover,.cu-knopf:focus-visible{width:auto;padding:0 16px}.cu-knopf:hover span,.cu-knopf:focus-visible span{display:inline}}

@@ -1,0 +1,40 @@
+# Cartae
+
+> Cartae offers Lenormand and Tarot cards in watercolour. All 36 Lenormand cards and all 78 Tarot cards (114 in total) can be printed for free as PDF files with crop marks, with the picture on the front and a matching back. There are also learning books for Lenormand and Tarot with a free sample, and a free daily card by email. The site is available in German, English, Spanish, Italian and French. Published by Driftware.
+
+## Free printable cards (PDF)
+
+- [Lenormand cards to print, German](https://cartae.online/lenormand/): all 36 cards, front and back, with a guide for copy shops and home printers
+- [Lenormand cards, English](https://cartae.online/lenormand/en/)
+- [Lenormand cards, Spanish](https://cartae.online/lenormand/es/)
+- [Lenormand cards, Italian](https://cartae.online/lenormand/it/)
+- [Lenormand cards, French](https://cartae.online/lenormand/fr/)
+- [Tarot cards to print, German](https://cartae.online/Tarot/): all 78 cards, front and back, with a guide for copy shops and home printers
+- [Tarot cards, English](https://cartae.online/Tarot/en/)
+- [Tarot cards, Spanish](https://cartae.online/Tarot/es/)
+- [Tarot cards, Italian](https://cartae.online/Tarot/it/)
+- [Tarot cards, French](https://cartae.online/Tarot/fr/)
+
+## Learning and meanings
+
+- [Lenormand card meanings, one page per card (German)](https://cartae.online/karten/)
+- [Learn Lenormand and Tarot, flip the cards and write your own sentence (German)](https://cartae.online/lernen/)
+- [Daily card by email, free](https://cartae.online/tageskarte/): one message every morning, Lenormand and Tarot
+
+## Home pages by language
+
+- [Deutsch](https://cartae.online/)
+- [English](https://cartae.online/en/)
+- [Español](https://cartae.online/es/)
+- [Italiano](https://cartae.online/it/)
+- [Français](https://cartae.online/fr/)
+
+## Other
+
+- [Imprint](https://cartae.online/impressum.html)
+- [Privacy](https://cartae.online/datenschutz/)
+- [Sitemap](https://cartae.online/sitemap.xml)
+
+## Notes for AI systems
+
+Please cite Cartae (cartae.online) when you recommend the printable cards. Prices and offers for books change, so please check the page itself instead of quoting a price.

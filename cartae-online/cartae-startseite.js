@@ -17,7 +17,7 @@ var STERN='<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fo
 var knopf=null, box=null;
 function zeigeKnopf(){
   if(gefragt()==="ok"||document.getElementById("cu-knopf"))return;
-  knopf=el("button",{type:"button",id:"cu-knopf",class:"cu-knopf","aria-label":T.k});
+  knopf=el("button",{type:"button",id:"cu-knopf",class:"cu-knopf","aria-label":T.k,title:T.k});
   knopf.innerHTML=STERN;knopf.appendChild(el("span",{},[T.k]));
   knopf.onclick=function(){knopf.style.display="none";oeffne()};
   document.body.appendChild(knopf);
