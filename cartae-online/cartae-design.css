@@ -140,3 +140,7 @@ html body .buch .vertrauen{margin:10px 0 0;font-size:.875rem;line-height:1.45;co
   html body .hero-neu>#cartae-hinweis-k,html body .hero-neu .faecher>#cartae-hinweis-k{order:8}
   html body .hero-neu>*:not(h1):not(.tag):not(.lead-n):not(.cta):not(#cartae-silv):not(.hintzeile):not(.faecher):not(.hv):not(.foto):not(.kerze){order:8}
 }
+/* Hero-Knöpfe: einheitliche Form */
+html body .hero-neu .pill.gruen{background:#2C5A44;background-image:none;box-shadow:none;border-radius:6px;color:#FBF6EC}
+html body .hero-neu .pill.gruen *{color:#FBF6EC}
+html body .hero-neu .pill.rand{background:transparent;box-shadow:none;border-radius:6px;border:1px solid #1E3328;color:#1E3328}
