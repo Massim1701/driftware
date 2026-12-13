@@ -22,3 +22,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #7A5A18;outline-offset:3px}
 /* Moses-Leiste im Cartae-Grün */
 html body #cartae-moses{background:#1E3328!important;color:#D4AE5E!important;border-bottom:0!important}
 html body #cartae-moses a{background:#D4AE5E!important;color:#1E3328!important;border-radius:6px!important}
+html body main a:not(.btn):not(.wahlweg a),html body .layout>main a:not(.btn){color:#2C5A44}
+html body .wahlweg a{color:#22221d}
+html body .btn,html body .btn small{color:#FBF6EC}
+html body .btn.zwei{color:#1E3328}
