@@ -108,3 +108,8 @@ html body #cartae-hinweis-k.fk{left:calc(100% + 134px)}
 }
 @media (min-width:1400px){html body #cartae-hinweis-k.fk{translate:173px 10px}}
 @media (min-width:1560px){html body .cm-karte{translate:90px 101px}}
+/* Bücher-Karten: Blick-ins-Buch, Buttons und Links stehen in allen drei Karten auf gleicher Höhe */
+html body .buch .klein{min-height:0}
+@media (min-width:901px){
+  html body .buecher .buch:not(:last-child) .klein:last-child{margin-bottom:calc(12px + 1.55em)}
+}
