@@ -50,3 +50,6 @@ body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-heig
 .kp .nav2 a{color:var(--c-sage)}
 .kp .note-kauf,.kp .note-kauf a{color:var(--c-soft)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* Schriftfarbe der Buttons sicher setzen (überschreibt Altregeln aus cartae-extras.css) */
+.kp .btn,.kp .btn.kauf{color:var(--c-ivory)!important;background-image:none!important;box-shadow:none!important}
+.kp .btn.alt{color:var(--c-pine)!important;background:transparent!important}
