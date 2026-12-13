@@ -95,3 +95,7 @@ body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-heig
 body .btn.kauf,body .btn.kauf *,body .pill.gold,body .pill.gold *{color:var(--c-ivory)!important}
 body .nacht .btn.kauf,body .nacht .btn.kauf *,body .close .btn.kauf,body .close .btn.kauf *,body .nl .btn.kauf,body .nl .btn.kauf *,body .aktion a,body .aktion a *{color:var(--c-pine)!important}
 body .aktion a.rnlink{color:var(--c-gold)!important}
+/* Runde 5 */
+.nacht .btn,.nacht .btn.kauf,.close .btn,.nl .btn{background-image:none!important;box-shadow:none!important;background:var(--c-gold)!important;border-color:var(--c-gold)!important}
+.buch,.buch .rahmen,.buch .passepartout .blatt{box-shadow:none!important}
+.hero-neu .k,.kart,.lb-img{box-shadow:none!important}
