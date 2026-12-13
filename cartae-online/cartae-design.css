@@ -137,4 +137,6 @@ html body .buch .vertrauen{margin:10px 0 0;font-size:.875rem;line-height:1.45;co
   html body .hero-neu>.hintzeile{order:6}
   html body .hero-neu>.faecher{order:7}
   html body .hero-neu>.zier{display:none}
+  html body .hero-neu>#cartae-hinweis-k,html body .hero-neu .faecher>#cartae-hinweis-k{order:8}
+  html body .hero-neu>*:not(h1):not(.tag):not(.lead-n):not(.cta):not(#cartae-silv):not(.hintzeile):not(.faecher):not(.hv):not(.foto):not(.kerze){order:8}
 }
