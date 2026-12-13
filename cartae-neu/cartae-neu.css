@@ -53,3 +53,5 @@ body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-heig
 /* Schriftfarbe der Buttons sicher setzen (überschreibt Altregeln aus cartae-extras.css) */
 .kp .btn,.kp .btn.kauf{color:var(--c-ivory)!important;background-image:none!important;box-shadow:none!important}
 .kp .btn.alt{color:var(--c-pine)!important;background:transparent!important}
+.kp .einst-hint{background:none!important;border-top:1px solid var(--c-line)!important;border-radius:0!important;padding:18px 0!important}
+.entwurf+.top,.entwurf~.top{top:36px}
