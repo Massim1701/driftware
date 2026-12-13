@@ -1,0 +1,111 @@
+/* Cartae Design v1 – Stufe 1+2 aus der Design-Analyse. Nur Oberfläche, Inhalt unverändert. */
+:root{
+  --c-ivory:#FBF6EC; --c-ivory-2:#F3EBD8; --c-pine:#1E3328; --c-sage:#2C5A44;
+  --c-gold:#D4AE5E; --c-gold-ink:#7A5A18; --c-line:#D9CDB0; --c-ink:#22221d; --c-soft:#5B5A4E;
+  --t-s:.9375rem; --t-b:1.125rem; --t-l:1.375rem; --t-h2:1.75rem; --t-h1:clamp(2.5rem,5.2vw,4rem);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-height:1.65}
+.kp{background:var(--c-ivory)}
+/* Buttons: ein System, flach, ohne Verlauf/Schatten/Glanz */
+.btn,.btn.kauf,.btn.alt{min-height:48px;padding:0 24px;border-radius:6px;font-size:1rem;font-weight:600;box-shadow:none;background-image:none;text-shadow:none}
+.btn.kauf::after{display:none}
+.btn,.btn.kauf{background:var(--c-pine);color:var(--c-ivory);border:1px solid var(--c-pine)}
+.btn:hover,.btn.kauf:hover{background:var(--c-sage);border-color:var(--c-sage)}
+.btn.alt{background:transparent;color:var(--c-pine);border:1px solid var(--c-pine)}
+.btn.alt:hover{background:var(--c-ivory-2)}
+.btn:active{transform:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--c-gold-ink);outline-offset:3px}
+/* Zurück-Knopf wird schlichter Textlink */
+.homebtn{background:none;border:0;padding:0;border-radius:0;color:var(--c-sage);font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.homebtn:hover{background:none;color:var(--c-pine)}
+.kp .krumen{color:var(--c-soft)}
+.kp .krumen a{color:var(--c-sage)}
+/* Kopf */
+.kp .bild img{border-radius:4px;box-shadow:none;outline:1px solid var(--c-line);outline-offset:6px}
+.kp .ueber{color:var(--c-gold-ink);font-size:var(--t-b);font-weight:600;font-style:normal;letter-spacing:.06em;text-transform:uppercase;font-family:ui-sans-serif,system-ui,sans-serif;font-size:.8125rem}
+.kp h1{font-size:var(--t-h1);color:var(--c-pine);letter-spacing:-.01em}
+.kp .kw{gap:0;margin-top:14px}
+.kp .kw li{background:none;border:0;border-radius:0;padding:0 14px 0 0;margin-right:14px;border-right:1px solid var(--c-line);font-weight:500;color:var(--c-soft);font-size:var(--t-s)}
+.kp .kw li:last-child{border-right:0}
+.kp .kern{font-size:var(--t-l);line-height:1.5;color:var(--c-ink)}
+.kp .rat{background:none;border-left:3px solid var(--c-gold);border-radius:0;padding:2px 0 2px 18px;font-size:var(--t-b)}
+.kp .acts{gap:12px;align-items:center}
+/* Fließtext */
+.kp .mehr h2{font-size:var(--t-h2);color:var(--c-pine);margin:40px 0 8px;letter-spacing:-.005em}
+.kp .mehr p{font-size:var(--t-b);max-width:68ch}
+/* Kombinationen: Liste statt Kartenraster */
+.kp .kombi{gap:0 40px;margin-top:14px}
+.kp .kombi li{background:none;border:0;border-top:1px solid var(--c-line);border-radius:0;padding:12px 0 14px;font-size:var(--t-s);line-height:1.55;color:var(--c-ink)}
+.kp .kombi a{font-weight:600;color:var(--c-sage);text-decoration:none;display:block;font-size:var(--t-b)}
+.kp .kombi a:hover{text-decoration:underline}
+/* Buch-Hinweis und Einsteiger-Hinweis: flache Flächen */
+.kp .buch{background:var(--c-ivory-2);border:0;border-radius:6px;padding:24px}
+.kp .buch img{box-shadow:none;border-radius:3px}
+.kp .buch h2{color:var(--c-pine)}
+.kp .einst-hint{background:none;border:0;border-top:1px solid var(--c-line);border-radius:0;padding:16px 0}
+.kp .einst-hint .btn{min-height:44px}
+.kp .nav2 a{color:var(--c-sage)}
+.kp .note-kauf,.kp .note-kauf a{color:var(--c-soft)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* Schriftfarbe der Buttons sicher setzen (überschreibt Altregeln aus cartae-extras.css) */
+.kp .btn,.kp .btn.kauf{color:var(--c-ivory)!important;background-image:none!important;box-shadow:none!important}
+.kp .btn.alt{color:var(--c-pine)!important;background:transparent!important}
+.kp .einst-hint{background:none!important;border-top:1px solid var(--c-line)!important;border-radius:0!important;padding:18px 0!important}
+
+/* ===== Startseite ===== */
+.hero-neu{background:var(--c-ivory)!important}
+.hero-neu .zier{display:none}
+.hero-neu .k{box-shadow:none!important;outline:1px solid var(--c-line);outline-offset:4px}
+.btn.kauf,.btn,.cta{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+.btn.kauf,.btn{background:var(--c-pine)!important;color:var(--c-ivory)!important;border:1px solid var(--c-pine)!important;border-radius:6px!important}
+.btn.kauf:hover,.btn:hover{background:var(--c-sage)!important}
+.btn.alt{background:transparent!important;color:var(--c-pine)!important}
+.nacht .btn,.close .btn,.nl .btn{background:var(--c-gold)!important;color:var(--c-pine)!important;border-color:var(--c-gold)!important}
+.kaufleiste{box-shadow:none!important;border-top:1px solid var(--c-line);background:var(--c-ivory)!important;backdrop-filter:none!important}
+.chip,.legung .offer{box-shadow:none!important;border:1px solid var(--c-line)}
+.paket{background-image:none!important}
+.paket-bilder img,.pf{box-shadow:none!important}
+.price,.tl{background:var(--c-ivory)!important}
+.nl{background:var(--c-ivory-2)!important}
+/* Startseite, Runde 2 */
+.pill.gold{background:var(--c-pine)!important;background-image:none!important;color:var(--c-ivory)!important;border:1px solid var(--c-pine)!important;box-shadow:none!important;border-radius:6px!important;text-shadow:none!important}
+.pill.gold:hover{background:var(--c-sage)!important}
+.aktion{background:var(--c-pine)!important;background-image:none!important;box-shadow:none!important;color:var(--c-ivory)}
+.aktion b,.aktion .aktion-zeit{color:var(--c-gold)}
+.aktion a{background:var(--c-gold)!important;background-image:none!important;color:var(--c-pine)!important;border-radius:6px!important}
+.aktion a.rnlink{background:transparent!important;color:var(--c-gold)!important;border:1px solid var(--c-gold);animation:none!important}
+/* Startseite, Runde 3: Textfarbe in Buttons, Barockrahmen flach */
+.btn *,.pill.gold *{color:inherit!important}
+.nacht .btn *,.close .btn *,.nl .btn *{color:var(--c-pine)!important}
+.rahmen{border:1px solid var(--c-line)!important;border-image:none!important;background:var(--c-ivory)!important;border-radius:6px;padding:0!important}
+.rahmen::before,.rahmen::after{display:none!important}
+.buch::after{display:none!important}
+.buch .rahmen{padding:0!important}
+.passepartout{background:none!important;box-shadow:none!important;padding:0!important}
+.passepartout .blatt{background:var(--c-ivory)!important;box-shadow:none!important;padding:clamp(20px,2.4vw,32px)!important}
+.buch .fig .cover img{box-shadow:none!important;outline:1px solid var(--c-line);outline-offset:3px}
+.buch .fig .siegel{background:var(--c-gold)!important;background-image:none!important;color:var(--c-pine)!important}
+/* Runde 4: überschreibt dw-kontrast.css (dunkle Schrift auf Gold) – unsere Buttons sind Tannengrün */
+body .btn.kauf,body .btn.kauf *,body .pill.gold,body .pill.gold *{color:var(--c-ivory)!important}
+body .nacht .btn.kauf,body .nacht .btn.kauf *,body .close .btn.kauf,body .close .btn.kauf *,body .nl .btn.kauf,body .nl .btn.kauf *,body .aktion a,body .aktion a *{color:var(--c-pine)!important}
+body .aktion a.rnlink{color:var(--c-gold)!important}
+/* Runde 5 */
+.nacht .btn,.nacht .btn.kauf,.close .btn,.nl .btn{background-image:none!important;box-shadow:none!important;background:var(--c-gold)!important;border-color:var(--c-gold)!important}
+.buch,.buch .rahmen,.buch .passepartout .blatt{box-shadow:none!important}
+.hero-neu .k,.kart,.lb-img{box-shadow:none!important}
+/* Tannenbaum weiter rechts, Tageskarte-per-Mail-Karte darunter */
+#cartae-hinweis-k.fk{left:calc(100% + 134px)}
+@media (min-width:1560px){
+  .cm-karte{left:calc(100% + 173px);top:calc(62% + 340px);transform:translateY(-50%) rotate(0deg)}
+  .cm-karte:hover{transform:translateY(-50%)}
+}
+@media (min-width:1400px){#cartae-hinweis-k.sb{right:-48px}}
+@media (min-width:1560px){.cm-karte{left:calc(100% + 186px)}}
+/* Positionen von Massimo per Verschiebe-Werkzeug festgelegt (13.12.2026, Fenster ca. 1833 px breit) */
+@media (min-width:900px){
+  #cartae-silv{translate:227px 10px}
+  #cu-knopf{translate:-8px 227px}
+}
+@media (min-width:1400px){#cartae-hinweis-k.fk,#cartae-hinweis-k.sb{translate:173px 10px}}
+@media (min-width:1560px){.cm-karte{translate:90px 101px}}
