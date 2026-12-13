@@ -113,3 +113,7 @@ html body .buch .klein{min-height:0}
   html body .buecher .buch:not(:last-child) .klein{min-height:calc(3.1em + 15px)}
   html body .buecher .buch .proseite{min-height:1.55em;margin-top:14px}
 }
+
+/* Moses-Leiste im Cartae-Grün */
+html body #cartae-moses{background:#1E3328!important;color:#D4AE5E!important;border-bottom:0!important}
+html body #cartae-moses a{background:#D4AE5E!important;color:#1E3328!important;border-radius:6px!important}

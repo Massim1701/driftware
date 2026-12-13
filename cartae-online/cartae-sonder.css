@@ -1,0 +1,16 @@
+/* Cartae Design: Geschenk- und App-Seiten */
+html body .aktion{background:#1E3328;background-image:none;border-bottom:0;color:#FBF6EC}
+html body .aktion b,html body .aktion .aktion-zeit{color:#D4AE5E}
+html body .aktion a{background:#D4AE5E;background-image:none;color:#1E3328;border-radius:6px}
+html body .btn{background:#1E3328;background-image:none;color:#FBF6EC;box-shadow:none;border-radius:6px;text-shadow:none;font-weight:600}
+html body .btn *{color:inherit}
+html body .btn:hover{background:#2C5A44}
+html body .btn.alt{background:transparent;color:#1E3328;border:1px solid #1E3328}
+html body{--ground:#FBF6EC}
+html body.app,html body{background-color:#FBF6EC}
+html body .hero{background:#FBF6EC}
+html body .pill.android{background:#1E3328;border-color:#1E3328;color:#FBF6EC}
+html body .schritte li,html body form{border-radius:6px}
+/* Moses-Leiste im Cartae-Grün */
+html body #cartae-moses{background:#1E3328!important;color:#D4AE5E!important;border-bottom:0!important}
+html body #cartae-moses a{background:#D4AE5E!important;color:#1E3328!important;border-radius:6px!important}

@@ -1,0 +1,24 @@
+/* Cartae Design: Anleitungsseiten (Lenormand/Tarot ausdrucken) im Markenstil: Elfenbein, Tannengrün, Salbei, Gold, Serifenüberschriften */
+:root{--bg:#FBF6EC;--ink:#22221d;--mut:#5B5A4E;--blue:#2C5A44;--rule:#D9CDB0;--warn:#7A5A18;--warnbg:#F3EBD8;--ok:#2C5A44}
+body{font-size:18px;line-height:1.65}
+h1,h2,h3,.weg>h2,h2.abs{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;color:#1E3328}
+h1{font-weight:500;letter-spacing:-.01em}
+#nav a:hover{background:#F3EBD8}
+#nav a.on{background:#F3EBD8;color:#1E3328;border-left-color:#D4AE5E}
+.hinweis{border-left:3px solid #D4AE5E;border-radius:0;background:none;padding:4px 0 4px 18px}
+.schritt{background:none;border:1px solid var(--rule);border-radius:6px}
+.nr{background:#1E3328;border-radius:6px;font-weight:600}
+.btn{background:#1E3328;border-radius:6px;font-weight:600;font-size:20px}
+.btn.zwei{background:transparent;color:#1E3328;border:1px solid #1E3328}
+.wahlweg a{background:none;border:1px solid var(--rule);border-radius:6px}
+.wahlweg a b{color:#1E3328;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:500}
+.wahlweg a:hover{background:#F3EBD8}
+.weg>h2{border-bottom:1px solid var(--rule)}
+.opt{background:none;border:1px solid var(--rule);border-radius:6px}
+.opt.top{background:#F3EBD8;border-color:#2C5A44}
+.zitat{background:#F3EBD8;border-left:3px solid #D4AE5E;border-radius:0}
+figure img{box-shadow:none;outline:1px solid var(--rule);outline-offset:3px;border-radius:4px}
+a:focus-visible,.btn:focus-visible{outline:3px solid #7A5A18;outline-offset:3px}
+/* Moses-Leiste im Cartae-Grün */
+html body #cartae-moses{background:#1E3328!important;color:#D4AE5E!important;border-bottom:0!important}
+html body #cartae-moses a{background:#D4AE5E!important;color:#1E3328!important;border-radius:6px!important}
