@@ -80,3 +80,14 @@ body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-heig
 .aktion b,.aktion .aktion-zeit{color:var(--c-gold)}
 .aktion a{background:var(--c-gold)!important;background-image:none!important;color:var(--c-pine)!important;border-radius:6px!important}
 .aktion a.rnlink{background:transparent!important;color:var(--c-gold)!important;border:1px solid var(--c-gold);animation:none!important}
+/* Startseite, Runde 3: Textfarbe in Buttons, Barockrahmen flach */
+.btn *,.pill.gold *{color:inherit!important}
+.nacht .btn *,.close .btn *,.nl .btn *{color:var(--c-pine)!important}
+.rahmen{border:1px solid var(--c-line)!important;border-image:none!important;background:var(--c-ivory)!important;border-radius:6px;padding:0!important}
+.rahmen::before,.rahmen::after{display:none!important}
+.buch::after{display:none!important}
+.buch .rahmen{padding:0!important}
+.passepartout{background:none!important;box-shadow:none!important;padding:0!important}
+.passepartout .blatt{background:var(--c-ivory)!important;box-shadow:none!important;padding:clamp(20px,2.4vw,32px)!important}
+.buch .fig .cover img{box-shadow:none!important;outline:1px solid var(--c-line);outline-offset:3px}
+.buch .fig .siegel{background:var(--c-gold)!important;background-image:none!important;color:var(--c-pine)!important}
