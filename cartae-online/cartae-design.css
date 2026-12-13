@@ -100,12 +100,11 @@ html body #cartae-hinweis-k.fk{left:calc(100% + 134px)}
   html body .cm-karte{left:calc(100% + 173px);top:calc(62% + 340px);transform:translateY(-50%) rotate(0deg)}
   html body .cm-karte:hover{transform:translateY(-50%)}
 }
-@media (min-width:1400px){html body #cartae-hinweis-k.sb{right:-48px}}
 @media (min-width:1560px){html body .cm-karte{left:calc(100% + 186px)}}
 /* Positionen von Massimo per Verschiebe-Werkzeug festgelegt (13.12.2026, Fenster ca. 1833 px breit) */
 @media (min-width:900px){
   #cartae-silv{translate:227px 10px}
   #cu-knopf{translate:-8px 227px}
 }
-@media (min-width:1400px){html body #cartae-hinweis-k.fk,html body #cartae-hinweis-k.sb{translate:173px 10px}}
+@media (min-width:1400px){html body #cartae-hinweis-k.fk{translate:173px 10px}}
 @media (min-width:1560px){html body .cm-karte{translate:90px 101px}}
