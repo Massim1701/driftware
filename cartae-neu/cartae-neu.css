@@ -112,5 +112,5 @@ body .aktion a.rnlink{color:var(--c-gold)!important}
   #cartae-silv{translate:227px 10px}
   #cu-knopf{translate:-8px 227px}
 }
-@media (min-width:1400px){#cartae-hinweis-k.sb{translate:173px 10px}}
+@media (min-width:1400px){#cartae-hinweis-k.fk,#cartae-hinweis-k.sb{translate:173px 10px}}
 @media (min-width:1560px){.cm-karte{translate:90px 101px}}
