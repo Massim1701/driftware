@@ -55,3 +55,20 @@ body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-heig
 .kp .btn.alt{color:var(--c-pine)!important;background:transparent!important}
 .kp .einst-hint{background:none!important;border-top:1px solid var(--c-line)!important;border-radius:0!important;padding:18px 0!important}
 .entwurf+.top,.entwurf~.top{top:36px}
+
+/* ===== Startseite ===== */
+.hero-neu{background:var(--c-ivory)!important}
+.hero-neu .zier{display:none}
+.hero-neu .k{box-shadow:none!important;outline:1px solid var(--c-line);outline-offset:4px}
+.btn.kauf,.btn,.cta{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+.btn.kauf,.btn{background:var(--c-pine)!important;color:var(--c-ivory)!important;border:1px solid var(--c-pine)!important;border-radius:6px!important}
+.btn.kauf:hover,.btn:hover{background:var(--c-sage)!important}
+.btn.alt{background:transparent!important;color:var(--c-pine)!important}
+.nacht .btn,.close .btn,.nl .btn{background:var(--c-gold)!important;color:var(--c-pine)!important;border-color:var(--c-gold)!important}
+.kaufleiste{box-shadow:none!important;border-top:1px solid var(--c-line);background:var(--c-ivory)!important;backdrop-filter:none!important}
+.chip,.legung .offer{box-shadow:none!important;border:1px solid var(--c-line)}
+.paket{background-image:none!important}
+.paket-bilder img,.pf{box-shadow:none!important}
+.price,.tl{background:var(--c-ivory)!important}
+.nl{background:var(--c-ivory-2)!important}
+.entwurf{position:relative;z-index:50}
