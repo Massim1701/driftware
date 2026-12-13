@@ -91,3 +91,7 @@ body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-heig
 .passepartout .blatt{background:var(--c-ivory)!important;box-shadow:none!important;padding:clamp(20px,2.4vw,32px)!important}
 .buch .fig .cover img{box-shadow:none!important;outline:1px solid var(--c-line);outline-offset:3px}
 .buch .fig .siegel{background:var(--c-gold)!important;background-image:none!important;color:var(--c-pine)!important}
+/* Runde 4: überschreibt dw-kontrast.css (dunkle Schrift auf Gold) – unsere Buttons sind Tannengrün */
+body .btn.kauf,body .btn.kauf *,body .pill.gold,body .pill.gold *{color:var(--c-ivory)!important}
+body .nacht .btn.kauf,body .nacht .btn.kauf *,body .close .btn.kauf,body .close .btn.kauf *,body .nl .btn.kauf,body .nl .btn.kauf *,body .aktion a,body .aktion a *{color:var(--c-pine)!important}
+body .aktion a.rnlink{color:var(--c-gold)!important}
