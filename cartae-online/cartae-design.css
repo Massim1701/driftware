@@ -117,3 +117,5 @@ html body .buch .klein{min-height:0}
 /* Moses-Leiste im Cartae-Grün */
 html body #cartae-moses{background:#1E3328!important;color:#D4AE5E!important;border-bottom:0!important}
 html body #cartae-moses a{background:#D4AE5E!important;color:#1E3328!important;border-radius:6px!important}
+/* Startseiten: Moses-Hinweis steckt jetzt in der Aktionsleiste, die schwarz/grüne Extra-Leiste entfällt */
+html body:has(.hero-neu) #cartae-moses{display:none!important}
