@@ -144,3 +144,9 @@ html body .buch .kaufhinweis{margin:10px 0 0;font-size:.875rem;line-height:1.45;
 html body .hero-neu .pill.gruen{background:#2C5A44;background-image:none;box-shadow:none;border-radius:6px;color:#FBF6EC}
 html body .hero-neu .pill.gruen *{color:#FBF6EC}
 html body .hero-neu .pill.rand{background:transparent;box-shadow:none;border-radius:6px;border:1px solid #1E3328;color:#1E3328}
+/* Handy, Unterseiten: Kopfbereich kompakt, damit der Inhalt (Kartenbild, Titel) früher im Bild steht */
+@media (max-width:640px){
+  html body #cartae-moses{display:none!important}
+  html body #cartae-hinweis{font-size:13px;line-height:1.3;padding:6px 12px;gap:4px 8px}
+  html body #cartae-hinweis a{padding:2px 12px}
+}
