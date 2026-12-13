@@ -72,3 +72,11 @@ body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-heig
 .price,.tl{background:var(--c-ivory)!important}
 .nl{background:var(--c-ivory-2)!important}
 .entwurf{position:relative;z-index:50}
+/* Startseite, Runde 2 */
+.entwurf{position:fixed;left:12px;bottom:12px;z-index:60;padding:6px 12px;border-radius:4px;text-align:left;font-size:.8125rem;max-width:calc(100vw - 24px)}
+.pill.gold{background:var(--c-pine)!important;background-image:none!important;color:var(--c-ivory)!important;border:1px solid var(--c-pine)!important;box-shadow:none!important;border-radius:6px!important;text-shadow:none!important}
+.pill.gold:hover{background:var(--c-sage)!important}
+.aktion{background:var(--c-pine)!important;background-image:none!important;box-shadow:none!important;color:var(--c-ivory)}
+.aktion b,.aktion .aktion-zeit{color:var(--c-gold)}
+.aktion a{background:var(--c-gold)!important;background-image:none!important;color:var(--c-pine)!important;border-radius:6px!important}
+.aktion a.rnlink{background:transparent!important;color:var(--c-gold)!important;border:1px solid var(--c-gold);animation:none!important}
