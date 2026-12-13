@@ -111,6 +111,6 @@ html body #cartae-hinweis-k.fk{left:calc(100% + 134px)}
 /* Bücher-Karten: Blick-ins-Buch, Buttons und Links stehen in allen drei Karten auf gleicher Höhe */
 html body .buch .klein{min-height:0}
 @media (min-width:901px){
-  html body .buecher .buch:not(:last-child) .klein{min-height:calc(3.1em + 12px)}
+  html body .buecher .buch:not(:last-child) .klein{min-height:calc(3.1em + 15px)}
   html body .buecher .buch .proseite{min-height:1.55em;margin-top:14px}
 }
