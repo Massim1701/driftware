@@ -119,3 +119,8 @@ html body #cartae-moses{background:#1E3328!important;color:#D4AE5E!important;bor
 html body #cartae-moses a{background:#D4AE5E!important;color:#1E3328!important;border-radius:6px!important}
 /* Startseiten: Moses-Hinweis steckt jetzt in der Aktionsleiste, die schwarz/grüne Extra-Leiste entfällt */
 html body:has(.hero-neu) #cartae-moses{display:none!important}
+/* Handy: Aktionsleiste auf Text und einen Knopf beschränken, damit sie nicht drei Zeilen hoch wird */
+@media (max-width:640px){
+  html body .aktion a.rnlink{display:none}
+  html body .aktion{padding:5px 12px;gap:4px 12px;font-size:.78rem;min-height:0}
+}
