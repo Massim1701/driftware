@@ -67,7 +67,6 @@ body{background:var(--c-ivory);color:var(--c-ink);font-size:var(--t-b);line-heig
 .paket{background-image:none!important}
 .paket-bilder img,.pf{box-shadow:none!important}
 .price,.tl{background:var(--c-ivory)!important}
-.nl{background:var(--c-ivory-2)!important}
 /* Startseite, Runde 2 */
 .pill.gold{background:var(--c-pine)!important;background-image:none!important;color:var(--c-ivory)!important;border:1px solid var(--c-pine)!important;box-shadow:none!important;border-radius:6px!important;text-shadow:none!important}
 .pill.gold:hover{background:var(--c-sage)!important}
