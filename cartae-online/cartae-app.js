@@ -80,3 +80,52 @@
   var ft = document.querySelector("footer");
   if (ft && ft.parentNode) ft.parentNode.insertBefore(s, ft); else document.body.appendChild(s);
 })();
+
+/* Einblendung Promo-Codes (14.12.2026): 10 App-Store-Codes per Mail, endet 12.01.2027 oder wenn der Hinweis entfernt wird */
+(function () {
+  if (document.getElementById("cartae-code")) return;
+  if (Date.now() >= Date.parse("2027-01-12T00:00:00+01:00")) return;
+  var p = location.pathname;
+  if (/\/app\/?$/.test(p) || /(impressum|datenschutz|privacy|widerruf|verkaufsbedingungen|disclaimer|politica|confidentialite|informativa|danke)/i.test(p)) return;
+  var KEY = "cartae-code-zu";
+  try { var z = parseInt(localStorage.getItem(KEY) || "0", 10); if (z && Date.now() < z) return; } catch (e) {}
+  var L = (document.documentElement.lang || "de").slice(0, 2);
+  var T = {
+    de: { k: "10 Codes zu verschenken", h: "Die Cartae App gratis", t: "Die Lenormand-App für iPhone kostet sonst 2,99 €. Schreib uns eine Mail, wer zuerst kommt, bekommt einen Code.", b: "Code per Mail anfordern", z: "Schließen", s: "Cartae App-Code", m: "Hallo, ich möchte gern einen Cartae-Code.\n\nMein Vorname:\n" },
+    en: { k: "10 codes to give away", h: "The Cartae app for free", t: "The Lenormand app for iPhone normally costs €2.99. Send us an email, first come, first served.", b: "Request a code by email", z: "Close", s: "Cartae app code", m: "Hello, I would like a Cartae code.\n\nMy first name:\n" },
+    es: { k: "10 códigos de regalo", h: "La app Cartae gratis", t: "La app de Lenormand para iPhone cuesta 2,99 €. Escríbenos un correo, quien llegue primero se lleva un código.", b: "Pedir un código por correo", z: "Cerrar", s: "Código de la app Cartae", m: "Hola, me gustaría recibir un código de Cartae.\n\nMi nombre:\n" },
+    it: { k: "10 codici in regalo", h: "L'app Cartae gratis", t: "L'app di Lenormand per iPhone costa 2,99 €. Scrivici un'e-mail, chi arriva prima riceve un codice.", b: "Richiedi un codice via e-mail", z: "Chiudi", s: "Codice app Cartae", m: "Ciao, vorrei un codice Cartae.\n\nIl mio nome:\n" },
+    fr: { k: "10 codes à offrir", h: "L'appli Cartae gratuite", t: "L'appli Lenormand pour iPhone coûte 2,99 €. Écris-nous un e-mail, premier arrivé, premier servi.", b: "Demander un code par e-mail", z: "Fermer", s: "Code appli Cartae", m: "Bonjour, je voudrais un code Cartae.\n\nMon prénom :\n" }
+  };
+  var x = T[L] || T.de;
+  var st = document.createElement("style");
+  st.textContent =
+    "#cartae-code{position:fixed;right:16px;bottom:16px;z-index:40;width:min(340px,calc(100vw - 32px));box-sizing:border-box;padding:18px 20px 18px;border-radius:16px;background:#1E3328;color:#FBF6EC;border:1px solid #D4AE5E;box-shadow:0 12px 36px rgba(0,0,0,.35);font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;transform:translateY(24px);opacity:0;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .5s}" +
+    "#cartae-code.an{transform:none;opacity:1}" +
+    "#cartae-code .ck{font:700 11px/1.2 ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#D4AE5E;margin:0 26px 6px 0}" +
+    "#cartae-code h2{font-weight:500;font-size:1.4rem;line-height:1.15;margin:0 0 6px;color:#FBF6EC}" +
+    "#cartae-code p{margin:0 0 14px;font-size:.98rem;line-height:1.4;color:#E4DECF}" +
+    "#cartae-code a.cb{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:999px;background:#D4AE5E;color:#1E3328;font:600 1rem/1.1 ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;text-decoration:none;text-align:center}" +
+    "#cartae-code a.cb:hover{background:#E6C36A}" +
+    "#cartae-code button{position:absolute;right:8px;top:8px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#FBF6EC;font-size:22px;line-height:1;cursor:pointer}" +
+    "#cartae-code button:hover{background:rgba(255,255,255,.12)}" +
+    "#cartae-code a:focus-visible,#cartae-code button:focus-visible{outline:3px solid #D4AE5E;outline-offset:2px}" +
+    "@media(max-width:640px){#cartae-code{right:10px;left:10px;bottom:10px;width:auto}}" +
+    "@media(prefers-reduced-motion:reduce){#cartae-code{transition:none}}";
+  document.head.appendChild(st);
+  var d = document.createElement("aside");
+  d.id = "cartae-code";
+  d.setAttribute("aria-labelledby", "cartae-code-h");
+  var href = "mailto:info@driftware.online?subject=" + encodeURIComponent(x.s) + "&body=" + encodeURIComponent(x.m);
+  d.innerHTML = '<p class="ck"></p><h2 id="cartae-code-h"></h2><p class="ct"></p><a class="cb"></a><button type="button"></button>';
+  d.querySelector(".ck").textContent = x.k;
+  d.querySelector("h2").textContent = x.h;
+  d.querySelector(".ct").textContent = x.t;
+  var a = d.querySelector("a"); a.textContent = x.b; a.href = href;
+  var bt = d.querySelector("button"); bt.textContent = "×"; bt.setAttribute("aria-label", x.z);
+  function zu(tage) { try { localStorage.setItem(KEY, String(Date.now() + tage * 864e5)); } catch (e) {} d.classList.remove("an"); setTimeout(function () { if (d.parentNode) d.parentNode.removeChild(d); }, 600); }
+  bt.addEventListener("click", function () { zu(3); });
+  a.addEventListener("click", function () { zu(30); });
+  function show() { document.body.appendChild(d); setTimeout(function () { d.classList.add("an"); }, 30); }
+  setTimeout(show, 5000);
+})();
