@@ -42,11 +42,25 @@ table.fr td:first-child{white-space:nowrap;color:var(--gold);font-weight:600}
 table.fr td.q{font-style:italic;font-size:1.05rem}
 @media(max-width:640px){table.fr th:nth-child(4),table.fr td:nth-child(4){display:none}}
 .note{margin-top:1.6em;padding:1em 1.2em;background:var(--sage-l);border-radius:12px;color:var(--ink)}
+.aktion{background:#1E3328;color:#F3F5F1;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 16px;padding:8px 14px;font-size:.92rem;line-height:1.3;text-align:center}
+.aktion b,.aktion .aktion-zeit{color:#E3B85C}.aktion .aktion-zeit{font-variant-numeric:tabular-nums;font-weight:700}
+.aktion a{background:#E3B85C;color:#1E3328;padding:5px 14px;border-radius:6px;text-decoration:none;font-weight:600;white-space:nowrap}
+.aktion-aus .aktion,.aktion-aus .akt{display:none!important}
+.paket{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,32px);align-items:center;margin-top:2.4em;padding:clamp(16px,2.6vw,26px);background:#fff;border-radius:14px}
+.paket-bilder{display:flex;gap:10px}.paket-bilder img{width:84px;border-radius:4px;box-shadow:0 6px 16px rgba(31,43,37,.2)}
+.paket .eb{font-size:.85rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--sage);margin:0}
+.paket h3{font-size:clamp(1.2rem,1rem + .8vw,1.5rem);margin:.2em 0 0;letter-spacing:-.02em}
+.paket .vt{font-size:.9rem;color:var(--soft);margin-top:.6em}.paket .vt span+span::before{content:" · "}
+.paket-kauf{text-align:center}.paket-kauf .alt{margin:0;color:var(--soft);font-size:.92rem}
+.paket-preis{font-size:2.4rem;font-weight:700;letter-spacing:-.03em;line-height:1.1;color:var(--ink)}
+.paket-kauf .btn{margin-top:.7em}
+@media(max-width:760px){.paket{grid-template-columns:1fr;text-align:left}.paket-kauf{text-align:left}}
 footer{border-top:1px solid #D7DFD9;padding:28px var(--m) 40px;color:var(--soft);font-size:.92rem;text-align:center}
-footer a{color:var(--soft);margin:0 .6em}
+footer a{color:var(--soft);margin:0 .6em}footer p a{margin:0}
 </style>
 </head>
 <body>
+<div class="aktion" id="aktion" role="region"><span><b>Oferta hasta el 31.12.:</b> Los dos libros por solo 29,99 € en lugar de 35 €. Termina en <span class="aktion-zeit">…</span></span><a href="#paket">Conseguirlos</a></div>
 <header class="top"><a class="brand" href="/es/">Lenormand &amp; Tarot</a><nav aria-label="Menu"><a href="/es/">Inicio</a><a href="/es/aprender/">Aprender</a><a href="/Tarot/es/">Cartas</a><a href="/es/#buch">Libros</a></nav></header>
 <main>
 <div class="hero"><div>
@@ -56,11 +70,13 @@ footer a{color:var(--soft);margin:0 .6em}
 <div class="btns"><a class="btn" href="/api/kaufen?p=tarot-es&amp;utm_source=buchseite&amp;utm_medium=page&amp;utm_campaign=tarot-buch">Comprar ahora, 20 €</a><a class="btn alt" href="/api/probe?f=tarot-es&amp;u=tarot-buch" target="_blank" rel="noopener">Muestra (14 páginas gratis)</a></div>
 <dl class="facts"><dt>Título</dt><dd>El primer paso en el tarot</dd><dt>Formato</dt><dd>PDF al instante</dd><dt>Extensión</dt><dd>348 páginas</dd><dt>Cartas</dt><dd>Las 78 cartas</dd><dt>Precio</dt><dd>20 €</dd><dt>Muestra</dt><dd>14 páginas gratis</dd><dt>Pago</dt><dd>Seguro con Stripe</dd></dl></div>
 <img class="cover" src="/img/cover-tarot-es.jpg" alt="El primer paso en el tarot" width="600" height="900"></div>
+<div class="paket" id="paket" role="group" aria-label="Los dos libros juntos"><div class="paket-bilder" aria-hidden="true"><img src="/img/cover-sch-es.jpg" alt="" width="84" height="130"><img src="/img/cover-tarot-es.jpg" alt="" width="84" height="130"></div><div><p class="eb">Los dos libros juntos</p><h3>Lenormand y tarot en un solo pedido.</h3><p style="margin:.5em 0 0">Dos libros en PDF con 492 páginas en total, un clic, ambas descargas al instante.</p><p class="vt"><span>Descarga inmediata</span> <span>Pago seguro con Stripe</span> <span>Muestras gratis</span></p></div><div class="paket-kauf"><p class="alt akt">en lugar de <s>35 €</s></p><div class="paket-preis"><span data-reg="35">29,99</span> €</div><p class="alt akt"><b>14 % menos, solo hasta el 31.12.</b></p><a class="btn" href="/api/kaufen?p=paket-es&amp;utm_source=buchseite&amp;utm_medium=page&amp;utm_campaign=paket">Comprar los dos libros</a></div></div>
 <h2>Qué contiene el libro</h2><ul class="pts"><li>Las 78 cartas: cada una con imagen, dos páginas de texto y una de notas</li><li>Un camino de práctica para cada carta, de la primera mirada a la lectura</li><li>La baraja es gratis para imprimir; el PDF también se lee en pantalla</li><li>Solo en PDF, para imprimir tú mismo</li></ul>
 <h2>¿Para quién es el libro?</h2><p>Para quien quiere aprender tarot desde cero. No hacen falta conocimientos previos. Trabajas carta por carta y escribes tus propias impresiones en las páginas de notas.</p>
 <h2>Un vistazo al libro</h2><div class="blick"><img src="/img/blick/tarot-es-1.webp" alt="Página del libro de tarot El primer paso en el tarot 1" loading="lazy"><img src="/img/blick/tarot-es-2.webp" alt="Página del libro de tarot El primer paso en el tarot 2" loading="lazy"><img src="/img/blick/tarot-es-3.webp" alt="Página del libro de tarot El primer paso en el tarot 3" loading="lazy"></div>
 <h2>También gratis</h2><ul class="pts"><li><a href="/Tarot/es/">Cartas de tarot para imprimir, las 78 en PDF</a></li><li><a href="/es/aprender/">Aprende a interpretar cartas, en un minuto</a></li><li><a href="/es/#buch">El libro de Lenormand: 36 llaves hacia lo invisible</a></li></ul>
 </main>
 <footer><a href="/impressum.html">Aviso legal (alemán)</a><a href="/es/politica-de-privacidad/">Privacidad</a><a href="/es/condiciones/">Condiciones</a><a href="/es/desistimiento/">Desistimiento</a><p>© 2026 Driftware. Cartae es un producto de <a href="https://driftware.online/">Driftware</a>.</p></footer>
+<script src="/cartae-aktion.js"></script>
 </body>
 </html>
