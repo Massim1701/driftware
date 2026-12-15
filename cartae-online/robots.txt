@@ -11,7 +11,7 @@ User-agent: serpstatbot
 User-agent: MegaIndex
 Disallow: /
 
-# OpenAI: Suche und Link-Abrufe erlaubt, Modelltraining gesperrt
+# OpenAI: Suche und Link-Abrufe erlaubt, Modelltraining nur fuer die KI-Verzeichnisse erlaubt, sonst gesperrt
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /api/
@@ -21,6 +21,8 @@ Allow: /
 Disallow: /api/
 
 User-agent: GPTBot
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /
 
 User-agent: *
