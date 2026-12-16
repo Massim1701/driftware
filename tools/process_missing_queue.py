@@ -265,6 +265,9 @@ def discogs_release(release_id):
 
 
 def _yt_dlp_search(query, player_client=None):
+    # 16.12.2026: yt-dlp (Scraping) ist aus, YouTube hat uns angemahnt. Mit YT_NUR_API=1 laeuft die Suche nur ueber die offizielle Data-API.
+    if os.environ.get("YT_NUR_API"):
+        return None
     cmd = ["yt-dlp", query, "--dump-json", "--skip-download", "--no-warnings"]
     if player_client:
         cmd += ["--extractor-args", f"youtube:player_client={player_client}"]
