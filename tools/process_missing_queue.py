@@ -21,6 +21,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dubletten  # gemeinsame, tolerante Dublettenpruefung (08.11.2026)
@@ -224,9 +225,27 @@ def catalog_path_for_year(year):
     return None
 
 
+def such_name(text):
+    """Suchbegriff nur aus Interpret bzw. Titel: kaputte Umlaute reparieren, Klammern und alles ab feat./ft./featuring
+    weg, Sonderzeichen weg, Akzente weg. Nur fuer die Suche, der Katalogeintrag behaelt den Originalnamen (18.12.2026)."""
+    t = text or ""
+    try:
+        t = t.encode("latin-1").decode("utf-8")   # GestÃ¶rt -> Gestoert-Fall (Mojibake)
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        pass
+    t = re.sub(r"[\(\[\{][^\)\]\}]*[\)\]\}]", " ", t)
+    t = re.split(r"\s+(?:feat\.?|ft\.?|featuring)\s+", t, maxsplit=1, flags=re.I)[0]
+    t = "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c))
+    t = re.sub(r"[\x27\u2019\u2018`]", "", t)   # Apostroph: Dont statt Don t
+    t = re.sub(r"[^\w\s]|_", " ", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t or (text or "").strip()
+
+
 def discogs_search(artist, title):
     if not DISCOGS_TOKEN:
         return None
+    artist, title = such_name(artist), such_name(title)
     q = urllib.parse.urlencode({
         "artist": artist,
         "track": title,
@@ -280,6 +299,7 @@ def _yt_dlp_search(query, player_client=None):
 
 def _youtube_candidates(artist, title):
     """Bis zu 5 YouTube-Treffer (yt-dlp-JSON). Mit Android-Client-Retry, siehe search_youtube."""
+    artist, title = such_name(artist), such_name(title)
     query = f"ytsearch5:{artist} {title}"
     out = _yt_dlp_search(query)
     if out is None:
