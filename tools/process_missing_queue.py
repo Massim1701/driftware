@@ -22,6 +22,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import unicodedata
+import difflib
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dubletten  # gemeinsame, tolerante Dublettenpruefung (08.11.2026)
@@ -408,15 +409,23 @@ def _words(text):
     return {w for w in re.findall(r"[a-z0-9]+", (text or "").lower()) if len(w) > 2}
 
 
+def _aehnlich(wort, menge, schwelle=0.8):
+    """Wort kommt (fast) in der Menge vor: gleich oder Aehnlichkeit ab 80 Prozent."""
+    if wort in menge:
+        return True
+    return any(difflib.SequenceMatcher(None, wort, h).ratio() >= schwelle for h in menge)
+
+
 def youtube_match(artist, title):
     """Bestes YouTube-Video, das wirklich zum Song passt: mind. die Haelfte der Titelwoerter und
     ein Interpret-Wort im Videotitel/Kanalnamen. Sonst None (lieber nichts als ein falsches Video)."""
-    tw, aw = _words(title), _words(artist)
+    tw, aw = _words(such_name(title)), _words(such_name(artist))
     good = []
     for c in _youtube_candidates(artist, title):
-        hay = _words((c.get("title") or "") + " " + (c.get("channel") or c.get("uploader") or ""))
-        t_hit = not tw or len(tw & hay) >= max(1, len(tw) // 2)
-        a_hit = not aw or bool(aw & hay)
+        hay = _words(such_name((c.get("title") or "") + " " + (c.get("channel") or c.get("uploader") or "")))
+        # aehnlich statt genau: Beonce = Beyonce, kleine Tippfehler im Namen zaehlen als Treffer (18.12.2026)
+        t_hit = not tw or sum(1 for w in tw if _aehnlich(w, hay)) >= max(1, len(tw) // 2)
+        a_hit = not aw or any(_aehnlich(w, hay) for w in aw)
         if t_hit and a_hit and c.get("id"):
             good.append(c)
     for c in good:
