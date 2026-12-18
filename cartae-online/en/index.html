@@ -779,7 +779,7 @@ body{padding-top:40px}.top{top:40px!important}
       <h3 id="lb-name">&nbsp;</h3>
       <p class="lb-kw" id="lb-kw"></p>
       <p class="lb-kern" id="lb-kern"></p>
-      <p class="lb-acts"><a class="btn kauf" id="lb-kauf" href="#buch"></a> <a class="btn alt" id="lb-mehr" href="#buch">More about the book</a></p>
+      <p class="lb-acts"><a class="btn kauf" id="lb-kauf" href="#buch"></a> <a class="btn alt" id="lb-lex" href="#" style="display:none">Full meaning</a> <a class="btn alt" id="lb-mehr" href="#buch">More about the book</a></p>
     </figcaption>
   </figure>
 </div>
@@ -1006,6 +1006,7 @@ document.body.classList.remove('nojs');
     if(k.typ==='l'){kauf.textContent=C.kaufL||'Alle 36 Karten im Buch, 15 €';kauf.href=C.urlL||'/api/kaufen?p=lenormand';}
     else{kauf.textContent=C.kaufT||'Alle 78 Karten im Buch, 20 €';kauf.href=C.urlT||'/api/kaufen?p=tarot';}
     mehr.href=C.buch||'#buch';
+    var lex=document.getElementById('lb-lex');if(lex){if(k.typ==='t'&&k.url){lex.href=k.url;lex.style.display='';}else{lex.style.display='none';}}
     img.alt=(k.typ==='l'?(C.altL||'Lenormandkarte '):(C.altT||'Tarotkarte '))+k.name;
   }
   function zeigeBild(k){

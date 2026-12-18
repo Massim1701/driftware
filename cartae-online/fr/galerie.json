@@ -364,701 +364,857 @@
   "nr": 0,
   "name": "Le Mat",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Mat porte le numéro zéro. Il se trouve avant la première carte et est donc à la fois début et fin de la série. Il représente la confiance, l'ouverture et la disposition à faire quelque chose pour la première fois.",
   "s": "/img/galerie/fr/t-00-s.webp",
-  "g": "/img/galerie/fr/t-00-g.webp"
+  "g": "/img/galerie/fr/t-00-g.webp",
+  "kw": "Début · Confiance · Légèreté",
+  "url": "/fr/cartes-de-tarot/le-mat/"
  },
  {
   "typ": "t",
   "nr": 1,
   "name": "Le Magicien",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Magicien est la carte de l'action. Il ne demande pas si tu es prêt, mais ce que tu veux faire avec ce que tu as devant toi. Volonté, concentration et habileté lui appartiennent. Il représente aussi le fait de connaître ses moyens et de les utiliser avec précision, au lieu d'en être surpris.",
   "s": "/img/galerie/fr/t-01-s.webp",
-  "g": "/img/galerie/fr/t-01-g.webp"
+  "g": "/img/galerie/fr/t-01-g.webp",
+  "kw": "Volonté · Action · Habileté",
+  "url": "/fr/cartes-de-tarot/le-magicien/"
  },
  {
   "typ": "t",
   "nr": 2,
   "name": "La Grande Prêtresse",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Grande Prêtresse représente ce qui n'est pas en vue : l'intuition, le savoir que tu as déjà mais ne sais pas encore nommer, et les choses que tu gardes pour toi. Elle invite à écouter, pas à expliquer.",
   "s": "/img/galerie/fr/t-02-s.webp",
-  "g": "/img/galerie/fr/t-02-g.webp"
+  "g": "/img/galerie/fr/t-02-g.webp",
+  "kw": "Intuition · Calme · Ce qui est caché",
+  "url": "/fr/cartes-de-tarot/la-grande-pretresse/"
  },
  {
   "typ": "t",
   "nr": 3,
   "name": "L'Impératrice",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'Impératrice représente le soin, l'abondance, la sensualité et la force créatrice. C'est la carte de la croissance et de la subsistance. Elle vaut pour les personnes, les projets et les idées. Elle demande : de quoi as-tu besoin pour que quelque chose prospère bien, et que donnes-tu aux autres ?",
   "s": "/img/galerie/fr/t-03-s.webp",
-  "g": "/img/galerie/fr/t-03-g.webp"
+  "g": "/img/galerie/fr/t-03-g.webp",
+  "kw": "Soin · Abondance · Croissance",
+  "url": "/fr/cartes-de-tarot/l-imperatrice/"
  },
  {
   "typ": "t",
   "nr": 4,
   "name": "L'Empereur",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'Empereur représente la structure, la fiabilité et la responsabilité. C'est la carte des règles qui donnent de la sécurité et des décisions dont on assume la responsabilité. Celui qui le tire demande souvent de l'ordre : au travail, dans la vie quotidienne, en famille ou en soi.",
   "s": "/img/galerie/fr/t-04-s.webp",
-  "g": "/img/galerie/fr/t-04-g.webp"
+  "g": "/img/galerie/fr/t-04-g.webp",
+  "kw": "Ordre · Autorité · Responsabilité",
+  "url": "/fr/cartes-de-tarot/l-empereur/"
  },
  {
   "typ": "t",
   "nr": 5,
   "name": "L'Hiérophante",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'Hiérophante représente la tradition, l'enseignement et la communauté. C'est la carte des écoles, des règles, des rituels et des institutions. Il demande : qu'as-tu appris, et de qui ? Que transmets-tu ?",
   "s": "/img/galerie/fr/t-05-s.webp",
-  "g": "/img/galerie/fr/t-05-g.webp"
+  "g": "/img/galerie/fr/t-05-g.webp",
+  "kw": "Enseignement · Tradition · Conseil",
+  "url": "/fr/cartes-de-tarot/l-hierophante/"
  },
  {
   "typ": "t",
   "nr": 6,
   "name": "Les Amoureux",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Les Amoureux représentent la relation, mais surtout la décision. Il s'agit de lien, et il s'agit de ce que tu choisis et de ce que tu exclus par là. La carte demande si un choix s'accorde avec tes valeurs.",
   "s": "/img/galerie/fr/t-06-s.webp",
-  "g": "/img/galerie/fr/t-06-g.webp"
+  "g": "/img/galerie/fr/t-06-g.webp",
+  "kw": "Lien · Décision · Valeurs",
+  "url": "/fr/cartes-de-tarot/les-amoureux/"
  },
  {
   "typ": "t",
   "nr": 7,
   "name": "Le Chariot",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Chariot représente la force de volonté, le progrès et la détermination. C'est la carte qui montre le mouvement après une phase de préparation. Celui qui le tire a souvent la sensation de faire avancer quelque chose ou de résister à des doutes intérieurs.",
   "s": "/img/galerie/fr/t-07-s.webp",
-  "g": "/img/galerie/fr/t-07-g.webp"
+  "g": "/img/galerie/fr/t-07-g.webp",
+  "kw": "Volonté · Progrès · Discipline",
+  "url": "/fr/cartes-de-tarot/le-chariot/"
  },
  {
   "typ": "t",
   "nr": 8,
   "name": "La Force",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Force est la carte de la force intérieure, de la patience et de la compassion. Elle représente un courage qui ne se montre pas bruyamment et le rapport à ses propres impulsions.",
   "s": "/img/galerie/fr/t-08-s.webp",
-  "g": "/img/galerie/fr/t-08-g.webp"
+  "g": "/img/galerie/fr/t-08-g.webp",
+  "kw": "Force intérieure · Patience · Courage",
+  "url": "/fr/cartes-de-tarot/la-force/"
  },
  {
   "typ": "t",
   "nr": 9,
   "name": "L'Ermite",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'Ermite est la carte du recueillement, de la réflexion et de la recherche de réponses intérieures. Il représente une solitude choisie et un conseil qui vient de l'expérience. Celui qui le tire a souvent besoin de distance, de calme ou d'une personne qui lui montre la voie.",
   "s": "/img/galerie/fr/t-09-s.webp",
-  "g": "/img/galerie/fr/t-09-g.webp"
+  "g": "/img/galerie/fr/t-09-g.webp",
+  "kw": "Recueillement · Sagesse · Retrait",
+  "url": "/fr/cartes-de-tarot/l-ermite/"
  },
  {
   "typ": "t",
   "nr": 10,
   "name": "La Roue de Fortune",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Roue de Fortune représente le changement, les cycles, le hasard et les tournants. Quelque chose tourne, le plus souvent poussé de l'extérieur. La carte n'est pas une garantie de chance ou de malchance, mais de mouvement.",
   "s": "/img/galerie/fr/t-10-s.webp",
-  "g": "/img/galerie/fr/t-10-g.webp"
+  "g": "/img/galerie/fr/t-10-g.webp",
+  "kw": "Changement · Cycle · Hasard",
+  "url": "/fr/cartes-de-tarot/la-roue-de-fortune/"
  },
  {
   "typ": "t",
   "nr": 11,
   "name": "La Justice",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Justice représente l'équité, la vérité, la responsabilité et les conséquences des actes. Celui qui la tire se trouve souvent devant une décision où il s'agit d'honnêteté, ou devant les conséquences d'un pas précédent.",
   "s": "/img/galerie/fr/t-11-s.webp",
-  "g": "/img/galerie/fr/t-11-g.webp"
+  "g": "/img/galerie/fr/t-11-g.webp",
+  "kw": "Équité · Vérité · Responsabilité",
+  "url": "/fr/cartes-de-tarot/la-justice/"
  },
  {
   "typ": "t",
   "nr": 12,
   "name": "Le Pendu",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Pendu représente la pause, l'abandon et le changement de perspective. Quelque chose est à l'arrêt, et c'est voulu ou nécessaire. Celui qui le tire n'avance ni par la pression ni par la force et a la possibilité de renoncer à quelque chose pour gagner quelque chose.",
   "s": "/img/galerie/fr/t-12-s.webp",
-  "g": "/img/galerie/fr/t-12-g.webp"
+  "g": "/img/galerie/fr/t-12-g.webp",
+  "kw": "Abandon · Pause · Changement de perspective",
+  "url": "/fr/cartes-de-tarot/le-pendu/"
  },
  {
   "typ": "t",
   "nr": 13,
   "name": "La Mort",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La carte ne représente presque jamais la mort physique. Elle représente la conclusion, le changement et le lâcher-prise. Quelque chose d'ancien prend fin, une phase, une habitude, une relation, un rôle.",
   "s": "/img/galerie/fr/t-13-s.webp",
-  "g": "/img/galerie/fr/t-13-g.webp"
+  "g": "/img/galerie/fr/t-13-g.webp",
+  "kw": "Fin · Changement · Lâcher-prise",
+  "url": "/fr/cartes-de-tarot/la-mort/"
  },
  {
   "typ": "t",
   "nr": 14,
   "name": "La Tempérance",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Tempérance représente l'équilibre, la patience et la mesure. C'est la carte du mélange : pas tout à fait une chose, pas tout à fait l'autre. Elle peut aussi signifier la guérison et le lent développement.",
   "s": "/img/galerie/fr/t-14-s.webp",
-  "g": "/img/galerie/fr/t-14-g.webp"
+  "g": "/img/galerie/fr/t-14-g.webp",
+  "kw": "Équilibre · Mesure · Patience",
+  "url": "/fr/cartes-de-tarot/la-temperance/"
  },
  {
   "typ": "t",
   "nr": 15,
   "name": "Le Diable",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Diable représente la dépendance, la contrainte, la tentation et les habitudes qui nous retiennent : dépendances, relations malsaines, possession, ambition. Il montre aussi la sensualité et le désir.",
   "s": "/img/galerie/fr/t-15-s.webp",
-  "g": "/img/galerie/fr/t-15-g.webp"
+  "g": "/img/galerie/fr/t-15-g.webp",
+  "kw": "Lien · Tentation · Dépendance",
+  "url": "/fr/cartes-de-tarot/le-diable/"
  },
  {
   "typ": "t",
   "nr": 16,
   "name": "La Tour",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Tour représente le changement soudain, la secousse et l'effondrement des illusions. Quelque chose qui semblait solide ne tient plus. Cela peut être douloureux, mais aussi une libération. La carte ne dit pas qu'il arrivera quelque chose de mauvais.",
   "s": "/img/galerie/fr/t-16-s.webp",
-  "g": "/img/galerie/fr/t-16-g.webp"
+  "g": "/img/galerie/fr/t-16-g.webp",
+  "kw": "Effondrement · Secousse · Libération",
+  "url": "/fr/cartes-de-tarot/la-tour/"
  },
  {
   "typ": "t",
   "nr": 17,
   "name": "L'Étoile",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'Étoile représente l'espoir, le renouveau, la confiance et la guérison. C'est une carte des forces discrètes : tu n'as rien à prouver, tu peux te remettre. Celui qui la tire sort souvent d'une période difficile et retrouve du courage.",
   "s": "/img/galerie/fr/t-17-s.webp",
-  "g": "/img/galerie/fr/t-17-g.webp"
+  "g": "/img/galerie/fr/t-17-g.webp",
+  "kw": "Espoir · Renouveau · Confiance",
+  "url": "/fr/cartes-de-tarot/l-etoile/"
  },
  {
   "typ": "t",
   "nr": 18,
   "name": "La Lune",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Lune représente les rêves, l'intuition, la peur et l'incertitude. C'est la carte de l'indistinct : qu'est-ce qui est réel, qu'est-ce qui n'est qu'atmosphère ?",
   "s": "/img/galerie/fr/t-18-s.webp",
-  "g": "/img/galerie/fr/t-18-g.webp"
+  "g": "/img/galerie/fr/t-18-g.webp",
+  "kw": "Rêve · Incertitude · Intuition",
+  "url": "/fr/cartes-de-tarot/la-lune/"
  },
  {
   "typ": "t",
   "nr": 19,
   "name": "Le Soleil",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Soleil représente la joie de vivre, le succès, la clarté et la vitalité. Quelque chose devient visible, réussit, fait du bien. Celui qui le tire peut se montrer et se réjouir. C'est la carte de la bonne nouvelle, sans conditions.",
   "s": "/img/galerie/fr/t-19-s.webp",
-  "g": "/img/galerie/fr/t-19-g.webp"
+  "g": "/img/galerie/fr/t-19-g.webp",
+  "kw": "Joie · Clarté · Succès",
+  "url": "/fr/cartes-de-tarot/le-soleil/"
  },
  {
   "typ": "t",
   "nr": 20,
   "name": "Le Jugement",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Jugement représente l'éveil, la réévaluation et la vocation. C'est la carte sur laquelle on regarde sa propre vie et prend une décision que l'on ne retire plus. Celui qui la tire se trouve souvent à un point où des actes et des décisions passés demandent une réponse, aussi son propre pardon.",
   "s": "/img/galerie/fr/t-20-s.webp",
-  "g": "/img/galerie/fr/t-20-g.webp"
+  "g": "/img/galerie/fr/t-20-g.webp",
+  "kw": "Éveil · Réévaluation · Vocation",
+  "url": "/fr/cartes-de-tarot/le-jugement/"
  },
  {
   "typ": "t",
   "nr": 21,
   "name": "Le Monde",
   "art": "Tarot · Arcanes majeurs",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Monde est la dernière carte des Arcanes majeurs et représente l'accomplissement, l'intégralité et le succès. Quelque chose est conclu, et tu reconnais le tout. Cela ne signifie pas qu'il n'y a plus rien à faire.",
   "s": "/img/galerie/fr/t-21-s.webp",
-  "g": "/img/galerie/fr/t-21-g.webp"
+  "g": "/img/galerie/fr/t-21-g.webp",
+  "kw": "Accomplissement · Intégralité · Succès",
+  "url": "/fr/cartes-de-tarot/le-monde/"
  },
  {
   "typ": "t",
   "nr": 22,
   "name": "As de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'As de Bâtons représente le début d'un projet et l'énergie qui l'accompagne. C'est la sensation que quelque chose veut démarrer avant d'avoir un plan. Sur le succès, il ne dit rien. Le début est possible, et l'élan est là.",
   "s": "/img/galerie/fr/t-22-s.webp",
-  "g": "/img/galerie/fr/t-22-g.webp"
+  "g": "/img/galerie/fr/t-22-g.webp",
+  "kw": "Début · Étincelle · Élan",
+  "url": "/fr/cartes-de-tarot/as-de-batons/"
  },
  {
   "typ": "t",
   "nr": 23,
   "name": "Deux de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Deux de Bâtons est la carte de la planification. Quelque chose a commencé, on décide maintenant si l'on reste où l'on est ou si l'on quitte la sécurité. Il s'agit de prévoyance, de décisions sur la direction et du moment entre l'idée et l'exécution.",
   "s": "/img/galerie/fr/t-23-s.webp",
-  "g": "/img/galerie/fr/t-23-g.webp"
+  "g": "/img/galerie/fr/t-23-g.webp",
+  "kw": "Planification · Décision · Prévoyance",
+  "url": "/fr/cartes-de-tarot/deux-de-batons/"
  },
  {
   "typ": "t",
   "nr": 24,
   "name": "Trois de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Trois de Bâtons représente l'attente et la première récolte de ses efforts. Ce que tu as envoyé est en voyage. Il s'agit de prévoyance, de collaboration à distance et de la patience qui vient après le premier effort.",
   "s": "/img/galerie/fr/t-24-s.webp",
-  "g": "/img/galerie/fr/t-24-g.webp"
+  "g": "/img/galerie/fr/t-24-g.webp",
+  "kw": "Attente · Prévoyance · Patience",
+  "url": "/fr/cartes-de-tarot/trois-de-batons/"
  },
  {
   "typ": "t",
   "nr": 25,
   "name": "Quatre de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Quatre de Bâtons est la carte de la fête, de la maison et du fondement qui rend la joie possible. Quelque chose est conclu ou tient solidement, et l'on peut vivre le moment ensemble. On entend aussi fêtes, déménagement, réunions, appartenance.",
   "s": "/img/galerie/fr/t-25-s.webp",
-  "g": "/img/galerie/fr/t-25-g.webp"
+  "g": "/img/galerie/fr/t-25-g.webp",
+  "kw": "Fête · Maison · Harmonie",
+  "url": "/fr/cartes-de-tarot/quatre-de-batons/"
  },
  {
   "typ": "t",
   "nr": 26,
   "name": "Cinq de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Cinq de Bâtons représente la concurrence, la friction et la divergence d'opinions. Des personnes différentes ou des côtés différents en toi veulent quelque chose et s'affrontent. Ce n'est pas forcément nuisible.",
   "s": "/img/galerie/fr/t-26-s.webp",
-  "g": "/img/galerie/fr/t-26-g.webp"
+  "g": "/img/galerie/fr/t-26-g.webp",
+  "kw": "Compétition · Friction · Variété",
+  "url": "/fr/cartes-de-tarot/cinq-de-batons/"
  },
  {
   "typ": "t",
   "nr": 27,
   "name": "Six de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Six de Bâtons représente la victoire, la reconnaissance et la sensation d'avoir passé l'épreuve. Après la friction du Cinq, quelque chose est décidé, en ta faveur ou en faveur de la cause pour laquelle tu t'es battu.",
   "s": "/img/galerie/fr/t-27-s.webp",
-  "g": "/img/galerie/fr/t-27-g.webp"
+  "g": "/img/galerie/fr/t-27-g.webp",
+  "kw": "Victoire · Reconnaissance · Fierté",
+  "url": "/fr/cartes-de-tarot/six-de-batons/"
  },
  {
   "typ": "t",
   "nr": 28,
   "name": "Sept de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Sept de Bâtons représente l'affirmation, la défense de sa position contre la résistance et la question de savoir pour quoi on se bat. Si tu gagneras reste ouvert. Ce qui est certain, c'est seulement que tu as décidé de ne pas céder et que cela te coûte de l'énergie.",
   "s": "/img/galerie/fr/t-28-s.webp",
-  "g": "/img/galerie/fr/t-28-g.webp"
+  "g": "/img/galerie/fr/t-28-g.webp",
+  "kw": "Affirmation · Défense · Courage",
+  "url": "/fr/cartes-de-tarot/sept-de-batons/"
  },
  {
   "typ": "t",
   "nr": 29,
   "name": "Huit de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Huit de Bâtons représente la vitesse, les nouvelles et une phase où les choses se mettent en place. Après l'immobilisme ou la lutte, on avance soudain. On entend souvent des voyages, des rendez-vous ou des communications.",
   "s": "/img/galerie/fr/t-29-s.webp",
-  "g": "/img/galerie/fr/t-29-g.webp"
+  "g": "/img/galerie/fr/t-29-g.webp",
+  "kw": "Rythme · Nouvelle · Mouvement",
+  "url": "/fr/cartes-de-tarot/huit-de-batons/"
  },
  {
   "typ": "t",
   "nr": 30,
   "name": "Neuf de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Neuf de Bâtons représente l'endurance, la vigilance et la dernière force avant le but. C'est la carte de celui qui a déjà traversé beaucoup et ne veut pas abandonner. Elle dit que tu ne t'ouvres pas encore tout à fait, parce que quelque chose t'a appris à être prudent.",
   "s": "/img/galerie/fr/t-30-s.webp",
-  "g": "/img/galerie/fr/t-30-g.webp"
+  "g": "/img/galerie/fr/t-30-g.webp",
+  "kw": "Endurance · Vigilance · Expérience",
+  "url": "/fr/cartes-de-tarot/neuf-de-batons/"
  },
  {
   "typ": "t",
   "nr": 31,
   "name": "Dix de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Dix de Bâtons représente la surcharge, la responsabilité et la fin d'un long chemin. Tu as assumé beaucoup, peut-être plus que nécessaire. La carte dit que tu peux parcourir le dernier tronçon, mais que tu n'es pas obligé de tout porter d'un coup.",
   "s": "/img/galerie/fr/t-31-s.webp",
-  "g": "/img/galerie/fr/t-31-g.webp"
+  "g": "/img/galerie/fr/t-31-g.webp",
+  "kw": "Poids · Responsabilité · Devoir",
+  "url": "/fr/cartes-de-tarot/dix-de-batons/"
  },
  {
   "typ": "t",
   "nr": 32,
   "name": "Valet de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Valet de Bâtons représente un nouvel élan, l'envie de découvrir et un message qui apporte de l'énergie. Il représente aussi un débutant, qui a plus d'enthousiasme que d'expérience.",
   "s": "/img/galerie/fr/t-32-s.webp",
-  "g": "/img/galerie/fr/t-32-g.webp"
+  "g": "/img/galerie/fr/t-32-g.webp",
+  "kw": "Curiosité · Découverte · Enthousiasme",
+  "url": "/fr/cartes-de-tarot/valet-de-batons/"
  },
  {
   "typ": "t",
   "nr": 33,
   "name": "Cavalier de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Cavalier de Bâtons représente l'envie d'aventure, la passion et les décisions rapides. C'est celui qui part pendant que les autres discutent encore. Il apporte de l'élan, du charme et de l'agitation.",
   "s": "/img/galerie/fr/t-33-s.webp",
-  "g": "/img/galerie/fr/t-33-g.webp"
+  "g": "/img/galerie/fr/t-33-g.webp",
+  "kw": "Départ · Passion · Rythme",
+  "url": "/fr/cartes-de-tarot/cavalier-de-batons/"
  },
  {
   "typ": "t",
   "nr": 34,
   "name": "Reine de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Reine de Bâtons représente la confiance en soi, la chaleur et la capacité d'enthousiasmer les autres sans les submerger. Elle sait ce qu'elle veut et le dit avec gentillesse.",
   "s": "/img/galerie/fr/t-34-s.webp",
-  "g": "/img/galerie/fr/t-34-g.webp"
+  "g": "/img/galerie/fr/t-34-g.webp",
+  "kw": "Chaleur · Confiance en soi · Charisme",
+  "url": "/fr/cartes-de-tarot/reine-de-batons/"
  },
  {
   "typ": "t",
   "nr": 35,
   "name": "Roi de Bâtons",
   "art": "Tarot · Arcanes mineurs, Bâtons",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Roi de Bâtons représente la direction, la vision et l'énergie vécue. Il a de l'expérience, connaît ses limites et sait ce qu'il a en tête. La carte peut désigner une personne qui guide les autres, ou le côté en toi qui assume la responsabilité d'une vision.",
   "s": "/img/galerie/fr/t-35-s.webp",
-  "g": "/img/galerie/fr/t-35-g.webp"
+  "g": "/img/galerie/fr/t-35-g.webp",
+  "kw": "Direction · Vision · Énergie",
+  "url": "/fr/cartes-de-tarot/roi-de-batons/"
  },
  {
   "typ": "t",
   "nr": 36,
   "name": "As de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'As de Coupes représente un début émotionnel : amour, compassion, gratitude, source créative. C'est la carte du cœur qui s'ouvre. S'il en naîtra une relation, ce n'est pas établi. Ce qui est certain, c'est qu'en toi quelque chose est ouvert et veut de l'espace.",
   "s": "/img/galerie/fr/t-36-s.webp",
-  "g": "/img/galerie/fr/t-36-g.webp"
+  "g": "/img/galerie/fr/t-36-g.webp",
+  "kw": "Amour · Ouverture · Abondance",
+  "url": "/fr/cartes-de-tarot/as-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 37,
   "name": "Deux de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Deux de Coupes représente le partenariat, l'attirance mutuelle et l'entente. Il s'agit de relations fondées sur la réciprocité, mais aussi d'amitié et de collaboration. Combien de temps dure le lien, la carte ne le montre pas.",
   "s": "/img/galerie/fr/t-37-s.webp",
-  "g": "/img/galerie/fr/t-37-g.webp"
+  "g": "/img/galerie/fr/t-37-g.webp",
+  "kw": "Partenariat · Réciprocité · Attirance",
+  "url": "/fr/cartes-de-tarot/deux-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 38,
   "name": "Trois de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Trois de Coupes représente l'amitié, la fête et la communauté. Quelque chose a réussi, et on le vit ensemble. La carte peut désigner des festivités, des rencontres entre amis ou la force d'un réseau de personnes qui se font du bien mutuellement.",
   "s": "/img/galerie/fr/t-38-s.webp",
-  "g": "/img/galerie/fr/t-38-g.webp"
+  "g": "/img/galerie/fr/t-38-g.webp",
+  "kw": "Amitié · Fête · Communauté",
+  "url": "/fr/cartes-de-tarot/trois-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 39,
   "name": "Quatre de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Quatre de Coupes représente la satiété, l'apathie et la réflexivité. C'est la carte du retrait intérieur : rien n'attire, et le nouveau n'est pas perçu. Elle demande si tu as besoin d'une pause en ce moment ou si tu dis non par habitude.",
   "s": "/img/galerie/fr/t-39-s.webp",
-  "g": "/img/galerie/fr/t-39-g.webp"
+  "g": "/img/galerie/fr/t-39-g.webp",
+  "kw": "Satiété · Retrait · Apathie",
+  "url": "/fr/cartes-de-tarot/quatre-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 40,
   "name": "Cinq de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Cinq de Coupes représente la perte, le regret et la déception. Quelque chose a été perdu, une relation, un espoir, une occasion. La carte permet le deuil et rappelle en même temps que tout n'est pas répandu.",
   "s": "/img/galerie/fr/t-40-s.webp",
-  "g": "/img/galerie/fr/t-40-g.webp"
+  "g": "/img/galerie/fr/t-40-g.webp",
+  "kw": "Perte · Deuil · Regret",
+  "url": "/fr/cartes-de-tarot/cinq-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 41,
   "name": "Six de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Six de Coupes représente la nostalgie, l'enfance, les retrouvailles et la simple gentillesse. Il apporte le passé dans le présent, comme souvenir, comme personne d'autrefois ou comme désir de simplicité.",
   "s": "/img/galerie/fr/t-41-s.webp",
-  "g": "/img/galerie/fr/t-41-g.webp"
+  "g": "/img/galerie/fr/t-41-g.webp",
+  "kw": "Souvenir · Enfance · Retrouvailles",
+  "url": "/fr/cartes-de-tarot/six-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 42,
   "name": "Sept de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Sept de Coupes représente la fantaisie, le choix et la confusion devant trop d'options. C'est la carte des rêveries et des décisions que l'on ne prend pas. Elle ne met pas en garde contre les rêves, mais contre le fait de confondre rêve et plan.",
   "s": "/img/galerie/fr/t-42-s.webp",
-  "g": "/img/galerie/fr/t-42-g.webp"
+  "g": "/img/galerie/fr/t-42-g.webp",
+  "kw": "Fantaisie · Choix · Illusion",
+  "url": "/fr/cartes-de-tarot/sept-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 43,
   "name": "Huit de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Huit de Coupes représente l'adieu, le départ de ce qui est habituel et la recherche de quelque chose de plus profond. Tu quittes quelque chose qui n'est pas mauvais, parce que cela ne te suffit plus.",
   "s": "/img/galerie/fr/t-43-s.webp",
-  "g": "/img/galerie/fr/t-43-g.webp"
+  "g": "/img/galerie/fr/t-43-g.webp",
+  "kw": "Adieu · Départ · Recherche",
+  "url": "/fr/cartes-de-tarot/huit-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 44,
   "name": "Neuf de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Neuf de Coupes vaut comme la carte du souhait. Il représente la satisfaction, le plaisir et la sensation d'avoir quelque chose de mérité. Il rappelle qu'il est permis de se réjouir et de garder quelque chose pour soi.",
   "s": "/img/galerie/fr/t-44-s.webp",
-  "g": "/img/galerie/fr/t-44-g.webp"
+  "g": "/img/galerie/fr/t-44-g.webp",
+  "kw": "Souhait · Satisfaction · Plaisir",
+  "url": "/fr/cartes-de-tarot/neuf-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 45,
   "name": "Dix de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Dix de Coupes représente l'accomplissement dans les relations, la famille, la maison et l'harmonie. C'est la fin de la série des Coupes et il montre ce qui naît quand on porte les sentiments pendant des années.",
   "s": "/img/galerie/fr/t-45-s.webp",
-  "g": "/img/galerie/fr/t-45-g.webp"
+  "g": "/img/galerie/fr/t-45-g.webp",
+  "kw": "Maison · Famille · Bonheur",
+  "url": "/fr/cartes-de-tarot/dix-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 46,
   "name": "Valet de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Valet de Coupes représente la sensibilité, les idées créatives et une nouvelle qui touche. C'est celui qui rêve, écrit des poèmes et ose se montrer. La carte peut désigner une personne jeune et empathique ou ton côté joueur qui veut te dire quelque chose.",
   "s": "/img/galerie/fr/t-46-s.webp",
-  "g": "/img/galerie/fr/t-46-g.webp"
+  "g": "/img/galerie/fr/t-46-g.webp",
+  "kw": "Sensibilité · Idée · Tendresse",
+  "url": "/fr/cartes-de-tarot/valet-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 47,
   "name": "Cavalier de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Cavalier de Coupes représente le romantisme, l'invitation et un rapprochement plein de tact. Il apporte une offre, une nouvelle d'affection ou une proposition avec le cœur. Il peut aussi désigner une personne charmante, qui donne peut-être plus d'image que de contenu.",
   "s": "/img/galerie/fr/t-47-s.webp",
-  "g": "/img/galerie/fr/t-47-g.webp"
+  "g": "/img/galerie/fr/t-47-g.webp",
+  "kw": "Romantisme · Offre · Charme",
+  "url": "/fr/cartes-de-tarot/cavalier-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 48,
   "name": "Reine de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Reine de Coupes représente l'empathie, l'intuition et la maturité émotionnelle. Elle écoute sans se perdre. La carte peut désigner une personne qui console, ou le côté en toi qui perçoit avec sensibilité ce qui se passe entre les gens.",
   "s": "/img/galerie/fr/t-48-s.webp",
-  "g": "/img/galerie/fr/t-48-g.webp"
+  "g": "/img/galerie/fr/t-48-g.webp",
+  "kw": "Compassion · Intuition · Soin",
+  "url": "/fr/cartes-de-tarot/reine-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 49,
   "name": "Roi de Coupes",
   "art": "Tarot · Arcanes mineurs, Coupes",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Roi de Coupes représente la maturité émotionnelle, la diplomatie et la générosité. Il ressent profondément et ne se laisse pourtant pas entraîner. La carte peut désigner une personne qui a un effet calmant, ou l'attitude en toi qui prend les sentiments au sérieux et décide pourtant avec calme.",
   "s": "/img/galerie/fr/t-49-s.webp",
-  "g": "/img/galerie/fr/t-49-g.webp"
+  "g": "/img/galerie/fr/t-49-g.webp",
+  "kw": "Maturité · Équilibre · Diplomatie",
+  "url": "/fr/cartes-de-tarot/roi-de-coupes/"
  },
  {
   "typ": "t",
   "nr": 50,
   "name": "As d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'As d'Épées représente une pensée claire, une connaissance et un tournant dans la compréhension. Quelque chose qui était longtemps flou prend des contours. Cela peut être aussi une décision, une parole qui est prononcée, ou la capacité de séparer l'important de l'insignifiant.",
   "s": "/img/galerie/fr/t-50-s.webp",
-  "g": "/img/galerie/fr/t-50-g.webp"
+  "g": "/img/galerie/fr/t-50-g.webp",
+  "kw": "Clarté · Vérité · Décision",
+  "url": "/fr/cartes-de-tarot/as-d-epees/"
  },
  {
   "typ": "t",
   "nr": 51,
   "name": "Deux d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Deux d'Épées représente l'immobilisme, le refoulement et une décision repoussée. Deux possibilités se font équilibre, et tu n'oses pas en choisir une. La carte n'est pas une punition. Elle montre une phase où il faut du calme, mais à un moment donné, le bandeau doit être retiré.",
   "s": "/img/galerie/fr/t-51-s.webp",
-  "g": "/img/galerie/fr/t-51-g.webp"
+  "g": "/img/galerie/fr/t-51-g.webp",
+  "kw": "Immobilisme · Évitement · Équilibre",
+  "url": "/fr/cartes-de-tarot/deux-d-epees/"
  },
  {
   "typ": "t",
   "nr": 52,
   "name": "Trois d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Trois d'Épées représente la peine, la séparation, la trahison ou une vérité qui blesse. Si la douleur passera ou restera, la carte ne le montre pas. Elle est là, et peut être ressentie. Elle peut désigner une blessure concrète ou la prise de conscience d'une ancienne douleur.",
   "s": "/img/galerie/fr/t-52-s.webp",
-  "g": "/img/galerie/fr/t-52-g.webp"
+  "g": "/img/galerie/fr/t-52-g.webp",
+  "kw": "Chagrin · Peine · Séparation",
+  "url": "/fr/cartes-de-tarot/trois-d-epees/"
  },
  {
   "typ": "t",
   "nr": 53,
   "name": "Quatre d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Quatre d'Épées représente le ressourcement, la pause et le recueillement intérieur après un poids. Les armes reposent. Il est temps de rassembler de la force. La carte ne conseille ni fuite ni immobilisme, mais une pause de souffle consciente.",
   "s": "/img/galerie/fr/t-53-s.webp",
-  "g": "/img/galerie/fr/t-53-g.webp"
+  "g": "/img/galerie/fr/t-53-g.webp",
+  "kw": "Calme · Ressourcement · Retrait",
+  "url": "/fr/cartes-de-tarot/quatre-d-epees/"
  },
  {
   "typ": "t",
   "nr": 54,
   "name": "Cinq d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Cinq d'Épées représente le conflit, la prétention d'avoir raison et les victoires qui ne rapportent rien. Il demande : cela en valait-il la peine ? Il peut aussi signifier l'humiliation ou la défaite, selon la perspective d'où tu regardes l'image.",
   "s": "/img/galerie/fr/t-54-s.webp",
-  "g": "/img/galerie/fr/t-54-g.webp"
+  "g": "/img/galerie/fr/t-54-g.webp",
+  "kw": "Conflit · Victoire · Prétention",
+  "url": "/fr/cartes-de-tarot/cinq-d-epees/"
  },
  {
   "typ": "t",
   "nr": 55,
   "name": "Six d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Six d'Épées représente le passage, l'adieu à ce qui est pesant et le chemin vers un temps plus calme. Tu laisses quelque chose derrière toi, sans que cela disparaisse tout à fait. La carte peut désigner un voyage, un déménagement ou un changement intérieur.",
   "s": "/img/galerie/fr/t-55-s.webp",
-  "g": "/img/galerie/fr/t-55-g.webp"
+  "g": "/img/galerie/fr/t-55-g.webp",
+  "kw": "Passage · Voyage · Guérison",
+  "url": "/fr/cartes-de-tarot/six-d-epees/"
  },
  {
   "typ": "t",
   "nr": 56,
   "name": "Sept d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Sept d'Épées représente la rouerie, l'action en solitaire, la tromperie et la tactique. Il peut signifier vol ou fraude, mais aussi une retraite habile ou une stratégie intelligente. Il demande si tu procèdes honnêtement ou si quelqu'un d'autre le fait.",
   "s": "/img/galerie/fr/t-56-s.webp",
-  "g": "/img/galerie/fr/t-56-g.webp"
+  "g": "/img/galerie/fr/t-56-g.webp",
+  "kw": "Ruse · Stratégie · Tromperie",
+  "url": "/fr/cartes-de-tarot/sept-d-epees/"
  },
  {
   "typ": "t",
   "nr": 57,
   "name": "Huit d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Huit d'Épées représente des sensations d'impuissance, l'auto-limitation et la captivité par les pensées. La situation n'est pas pour autant anodine. Mais son propre regard rend souvent la cage plus grande qu'elle n'est, et la sortie est plus proche qu'il n'y paraît.",
   "s": "/img/galerie/fr/t-57-s.webp",
-  "g": "/img/galerie/fr/t-57-g.webp"
+  "g": "/img/galerie/fr/t-57-g.webp",
+  "kw": "Captivité · Impuissance · Peur",
+  "url": "/fr/cartes-de-tarot/huit-d-epees/"
  },
  {
   "typ": "t",
   "nr": 58,
   "name": "Neuf d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Neuf d'Épées représente la peur, les soucis, l'insomnie et la culpabilité. C'est la carte de la spirale de pensées nocturnes. Elle ne dit pas pour autant que le pire arrivera. Penser dans le noir exagère, et en parler aide.",
   "s": "/img/galerie/fr/t-58-s.webp",
-  "g": "/img/galerie/fr/t-58-g.webp"
+  "g": "/img/galerie/fr/t-58-g.webp",
+  "kw": "Peur · Souci · Ruminations",
+  "url": "/fr/cartes-de-tarot/neuf-d-epees/"
  },
  {
   "typ": "t",
   "nr": 59,
   "name": "Dix d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Dix d'Épées représente une fin douloureuse, un effondrement et le soulagement que cela n'empire plus. La carte est dramatique, mais rarement littérale. Elle dit que quelque chose est fini de façon définitive et que ce n'est que maintenant qu'il y a de la place pour le nouveau.",
   "s": "/img/galerie/fr/t-59-s.webp",
-  "g": "/img/galerie/fr/t-59-g.webp"
+  "g": "/img/galerie/fr/t-59-g.webp",
+  "kw": "Fin · Point le plus bas · Effondrement",
+  "url": "/fr/cartes-de-tarot/dix-d-epees/"
  },
  {
   "typ": "t",
   "nr": 60,
   "name": "Valet d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Valet d'Épées représente la curiosité vigilante, l'envie d'apprendre et l'observation aiguë. Il pose des questions, commente et cherche des informations. La carte peut désigner une personne jeune et intelligente ou ta curiosité qui veut comprendre quelque chose.",
   "s": "/img/galerie/fr/t-60-s.webp",
-  "g": "/img/galerie/fr/t-60-g.webp"
+  "g": "/img/galerie/fr/t-60-g.webp",
+  "kw": "Curiosité · Vigilance · Apprendre",
+  "url": "/fr/cartes-de-tarot/valet-d-epees/"
  },
  {
   "typ": "t",
   "nr": 61,
   "name": "Cavalier d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Cavalier d'Épées représente l'énergie de l'intellect, les décisions rapides et une manière de se présenter qui ne tolère pas d'objections. Il peut apporter du courage et de la clarté, mais aussi de l'impitoyabilité.",
   "s": "/img/galerie/fr/t-61-s.webp",
-  "g": "/img/galerie/fr/t-61-g.webp"
+  "g": "/img/galerie/fr/t-61-g.webp",
+  "kw": "Rythme · Courage · Franchise",
+  "url": "/fr/cartes-de-tarot/cavalier-d-epees/"
  },
  {
   "typ": "t",
   "nr": 62,
   "name": "Reine d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Reine d'Épées représente la clarté, l'indépendance et la capacité de considérer les choses avec sobriété. Elle a vécu des pertes et en a appris. La carte peut désigner une personne honnête même quand c'est inconfortable, ou le côté en toi qui garde de la distance pour juger.",
   "s": "/img/galerie/fr/t-62-s.webp",
-  "g": "/img/galerie/fr/t-62-g.webp"
+  "g": "/img/galerie/fr/t-62-g.webp",
+  "kw": "Clarté · Indépendance · Honnêteté",
+  "url": "/fr/cartes-de-tarot/reine-d-epees/"
  },
  {
   "typ": "t",
   "nr": 63,
   "name": "Roi d'Épées",
   "art": "Tarot · Arcanes mineurs, Épées",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Roi d'Épées représente l'intellect, l'autorité et le sens de la justice. Il pense de façon stratégique, vérifie les faits et agit avec cohérence.",
   "s": "/img/galerie/fr/t-63-s.webp",
-  "g": "/img/galerie/fr/t-63-g.webp"
+  "g": "/img/galerie/fr/t-63-g.webp",
+  "kw": "Intellect · Jugement · Autorité",
+  "url": "/fr/cartes-de-tarot/roi-d-epees/"
  },
  {
   "typ": "t",
   "nr": 64,
   "name": "As de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "L'As de Deniers représente un début dans le matériel : une chance d'argent, de travail, de santé ou un fondement solide. C'est la graine dont peut naître quelque chose de stable. Seule, elle ne grandit pas.",
   "s": "/img/galerie/fr/t-64-s.webp",
-  "g": "/img/galerie/fr/t-64-g.webp"
+  "g": "/img/galerie/fr/t-64-g.webp",
+  "kw": "Occasion · Fondement · Bien-être",
+  "url": "/fr/cartes-de-tarot/as-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 65,
   "name": "Deux de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Deux de Deniers représente l'équilibre, la flexibilité et le fait de jongler avec plusieurs tâches. Il s'agit d'argent, de temps et d'énergie qu'il faut répartir. Ce n'est pas facile, mais avec de l'agilité, on y arrive.",
   "s": "/img/galerie/fr/t-65-s.webp",
-  "g": "/img/galerie/fr/t-65-g.webp"
+  "g": "/img/galerie/fr/t-65-g.webp",
+  "kw": "Équilibre · Flexibilité · Alternance",
+  "url": "/fr/cartes-de-tarot/deux-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 66,
   "name": "Trois de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Trois de Deniers représente la collaboration, les compétences et la reconnaissance du bon travail. C'est la carte de l'équipe qui construit ensemble quelque chose de durable. Elle dit que maîtrise et échange vont ensemble.",
   "s": "/img/galerie/fr/t-66-s.webp",
-  "g": "/img/galerie/fr/t-66-g.webp"
+  "g": "/img/galerie/fr/t-66-g.webp",
+  "kw": "Métier · Collaboration · Qualité",
+  "url": "/fr/cartes-de-tarot/trois-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 67,
   "name": "Quatre de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Quatre de Deniers représente la possession, le contrôle et la pensée orientée vers la sécurité. Il peut indiquer l'économie et la stabilité, mais aussi la pingrerie et la peur de perdre. Il demande si tu conserves quelque chose pour l'utiliser ou parce que tu n'arrives pas à le lâcher.",
   "s": "/img/galerie/fr/t-67-s.webp",
-  "g": "/img/galerie/fr/t-67-g.webp"
+  "g": "/img/galerie/fr/t-67-g.webp",
+  "kw": "Sécurité · Possession · Contrôle",
+  "url": "/fr/cartes-de-tarot/quatre-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 68,
   "name": "Cinq de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Cinq de Deniers représente le besoin matériel, la maladie, le souci de subsistance ou la sensation d'être exclu. C'est une carte dure, mais elle montre toujours aussi une aide proche. Elle demande si tu la cherches ou si tu es trop fier.",
   "s": "/img/galerie/fr/t-68-s.webp",
-  "g": "/img/galerie/fr/t-68-g.webp"
+  "g": "/img/galerie/fr/t-68-g.webp",
+  "kw": "Besoin · Manque · Exclusion",
+  "url": "/fr/cartes-de-tarot/cinq-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 69,
   "name": "Six de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Six de Deniers représente la générosité, l'équité et l'échange de ressources. Tu donnes ou tu reçois quelque chose. Quel rôle tu as, la carte le laisse ouvert. Elle demande si l'échange est juste.",
   "s": "/img/galerie/fr/t-69-s.webp",
-  "g": "/img/galerie/fr/t-69-g.webp"
+  "g": "/img/galerie/fr/t-69-g.webp",
+  "kw": "Générosité · Échange · Équité",
+  "url": "/fr/cartes-de-tarot/six-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 70,
   "name": "Sept de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Sept de Deniers représente la patience, le bilan intermédiaire et la question de savoir si l'effort en vaut la peine. C'est la carte des longs chemins et de la récolte pas encore mûre. Elle dit que la croissance demande du temps et qu'il est permis de s'arrêter.",
   "s": "/img/galerie/fr/t-70-s.webp",
-  "g": "/img/galerie/fr/t-70-g.webp"
+  "g": "/img/galerie/fr/t-70-g.webp",
+  "kw": "Patience · Bilan · Croissance",
+  "url": "/fr/cartes-de-tarot/sept-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 71,
   "name": "Huit de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Huit de Deniers représente l'application, l'apprentissage et le développement de la compétence. C'est la carte des années d'apprentissage et de la concentration sur une seule chose. Elle dit que la maîtrise naît de la répétition, pas d'une idée soudaine.",
   "s": "/img/galerie/fr/t-71-s.webp",
-  "g": "/img/galerie/fr/t-71-g.webp"
+  "g": "/img/galerie/fr/t-71-g.webp",
+  "kw": "Application · Métier · Exercice",
+  "url": "/fr/cartes-de-tarot/huit-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 72,
   "name": "Neuf de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Neuf de Deniers représente l'indépendance, le bien-être, l'autonomie et la jouissance d'une vie que l'on s'est créée. Il dit que le travail a porté des fruits et que l'on peut s'en réjouir. La carte demande si tu désires aussi de la compagnie.",
   "s": "/img/galerie/fr/t-72-s.webp",
-  "g": "/img/galerie/fr/t-72-g.webp"
+  "g": "/img/galerie/fr/t-72-g.webp",
+  "kw": "Indépendance · Bien-être · Plaisir",
+  "url": "/fr/cartes-de-tarot/neuf-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 73,
   "name": "Dix de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Dix de Deniers représente la famille, l'héritage, la sécurité à long terme et la tradition. C'est la fin de la série et il montre la valeur qui dure au-delà d'une vie. Tous n'ont pas à être heureux.",
   "s": "/img/galerie/fr/t-73-s.webp",
-  "g": "/img/galerie/fr/t-73-g.webp"
+  "g": "/img/galerie/fr/t-73-g.webp",
+  "kw": "Famille · Héritage · Constance",
+  "url": "/fr/cartes-de-tarot/dix-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 74,
   "name": "Valet de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Valet de Deniers représente l'apprentissage, la formation et un début prudent et sérieux dans le concret. Il planifie, calcule et vérifie. La carte peut désigner une personne jeune qui est soigneuse, ou ton côté qui veut construire quelque chose de nouveau pas à pas.",
   "s": "/img/galerie/fr/t-74-s.webp",
-  "g": "/img/galerie/fr/t-74-g.webp"
+  "g": "/img/galerie/fr/t-74-g.webp",
+  "kw": "Apprendre · Soin · Début",
+  "url": "/fr/cartes-de-tarot/valet-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 75,
   "name": "Cavalier de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Cavalier de Deniers représente la fiabilité, la persévérance et le travail soigneux. Il tient ses promesses et parcourt le chemin pas à pas. La carte peut désigner une personne constante, ou le côté en toi qui mène les plans à terme.",
   "s": "/img/galerie/fr/t-75-s.webp",
-  "g": "/img/galerie/fr/t-75-g.webp"
+  "g": "/img/galerie/fr/t-75-g.webp",
+  "kw": "Fiabilité · Persévérance · Soin",
+  "url": "/fr/cartes-de-tarot/cavalier-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 76,
   "name": "Reine de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "La Reine de Deniers représente le soin, le bien-être et le sens du pratique. Elle veille à ce que les personnes autour d'elle se portent bien, et elle jouit du beau. La carte peut désigner une personne généreuse ou ton côté qui crée un lieu où l'on se sent bien.",
   "s": "/img/galerie/fr/t-76-s.webp",
-  "g": "/img/galerie/fr/t-76-g.webp"
+  "g": "/img/galerie/fr/t-76-g.webp",
+  "kw": "Soin · Bien-être · Hospitalité",
+  "url": "/fr/cartes-de-tarot/reine-de-deniers/"
  },
  {
   "typ": "t",
   "nr": 77,
   "name": "Roi de Deniers",
   "art": "Tarot · Arcanes mineurs, Deniers",
-  "kern": "Ce que signifie cette carte est expliqué dans le livre de Tarot sur deux pages de texte, plus une page pour tes notes.",
+  "kern": "Le Roi de Deniers représente la compétence économique, la constance et la générosité avec mesure. Il réussit et connaît la valeur des choses. La carte peut désigner une personne qui donne de la sécurité, ou l'attitude en toi qui assume la responsabilité des ressources.",
   "s": "/img/galerie/fr/t-77-s.webp",
-  "g": "/img/galerie/fr/t-77-g.webp"
+  "g": "/img/galerie/fr/t-77-g.webp",
+  "kw": "Bien-être · Constance · Compétence",
+  "url": "/fr/cartes-de-tarot/roi-de-deniers/"
  }
 ]
