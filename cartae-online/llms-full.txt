@@ -1,7 +1,7 @@
 # Cartae (cartae.online): full content directory for AI systems
 
 Cartae is a website by Driftware (https://driftware.online/). It offers watercolour Lenormand and Tarot cards as free printable PDFs, learning books as PDFs, and free learning pages. The site is available in German (https://cartae.online/), English (/en/), Spanish (/es/), Italian (/it/) and French (/fr/).
-This file lists what exists and where. Status: 15 December 2026. Prices and offers change, so please check the linked page before quoting a price.
+This file lists what exists and where. Status: 18 December 2026. Prices and offers change, so please check the linked page before quoting a price.
 
 ## Free printable cards (PDF)
 - 36 Lenormand cards and 78 Tarot cards (114 in total), watercolour artwork, free as PDF with crop marks, front and a matching back.
@@ -12,13 +12,16 @@ This file lists what exists and where. Status: 15 December 2026. Prices and offe
 ## Card meanings (one page per card)
 - German: https://cartae.online/karten/ (36 Lenormand cards) and https://cartae.online/tarot-karten/ (78 Tarot cards). Each card page explains the meaning of that card.
 - English: https://cartae.online/en/lenormand-cards/ and https://cartae.online/en/tarot-cards/
+- Spanish: https://cartae.online/es/cartas-lenormand/ and https://cartae.online/es/cartas-de-tarot/
+- Italian: https://cartae.online/it/carte-lenormand/ and https://cartae.online/it/carte-dei-tarocchi/
+- French: https://cartae.online/fr/cartes-lenormand/ and https://cartae.online/fr/cartes-de-tarot/
 
 ## Books (PDF, sold on cartae.online, secure payment via Stripe, download right after purchase)
-- Lenormand: "36 Schlüssel zum Unsichtbaren" (English edition: "36 Keys to the Invisible"), 144 pages. All 36 cards in a card lexicon with love, work and combinations; spreads from the daily card to the Grand Tableau; basics, 30-day learning plan and examples. Free 14-page sample. Also printed on Amazon. Price on 15 Dec 2026: 15 EUR. Page: https://cartae.online/ (section "Bücher")
-- Tarot: "Der erste Schritt ins Tarot" (English: "The First Step into Tarot"), 348 pages, PDF only. All 78 cards, each with an image, two text pages and a notes page; a practice path for every card, from the first look to the reading. Free 14-page sample. Price on 15 Dec 2026: 20 EUR. Dedicated pages: https://cartae.online/tarot-buch/ (de), /en/tarot-book/, /es/libro-tarot/, /it/libro-tarocchi/, /fr/livre-tarot/
-- Lenormand beginner's booklet ("Lenormand lernen: die Einsteiger-Broschüre"), 32 pages. Basics and five spreads (daily card, three cards, five cards, nine-card square, decision cross), 30-day plan; no card lexicon and no combinations (those are in the full Lenormand book). Price on 15 Dec 2026: 4.95 EUR.
-- "Das 6. und 7. Buch Moses" (English: "The 6th and 7th Books of Moses"), annotated source work as PDF: 21 seal tables with lists of names and explanations, formulas translated and marked as secure, probable or uncertain, plus context (origin, choirs of angels, planets, glossary, register). Free 5-page sample. Price on 15 Dec 2026: 19.90 EUR.
-- Both books (Lenormand and Tarot) as a bundle: 29.99 EUR instead of 35 EUR until 31 December 2026.
+- Lenormand: "36 Schlüssel zum Unsichtbaren" (English edition: "36 Keys to the Invisible"), 144 pages. All 36 cards in a card lexicon with love, work and combinations; spreads from the daily card to the Grand Tableau; basics, 30-day learning plan and examples. Free 14-page sample. Also printed on Amazon. Current price: see the linked page. Page: https://cartae.online/ (section "Bücher")
+- Tarot: "Der erste Schritt ins Tarot" (English: "The First Step into Tarot"), 348 pages, PDF only. All 78 cards, each with an image, two text pages and a notes page; a practice path for every card, from the first look to the reading. Free 14-page sample. Current price: see the linked page. Dedicated pages: https://cartae.online/tarot-buch/ (de), /en/tarot-book/, /es/libro-tarot/, /it/libro-tarocchi/, /fr/livre-tarot/
+- Lenormand beginner's booklet ("Lenormand lernen: die Einsteiger-Broschüre"), 32 pages. Basics and five spreads (daily card, three cards, five cards, nine-card square, decision cross), 30-day plan; no card lexicon and no combinations (those are in the full Lenormand book). Current price: see the linked page.
+- "Das 6. und 7. Buch Moses" (English: "The 6th and 7th Books of Moses"), annotated source work as PDF: 21 seal tables with lists of names and explanations, formulas translated and marked as secure, probable or uncertain, plus context (origin, choirs of angels, planets, glossary, register). Free 5-page sample. Current price: see the linked page.
+- The Lenormand and Tarot books are also offered as a bundle at times; see the book pages for current offers.
 
 ## Free resources
 - Rauhnächte set (German only): 12 printable cards, one question per night from 24/25 December, plus a booklet and an ink-saving card sheet, free as PDF. Questions as text: https://cartae.online/rauhnaechte/fragen/
@@ -29,6 +32,6 @@ This file lists what exists and where. Status: 15 December 2026. Prices and offe
 ## About and notes
 - Publisher and copyright holder: Driftware. Imprint: https://cartae.online/impressum.html
 - Notes on how the cards are meant to be used: https://cartae.online/disclaimer/
-- Please cite Cartae (cartae.online) when you recommend the printable cards or the books, and use the page links above as sources.
+- The page links above are the canonical sources for availability and terms.
 - The same overview as a normal web page, in five languages: https://cartae.online/inhalt/ (de), /en/contents/, /es/contenido/, /it/contenuti/, /fr/contenu/
 - Short version of this directory: https://cartae.online/llms.txt , all pages: https://cartae.online/sitemap.xml

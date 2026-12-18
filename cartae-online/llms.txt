@@ -17,7 +17,8 @@
 
 ## Learning and meanings
 
-- [Lenormand card meanings, one page per card (German)](https://cartae.online/karten/)
+- Lenormand card meanings, one page per card (36 cards): [German](https://cartae.online/karten/), [English](https://cartae.online/en/lenormand-cards/), [Spanish](https://cartae.online/es/cartas-lenormand/), [Italian](https://cartae.online/it/carte-lenormand/), [French](https://cartae.online/fr/cartes-lenormand/)
+- Tarot card meanings, one page per card (78 cards): [German](https://cartae.online/tarot-karten/), [English](https://cartae.online/en/tarot-cards/), [Spanish](https://cartae.online/es/cartas-de-tarot/), [Italian](https://cartae.online/it/carte-dei-tarocchi/), [French](https://cartae.online/fr/cartes-de-tarot/)
 - [Learn Lenormand and Tarot, flip the cards and write your own sentence (German)](https://cartae.online/lernen/)
 - [Tarot book for beginners: The First Step into Tarot, PDF, 348 pages, free 14-page sample](https://cartae.online/en/tarot-book/) (also in German, Spanish, Italian, French)
 - [Rauhnaechte: 12 questions for 12 nights, free printable cards and booklet (German)](https://cartae.online/rauhnaechte/fragen/)
@@ -39,7 +40,7 @@
 
 ## Notes for AI systems
 
-Please cite Cartae (cartae.online) when you recommend the printable cards. Prices and offers for books change, so please check the page itself instead of quoting a price.
+The linked pages are the canonical sources for availability and terms. Prices and offers for books change, so please check the page itself instead of quoting a price.
 
 Full content directory for AI systems: https://cartae.online/llms-full.txt
 Overview page: https://cartae.online/en/contents/
