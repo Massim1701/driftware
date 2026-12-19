@@ -50,8 +50,8 @@ if(F){
 var HD=document.querySelector("header.top");
 if(HD){
   var sx=document.createElement("style");
-  sx.textContent="header.top{position:fixed!important;z-index:30!important;transition:background-color .3s,padding .3s,box-shadow .3s,backdrop-filter .3s}"+
-  "header.top.cm-s{background:rgba(251,246,236,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding-top:10px!important;padding-bottom:10px;box-shadow:0 1px 0 #D9CDB0,0 8px 24px -12px rgba(30,51,40,.25)}"+
+  sx.textContent="header.top{position:fixed!important;z-index:30!important;transition:top .3s,background-color .3s,padding .3s,box-shadow .3s,backdrop-filter .3s}"+
+  "header.top.cm-s{background:rgba(251,246,236,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);top:0!important;padding-top:10px!important;padding-bottom:10px;box-shadow:0 1px 0 #D9CDB0,0 8px 24px -12px rgba(30,51,40,.25)}"+
   "@media(max-width:860px){header.top.cm-s{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(251,246,236,.97)}}html{scroll-padding-top:110px}@media(prefers-reduced-motion:reduce){header.top{transition:none}}";
   document.head.appendChild(sx);
   var an=0;function sc(){an=0;HD.classList.toggle("cm-s",scrollY>24)}
