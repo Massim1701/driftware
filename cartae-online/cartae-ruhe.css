@@ -1,0 +1,56 @@
+/* Cartae "Ruhe"-Gestaltung (Vorbild: ruhige Produktseiten). Nur aktiv mit <html class="ruhe">. Schalter: ?ruhe=1 an, ?ruhe=0 aus (merkt sich der Browser). */
+
+/* 1. Aktionsbanner: eine ruhige Zeile statt drei Knoepfe */
+html.ruhe #aktion.aktion{height:40px!important;min-height:40px!important;box-sizing:border-box;padding:0 14px!important;flex-wrap:nowrap!important;overflow:hidden;white-space:nowrap;background:#F3EBD8!important;color:#1E3328!important;border-bottom:1px solid #D9CDB0!important;box-shadow:none!important;font-size:.9rem!important;font-weight:400}
+html.ruhe #aktion b{font-weight:600;color:#1E3328!important}
+html.ruhe #aktion a.rnlink,html.ruhe #aktion .aktion-zeit{display:none!important}
+html.ruhe #aktion a:not(.rnlink){background:none!important;border:0!important;padding:0!important;min-height:0;color:#2C5A44!important;font-weight:600;text-decoration:none;box-shadow:none!important;animation:none!important}
+html.ruhe #aktion a:not(.rnlink):hover{text-decoration:underline}
+@media(max-width:640px){html.ruhe #aktion.aktion{font-size:.74rem!important;gap:8px!important}}
+
+/* 2. Schwebende Elemente: Umfrage-Knopf weg; Silvester-Kreis und Tannenbaum bleiben (Aktionen) */
+html.ruhe .cu-knopf,html.ruhe .cu-box,html.ruhe #cartae-umfrage{display:none!important}
+
+/* 3. Mehr Luft, schmalere Textspalte */
+html.ruhe section.price,html.ruhe section.wall,html.ruhe section.close{padding-top:150px;padding-bottom:150px}
+html.ruhe section.tl,html.ruhe section.nl{padding-top:96px;padding-bottom:96px}
+html.ruhe .kopf{max-width:680px;margin-left:auto;margin-right:auto}
+html.ruhe .kopf p,html.ruhe .lead-n{max-width:640px;margin-left:auto;margin-right:auto}
+@media(max-width:720px){html.ruhe section.price,html.ruhe section.wall,html.ruhe section.close{padding-top:92px;padding-bottom:92px}}
+
+/* 4. Zwei Schriftgewichte (400/600), engere Ueberschriften */
+html.ruhe h1,html.ruhe h2,html.ruhe h3,html.ruhe h4{font-weight:600}
+html.ruhe h2{line-height:1.08}
+html.ruhe b,html.ruhe strong{font-weight:600}
+html.ruhe header.top nav a,html.ruhe .top nav a{font-weight:400}
+html.ruhe .eyebrow-b{font-weight:600}
+
+/* 5. + 6. Buecher: Leseprobe als Hauptweg, Kaufen leise; eine Knopfform (Pille, 44 px), Akzent Pine */
+html.ruhe .acts{display:flex!important;flex-direction:row!important;align-items:center;gap:8px 8px;flex-wrap:wrap}
+html.ruhe .btn,html.ruhe .btn.kauf,html.ruhe .btn.alt,html.ruhe .pill{border-radius:999px!important}
+html.ruhe .btn,html.ruhe .btn.kauf,html.ruhe .btn.alt{min-height:44px!important;padding:0 24px!important;font-size:1.0625rem!important;font-weight:600!important;display:inline-flex;align-items:center;justify-content:center}
+html.ruhe .buch .acts .btn.alt{order:-1;padding:0 18px!important;background:#1E3328!important;color:#FBF6EC!important;border:1.5px solid #1E3328!important}
+html.ruhe .buch .acts .btn.alt:hover{background:#2C5A44!important;border-color:#2C5A44!important}
+html.ruhe .buch .acts .btn.kauf{background:none!important;border:0!important;box-shadow:none!important;color:#2C5A44!important;padding:0 6px!important;font-size:.9rem!important;white-space:nowrap}
+html.ruhe .buch .acts .btn.kauf::after{content:" \203A";display:inline!important;position:static!important;margin-left:.3em;width:auto;height:auto;background:none;animation:none}
+html.ruhe .buch .acts .btn.kauf:hover{text-decoration:underline;background:none!important}
+html.ruhe .fig .n{font-size:clamp(2.4rem,3.2vw,3rem)!important;letter-spacing:-.03em;line-height:1}
+html.ruhe .paket-preis .n{font-size:clamp(2.4rem,3.4vw,3.2rem)!important;letter-spacing:-.03em}
+html.ruhe .pill.gold{min-height:52px;font-size:1.2rem;font-weight:400;background:#1E3328!important;color:#FBF6EC!important;box-shadow:none!important}
+html.ruhe .pill.gold:hover{background:#2C5A44!important}
+html.ruhe .kaufleiste .btn.kauf{background:#1E3328!important;color:#FBF6EC!important}
+
+/* 7. Ruhige Hintergruende im Wechsel (volle Breite) */
+html.ruhe section.close{background:#F3EBD8}
+html.ruhe section.tl{background:#FBF6EC}
+
+/* Handy: Platz fuer den schmalen Banner (40 px) statt der alten 96 px */
+@media(max-width:700px){html.ruhe body{padding-top:40px!important}html.ruhe header.top{top:40px!important}}
+
+/* Buecher nebeneinander: alles von oben gestapelt, damit Probeseiten und Knoepfe in allen Spalten auf einer Linie stehen */
+html.ruhe .buch .vorteile{margin-bottom:0!important}
+html.ruhe .buch .proseite{margin-top:0!important}
+html.ruhe .buch .acts{margin-top:22px!important;padding-top:0!important}
+html.ruhe .buch .acts{flex-wrap:nowrap!important;gap:4px!important}
+html.ruhe .buch .acts .btn.alt{padding:0 16px!important;font-size:1rem!important}
+html.ruhe .buch .acts .btn.kauf{font-size:.86rem!important;padding:0 4px!important;white-space:nowrap}
