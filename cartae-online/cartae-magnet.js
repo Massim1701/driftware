@@ -54,7 +54,7 @@ if(HD){
   "header.top.cm-s{background:rgba(251,246,236,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);top:0!important;padding-top:10px!important;padding-bottom:10px;box-shadow:0 1px 0 #D9CDB0,0 8px 24px -12px rgba(30,51,40,.25)}"+
   "@media(max-width:860px){header.top.cm-s{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(251,246,236,.97)}}html{scroll-padding-top:110px}@media(prefers-reduced-motion:reduce){header.top{transition:none}}";
   document.head.appendChild(sx);
-  var an=0;function sc(){an=0;HD.classList.toggle("cm-s",scrollY>24)}
+  var an=0;function sc(){an=0;var on=scrollY>24;HD.classList.toggle("cm-s",on);if(on){if(HD.dataset.t0===undefined)HD.dataset.t0=HD.style.getPropertyValue("top");HD.style.setProperty("top","0","important")}else if(HD.dataset.t0!==undefined){if(HD.dataset.t0)HD.style.setProperty("top",HD.dataset.t0,"important");else HD.style.removeProperty("top");delete HD.dataset.t0}}
   addEventListener("scroll",function(){if(!an)an=requestAnimationFrame(sc)},{passive:true});sc();
 }
 
