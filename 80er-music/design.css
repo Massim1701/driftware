@@ -1,0 +1,162 @@
+@font-face{font-family:'Geist';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/Geist-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/Geist-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/Geist-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/Geist-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/GeistMono-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/GeistMono-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* Neues Design: nur Aussehen und Anordnung, keine Funktion angefasst.
+   Player rechts fest (A, Mixer, B untereinander), Inhalt links bündig. */
+:root{--bg:#0A0612;--panel:#15101f;--accent:#6FE2EE;--accent2:#FF5CA8;--deck-a:#6FE2EE;--deck-b:#FF5CA8;--muted:#9a93ab;--font-display:'Geist',sans-serif}
+html,body{background:#0A0612!important;font-family:'Geist',system-ui,sans-serif!important}
+body{padding-right:0!important}
+:root{--dockw:clamp(400px,29vw,520px)}
+
+/* Player: rechts fest, rollt nicht mit */
+#dj-player{position:fixed!important;top:0;right:0;bottom:0;width:var(--dockw)!important;overflow-y:auto!important;overflow-x:hidden;
+ z-index:30;padding:10px!important;border:0;border-left:1px solid rgba(255,255,255,.07);
+ background:#0d0816!important;box-shadow:none!important;scrollbar-width:thin;zoom:1!important}
+#dj-player .dj-decks{display:flex!important;flex-direction:column;gap:10px;padding:0!important;max-width:none!important;margin:0!important}
+#dj-player #deck-A{order:1}#dj-player .dj-master{order:2}#dj-player #deck-B{order:3}
+#dj-player .dj-deck,#dj-player .dj-master{border-radius:22px!important;padding:12px 12px 14px!important;
+ background:rgba(255,255,255,.04)!important;box-shadow:inset 0 1px 1px rgba(255,255,255,.1),0 0 0 1px rgba(255,255,255,.06)!important;border:0!important}
+#dj-player .cc-screw{display:none}
+#dj-player .cc-screen{aspect-ratio:auto;height:132px!important;border-radius:14px;overflow:hidden}
+#dj-player .dj-deck-info strong{font-size:15px}
+#dj-player .dj-waveform{height:34px}
+#dj-player .cc-lyrics{order:4}
+
+/* Inhalt links bündig, Platz für Player rechts */
+main.decade-main,header.decade-header{margin-left:0!important;margin-right:0!important;max-width:none!important;padding-right:calc(var(--dockw) + 24px)!important;padding-left:24px!important}
+
+@media (max-width:1100px){
+ #dj-player{position:static!important;width:auto!important;height:auto}
+ main.decade-main,header.decade-header{padding-right:12px!important;padding-left:12px!important}
+}
+
+/* Feinschliff: kompakter, nichts überlappt */
+#dj-player .cc-screen{height:112px!important}
+#dj-player .dj-deck,#dj-player .dj-master{gap:7px!important;padding:10px 12px 12px!important}
+#dj-player .dj-deck-controls{gap:6px}
+#dj-player .cc-play,#dj-player .cc-cuebtn{width:46px!important;height:46px!important}
+#dj-player .cc-small{width:36px!important}
+#dj-player .cc-pads{column-gap:8px!important;row-gap:6px!important}
+#dj-player .cc-pads .dj-pitch{gap:6px;flex-wrap:nowrap}
+#dj-player .dj-knob-wrap{width:32px;height:32px}
+#dj-player .cc-pitch-label,#dj-player .dj-pitch .cc-label{display:none}
+#dj-player .dj-master{gap:8px!important}
+#dj-player .cc-channels{min-height:0}
+
+/* Beide Player ins Bild: Höhen richten sich nach dem Fenster */
+#dj-player{padding:6px!important}
+#dj-player .dj-decks{gap:6px}
+#dj-player .cc-screen{height:clamp(54px,11vh,100px)!important}
+#dj-player .dj-deck,#dj-player .dj-master{padding:7px 10px 8px!important;gap:5px!important;border-radius:18px!important}
+#dj-player .dj-waveform{height:22px}
+#dj-player .cc-channels{height:clamp(50px,8vh,80px)!important;min-height:0}
+#dj-player .cc-ch .cc-fader{height:100%!important}
+#dj-player .cc-ch .cc-vu{height:100%!important}
+#dj-player .cc-mixhead{margin:0}
+#dj-player .dj-crossfader,#dj-player .dj-volume{margin:0}
+#dj-player .dj-tools-panel{padding:4px 8px!important;gap:4px!important}
+#dj-player .dj-bpm-match{display:none}
+#dj-player .cc-cue{height:26px!important}
+#dj-player .cc-play,#dj-player .cc-cuebtn{width:38px!important;height:38px!important}
+
+/* ===== Schönheitspolitur: nur Optik, Anordnung bleibt ===== */
+:root{--ink:#F3EFFA;--soft:#9a93ab;--gold:#F4C26B;--hair:rgba(255,255,255,.08);--ease:cubic-bezier(.32,.72,0,1)}
+body,button,input,select,.generator *,#dj-player *{font-family:'Geist',system-ui,sans-serif}
+.cc-time,.cc-bpm,.generator-count,.dj-pitch-display,.cc-master b,.dj-bpm-readout-value,.cc-cue small,.gen-dd-label{font-family:'Geist Mono',ui-monospace,monospace!important}
+body{background:radial-gradient(900px 500px at 10% -10%,rgba(111,226,238,.07),transparent 60%),radial-gradient(800px 500px at 70% 0,rgba(255,92,168,.06),transparent 60%),#0A0612!important;color:var(--ink)}
+::selection{background:rgba(111,226,238,.3)}
+*{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.18) transparent}
+
+/* Generator: Doppelrand-Platte */
+section.generator{background:rgba(255,255,255,.035)!important;border:0!important;border-radius:30px!important;padding:8px!important;
+ box-shadow:0 0 0 1px var(--hair),0 30px 60px -30px rgba(0,0,0,.7)!important}
+section.generator>*{position:relative}
+section.generator h2{font-weight:600;letter-spacing:-.01em}
+.generator-body{gap:14px}
+
+/* Eingabefelder und Wähler: ruhig statt Neon */
+.search-box,.search-input{border-radius:999px!important}
+.search-box{background:rgba(255,255,255,.04)!important;border:0!important;box-shadow:inset 0 0 0 1px var(--hair)!important}
+.gen-dd,.gen-dd-trigger{background:rgba(255,255,255,.035)!important;border:0!important;border-radius:20px!important;box-shadow:inset 0 1px 1px rgba(255,255,255,.08),0 0 0 1px var(--hair)!important}
+.gen-dd *{text-shadow:none!important}
+.gen-dd-label{color:var(--soft)!important;letter-spacing:.14em;font-size:10px}
+.gen-dd-value{color:var(--ink)!important;font-weight:600;letter-spacing:0!important;text-transform:none!important}
+.gen-dd-step{border-radius:50%!important;background:rgba(255,255,255,.07)!important;border:0!important;color:var(--ink)!important;box-shadow:none!important;transition:transform .5s var(--ease),background .3s}
+.gen-dd-step:hover{background:rgba(255,255,255,.14)!important;transform:scale(1.06)}
+
+/* Chips und Knöpfe als Pillen mit weicher Bewegung */
+.decade-nav-chip,.decade-link-chip,.generator-actions button,.send-btn,.send-clear,.provider-btn,.dj-midi-toggle,.manualadd-toggle{
+ border-radius:999px!important;border:0!important;background:rgba(255,255,255,.06)!important;color:var(--ink)!important;
+ box-shadow:inset 0 0 0 1px var(--hair)!important;transition:transform .5s var(--ease),background .3s,box-shadow .3s}
+.decade-nav-chip:hover,.decade-link-chip:hover,.generator-actions button:hover,.dj-midi-toggle:hover,.manualadd-toggle:hover{background:rgba(255,255,255,.12)!important;transform:translateY(-1px)}
+.decade-nav-chip:active,.generator-actions button:active,.send-btn:active{transform:scale(.97)}
+.decade-nav-active{background:var(--a,#6FE2EE)!important;color:#06222a!important;font-weight:600;box-shadow:none!important}
+.decade-link-chip.now-playing,.decade-own-chip{background:var(--deck-b)!important;color:#2a0a18!important;font-weight:600;box-shadow:none!important}
+#gen-play-all{background:var(--gold)!important;color:#2b1d05!important;font-weight:600;box-shadow:none!important}
+.generator-count{background:transparent!important;color:var(--soft)!important;box-shadow:none!important}
+
+/* Liste und Warteschlange: eingefasste Karten */
+.generator-body>*{border-radius:24px!important}
+.song-grid{background:rgba(255,255,255,.03)!important;border:0!important;box-shadow:inset 0 0 0 1px var(--hair)!important;border-radius:24px!important}
+.song-grid-section-heading{border-color:var(--hair)!important;color:var(--soft)!important;font-weight:500}
+.song-grid-section-heading-mostwanted b,.song-grid-section-heading-mostwanted strong{color:var(--gold)!important}
+.song-tile{background:transparent!important;border:0!important;border-radius:16px!important;box-shadow:none!important;transition:background .4s var(--ease)}
+.song-tile:hover{background:rgba(255,255,255,.06)!important}
+.song-tile-media img,.song-tile-media{border-radius:10px!important}
+.song-tile-title{font-weight:600;color:var(--ink)}
+.song-tile-year{color:var(--soft)!important;font-style:normal!important;font-weight:400}
+.song-tile-artist{color:var(--soft)!important}
+.song-tile-icons button{border-radius:50%!important;background:rgba(255,255,255,.07)!important;border:0!important;transition:transform .5s var(--ease),background .3s}
+.song-tile-icons button:hover{background:rgba(255,255,255,.16)!important;transform:scale(1.08)}
+
+/* Player: gleiche Sprache, weniger Hardware-Glanz */
+#dj-player .dj-deck,#dj-player .dj-master{background:rgba(255,255,255,.035)!important}
+#dj-player .cc-pad{border-radius:12px!important;border:0!important;background:rgba(255,255,255,.06)!important;box-shadow:inset 0 0 0 1px var(--hair)!important}
+#dj-player .cc-cue{border-radius:12px!important}
+#dj-player .dj-deck-info strong{font-weight:600;text-shadow:none!important}
+#dj-player .dj-deck-label{border-radius:12px!important}
+#dj-player .cc-screen{border-radius:16px!important;box-shadow:0 0 0 1px var(--hair)}
+#dj-player .dj-autofade-toggle,#dj-player .dj-manual-fade-btn{border-radius:999px!important}
+#dj-player .dj-autofade-toggle.active{background:var(--gold)!important;color:#2b1d05!important;box-shadow:none!important}
+#dj-player .dj-master .cc-mixhead b{letter-spacing:.2em;color:var(--soft);font-weight:500}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Korrekturen */
+#gen-play-all:hover{background:#ffd283!important}
+aside.gen-history{background:rgba(255,255,255,.03)!important;border:0!important;box-shadow:inset 0 0 0 1px var(--hair)!important;border-radius:24px!important}
+.gen-queue-head{color:var(--ink)}
+.info-note{background:rgba(255,255,255,.035)!important;border:0!important;box-shadow:inset 0 0 0 1px var(--hair)!important;border-radius:20px!important;color:var(--soft)!important}
+.info-note b,.info-note strong{color:var(--ink)}
+.gen-history select{background:rgba(255,255,255,.06)!important;border:0!important;border-radius:999px!important;color:var(--ink)!important}
+.gen-history button{border-radius:999px!important}
+
+/* Spalten: Liste breiter, Warteschlange schmaler, kein toter Raum */
+.generator-body{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;align-items:start!important}
+.generator-body .song-grid{height:max(380px,calc(100vh - 300px))!important}
+.generator-body .gen-history{height:auto!important;min-height:0!important;max-height:max(380px,calc(100vh - 300px))!important;overflow-y:auto;align-self:start}
+@media (max-width:1100px){.generator-body{grid-template-columns:minmax(0,1fr)!important}}
+
+#dj-player .cc-screen{height:clamp(54px,13vh,130px)!important}
+#dj-player .cc-screen{height:clamp(50px,9.5vh,96px)!important}
+#dj-player .cc-channels{height:clamp(44px,7vh,70px)!important}
+#dj-player .dj-deck,#dj-player .dj-master{padding:6px 10px 7px!important;gap:4px!important}
+#decade-nav-row,.decade-nav-row{flex-wrap:wrap;row-gap:8px}
+.decade-link-row{flex-wrap:wrap;row-gap:8px}
+.decade-link-row{margin-left:18px}#decade-nav-row{gap:6px}
+.generator-search{flex:0 1 260px!important;min-width:200px;max-width:280px}.decade-nav-chip,.decade-link-chip{padding-left:11px!important;padding-right:11px!important}
+.decade-link-row .decade-link-label{margin-left:14px}#decade-nav-row{margin-right:6px}
+.decade-link-row{margin-left:24px!important}
+
+/* Mixer kleiner, Player größer */
+#dj-player .cc-channels{height:clamp(26px,4vh,40px)!important}
+#dj-player .dj-master{gap:3px!important;padding:5px 10px 6px!important}
+#dj-player .dj-master .cc-mixhead{min-height:0}
+#dj-player .dj-fade-row button{padding-top:3px!important;padding-bottom:3px!important;min-height:0!important;height:26px!important}
+#dj-player .dj-tools-panel{padding:2px 8px!important;min-height:0!important}
+#dj-player .dj-bpm-sync-btn{height:22px!important}
+#dj-player .cc-screen{height:clamp(66px,13.5vh,130px)!important}
+#dj-player .dj-waveform{height:26px}
+#dj-player .cc-channels{height:clamp(34px,5vh,46px)!important;margin-top:6px!important;overflow:visible}
