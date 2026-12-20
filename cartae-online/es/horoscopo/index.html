@@ -89,9 +89,15 @@ var cur=0,cards=null;
 var el=function(i){return document.getElementById(i)};
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function fromHash(){var h=(location.hash||'').slice(1),i=D.slugs.indexOf(h);if(i<0){try{i=D.slugs.indexOf(localStorage.getItem('cartae-zeichen'))}catch(e){}}return i<0?0:i}
+function pick(z){
+ var A=Date.UTC(2026,11,19),t=Math.max(A,Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())),hist=[],ids=[];
+ for(var d=A;d<=t;d+=864e5){var u=new Date(d),key=u.getUTCFullYear()+'-'+(u.getUTCMonth()+1)+'-'+u.getUTCDate();
+  var ban=[].concat(hist[hist.length-1]||[],hist[hist.length-2]||[],hist[hist.length-3]||[]);ids=[];var i=0;
+  while(ids.length<3){var v=fnv(D.slugs[z]+'|'+key+'|'+i)%cards.length;i++;if(ids.indexOf(v)<0&&ban.indexOf(v)<0)ids.push(v)}
+  hist.push(ids)}
+ return ids}
 function draw(){
- var z=cur,ids=[],i=0;
- while(ids.length<3){var v=fnv(D.slugs[z]+'|'+ymd+'|'+i)%cards.length;i++;if(ids.indexOf(v)<0)ids.push(v)}
+ var z=cur,ids=pick(z);
  var ks=ids.map(function(v){return cards[v]}),q=D.q;
  var h='';
  ks.forEach(function(k,n){var nn=('0'+k.n).slice(-2);
