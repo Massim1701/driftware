@@ -12,7 +12,7 @@ html.ruhe #aktion a:not(.rnlink):hover{text-decoration:underline}
 html.ruhe .cu-knopf,html.ruhe .cu-box,html.ruhe #cartae-umfrage{display:none!important}
 
 /* 3. Mehr Luft, schmalere Textspalte */
-html.ruhe section.price,html.ruhe section.wall,html.ruhe section.close{padding-top:150px;padding-bottom:150px}
+html.ruhe section.price,html.ruhe section.wall,html.ruhe section.close{padding-top:64px;padding-bottom:64px}
 html.ruhe section.tl,html.ruhe section.nl{padding-top:96px;padding-bottom:96px}
 html.ruhe .kopf{max-width:680px;margin-left:auto;margin-right:auto}
 html.ruhe .kopf p,html.ruhe .lead-n{max-width:640px;margin-left:auto;margin-right:auto}
