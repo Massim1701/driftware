@@ -1085,5 +1085,5 @@ document.body.classList.remove('nojs');
 <script src="/cartae-teilen.js?v=4" defer></script>
 <script src="/cartae-silvester.js?v=1" defer></script>
 <script src="/cartae-fortschritt.js?v=1" defer></script>
-</body>
+<style>#cartae-scroll{position:fixed;left:50%;bottom:22px;z-index:19;width:28px;height:46px;margin-left:-14px;border:2px solid #1E3328;border-radius:16px;background:rgba(251,246,236,.55);box-sizing:border-box;pointer-events:none;transition:opacity .4s}#cartae-scroll::before{content:"";position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:3px;background:#D4AE5E;animation:cs-rad 1.8s ease-in-out infinite}#cartae-scroll.weg{opacity:0}@keyframes cs-rad{0%{transform:translateY(0);opacity:1}70%{transform:translateY(14px);opacity:0}100%{transform:translateY(0);opacity:0}}@media(prefers-reduced-motion:reduce){#cartae-scroll::before{animation:none}}@media(max-width:700px){#cartae-scroll{display:none}}</style><div id="cartae-scroll" aria-hidden="true"></div><script>(function(){var e=document.getElementById("cartae-scroll");function f(){e.classList.toggle("weg",scrollY>40)}addEventListener("scroll",f,{passive:true});f()})()</script></body>
 </html>
