@@ -1,6 +1,6 @@
 /* Sterne-Voting (21.12.2026): kleines Fenster unten links, einmal pro Besucher. Stimme = Beacon /zz/stern (nur Protokollzeile), Auswertung kommt aus /zz/sterne.json. Kein Cookie. */
 (function () {
-  var LIVE = false; // false = nur sichtbar mit ?sterne=1 (Test); true = fuer alle
+  var LIVE = true;  // false = nur sichtbar mit ?sterne=1 (Test); true = fuer alle
   var p = location.pathname.replace(/\/+$/, "");
   if (!/^(\/(en|es|it|fr))?$/.test(p)) return;
   var K = "cartae.sterne", T0 = Date.now();
