@@ -34,8 +34,8 @@
     if (box) return;
     var st = document.createElement("style");
     st.textContent =
-      "#cartae-sterne{position:fixed;left:18px;bottom:18px;z-index:45;width:300px;max-width:calc(100vw - 36px);box-sizing:border-box;padding:20px 20px 16px;text-align:center;background:#FBF6EC;color:#1E3328;border:1px solid #D9CDB0;border-radius:16px;box-shadow:0 14px 40px -10px rgba(30,51,40,.35);font-family:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;animation:cs-ein .5s cubic-bezier(.2,.8,.2,1)}" +
-      "@keyframes cs-ein{from{opacity:0;transform:translateY(14px)}}" +
+      "#cartae-sterne{position:fixed;left:18px;bottom:18px;z-index:45;width:300px;max-width:calc(100vw - 36px);box-sizing:border-box;padding:20px 20px 16px;text-align:center;background:#FBF6EC;color:#1E3328;border:1px solid #D9CDB0;border-radius:16px;box-shadow:0 14px 40px -10px rgba(30,51,40,.35);font-family:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;animation:cs-ein .6s cubic-bezier(.2,.8,.2,1)}" +
+      "@keyframes cs-ein{from{transform:translateY(calc(100% + 40px))}}#cartae-sterne.cs-aus{transform:translateY(calc(100% + 40px));transition:transform .45s cubic-bezier(.5,0,.75,0)}" +
       "#cartae-sterne h2{margin:0 0 4px;font-size:1.15rem;font-weight:600;padding:0 18px;line-height:1.25}" +
       "#cartae-sterne .cs-s{margin:0 0 12px;color:#5d6a60;font-size:.88rem;line-height:1.35}" +
       "#cartae-sterne .cs-x{all:unset;position:absolute;top:8px;right:10px;width:30px;height:30px;display:grid;place-items:center;cursor:pointer;color:#5d6a60;font-size:1.3rem;line-height:1;border-radius:8px}" +
@@ -46,7 +46,7 @@
       "#cartae-sterne .cs-b{margin:12px auto 0;text-align:left}#cartae-sterne .cs-b div{display:grid;grid-template-columns:28px 1fr;align-items:center;gap:10px;font-size:.8rem;margin:4px 0;color:#5d6a60}" +
       "#cartae-sterne .cs-b i{display:block;height:7px;border-radius:99px;background:#E6DAB9;overflow:hidden}#cartae-sterne .cs-b b{display:block;height:100%;background:#D4AE5E;border-radius:99px}" +
       "@media(max-width:640px){#cartae-sterne{left:10px;bottom:10px;width:auto;max-width:calc(100vw - 20px);right:10px;padding:14px 14px 10px}}" +
-      "@media(prefers-reduced-motion:reduce){#cartae-sterne{animation:none}}";
+      "@media(prefers-reduced-motion:reduce){#cartae-sterne{animation:none}#cartae-sterne.cs-aus{transition:none}}";
     document.head.appendChild(st);
     box = document.createElement("section");
     box.id = "cartae-sterne"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", x.h);
@@ -59,10 +59,11 @@
     r.addEventListener("mouseover", function (e) { var b = e.target.closest("button"); if (b) mal(+b.dataset.n); });
     r.addEventListener("mouseleave", function () { mal(0); });
     r.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) abgeben(+b.dataset.n); });
-    box.querySelector(".cs-x").addEventListener("click", function () { merken(); box.remove(); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && box.parentNode) { merken(); box.remove(); } });
+    box.querySelector(".cs-x").addEventListener("click", function () { merken(); weg(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && box.parentNode) { merken(); weg(); } });
     document.body.appendChild(box);
   }
+  function weg() { if (!box || !box.parentNode) return; box.classList.add("cs-aus"); var b = box; setTimeout(function () { if (b.parentNode) b.remove(); }, 480); }
   function merken() { try { localStorage.setItem(K, "1"); } catch (e) {} }
   function abgeben(n) {
     if (done) return; done = 1; merken();
@@ -77,8 +78,8 @@
         box.innerHTML = inner + '<div class="cs-n">' + String(j.avg).replace(".", L === "en" ? "." : ",") + " <small>" + x.v + '</small></div><div class="cs-b">' + bal + "</div>";
       } else box.innerHTML = inner + '<p class="cs-s" style="margin:0">' + x.w + "</p>";
     }).catch(function () { box.innerHTML = inner + '<p class="cs-s" style="margin:0">' + x.w + "</p>"; }).then(function () {
-      var c = box.querySelector(".cs-x"); if (c) c.addEventListener("click", function () { box.remove(); });
-      setTimeout(function () { if (box.parentNode) box.remove(); }, 5000);
+      var c = box.querySelector(".cs-x"); if (c) c.addEventListener("click", weg);
+      setTimeout(weg, 2800);
     });
   }
 })();
