@@ -12,3 +12,5 @@ html.kopf body{padding-top:40px}html.kopf .top{top:40px!important}
 @media(max-width:700px){.aktion{font-size:.82rem}html.kopf body{padding-top:96px}html.kopf .top{top:96px!important}}
 html.ruhe.kopf body{padding-top:40px!important}
 html.aktion-aus body{padding-top:0!important}html.aktion-aus .top{top:0!important}
+html body #cartae-hinweis-k.sb{zoom:.5;top:118px;right:14px}
+.cu-knopf,.cu-box,#cartae-umfrage{display:none!important}
