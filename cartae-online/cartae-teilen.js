@@ -20,7 +20,7 @@
     ['WhatsApp',function(x){return 'https://wa.me/?text='+E(x.t+' '+x.u);}],
     ['Telegram',function(x){return 'https://t.me/share/url?url='+E(x.u)+'&text='+E(x.t);}],
     ['Facebook',function(x){return 'https://www.facebook.com/sharer/sharer.php?u='+E(x.u);}],
-    ['X',function(x){return 'https://twitter.com/intent/tweet?text='+E(x.t)+'&url='+E(x.u);}],
+    ['X',function(x){return 'https://twitter.com/intent/tweet?text='+E(x.k)+'&url='+E(x.u);}],
     ['Pinterest',function(x){return 'https://www.pinterest.com/pin/create/button/?url='+E(x.u)+'&media='+E(x.m)+'&description='+E(x.t);}],
     ['SMS',function(x){return 'sms:?&body='+E(x.t+' '+x.u);}]
   ];
@@ -54,7 +54,14 @@
     var kw=((document.getElementById('tk-kw')||{}).textContent||'').replace(/\s+/g,' ').trim();
     var s=n.toLowerCase();if(lang==='de')s=s.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue');s=s.replace(/œ/g,'oe').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
     var u=s?'https://cartae.online'+T.b+s+'/?utm_source=teilen':T.u;
-    return {t:T.t.replace('{n}',n).replace('{k}',kw).replace(/\s+$/,''),u:u,m:m||'https://cartae.online/img/t/de-17.jpg'};
+    function tx(id){return ((document.getElementById(id)||{}).textContent||'').replace(/\s+/g,' ').trim();}
+    var kern=tx('tk-kern'),rat=tx('tk-rat'),re_=document.getElementById('tk-rat'),rb=re_&&re_.parentNode?re_.parentNode.querySelector('b'):null,rl=rb?rb.textContent.trim():'';
+    var kopf=T.t.split('{n}')[0]+n+(kw?'\n'+kw:''),rz=rat?rl+' '+rat:'';
+    var voll=[kopf,kern,rz].filter(Boolean).join('\n\n');
+    var kurz=voll;
+    if(kurz.length>250)kurz=[kopf,rz].filter(Boolean).join('\n\n');
+    if(kurz.length>250){var r2=kurz.slice(0,249),i=r2.lastIndexOf(' ');kurz=(i>kopf.length?r2.slice(0,i):r2)+'\u2026';}
+    return {t:voll,k:kurz,u:u,m:m||'https://cartae.online/img/t/de-17.jpg'};
   }
   function setze(){var x=daten();as.forEach(function(a){a.href=a._f(x);});}
   as.forEach(function(a){a.addEventListener('click',setze);a.addEventListener('focus',setze);a.addEventListener('pointerdown',setze);});
