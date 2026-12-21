@@ -14,3 +14,5 @@ html.ruhe.kopf body{padding-top:40px!important}
 html.aktion-aus body{padding-top:0!important}html.aktion-aus .top{top:0!important}
 html body #cartae-hinweis-k.sb{zoom:.5;top:118px;right:14px}
 .cu-knopf,.cu-box,#cartae-umfrage{display:none!important}
+html.ruhe .aktion-ende{display:none!important}
+.qz{border:2px solid #D4AE5E!important;background:#FFFAEB!important}.qz>summary{font-size:1.05rem}
