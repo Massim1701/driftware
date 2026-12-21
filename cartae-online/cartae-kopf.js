@@ -18,7 +18,7 @@
   if(!document.getElementById("aktion")){
     var w=document.createElement("div");w.innerHTML=d.aktion;var b=w.firstChild;
     document.body.insertBefore(b,document.body.firstChild);
-    h.classList.add("kopf");
+    h.classList.add("ckopf");
     if(!document.querySelector('script[src*="cartae-aktion.js"]')){var s=document.createElement("script");s.src="/cartae-aktion.js";document.body.appendChild(s)}
   }
   var top=document.querySelector("header.top");if(top&&top.hasAttribute("data-m0")){top.removeAttribute("data-m0");top.style.removeProperty("top")}

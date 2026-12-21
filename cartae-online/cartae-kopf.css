@@ -8,9 +8,9 @@
 .aktion a.rnlink{background:transparent;color:#f4d98a;border:1px solid rgba(244,217,138,.75);animation:rnpulse 2.4s ease-in-out infinite}@keyframes rnpulse{0%,100%{box-shadow:0 0 0 0 rgba(244,217,138,.5)}50%{box-shadow:0 0 0 7px rgba(244,217,138,0)}}
 .aktion .aktion-zeit{font-variant-numeric:tabular-nums;font-weight:700;color:#f4d98a}
 .aktion-aus .aktion,.aktion-aus .akt{display:none!important}
-html.kopf body{padding-top:40px}html.kopf .top{top:40px!important}
-@media(max-width:700px){.aktion{font-size:.82rem}html.kopf body{padding-top:96px}html.kopf .top{top:96px!important}}
-html.ruhe.kopf body{padding-top:40px!important}
+html.ckopf body{padding-top:40px}html.ckopf .top{top:40px!important}
+@media(max-width:700px){.aktion{font-size:.82rem}html.ckopf body{padding-top:96px}html.ckopf .top{top:96px!important}}
+html.ruhe.ckopf body{padding-top:40px!important}
 html.aktion-aus body{padding-top:0!important}html.aktion-aus .top{top:0!important}
 html body #cartae-hinweis-k.sb{zoom:.5;top:118px;right:14px}
 .cu-knopf,.cu-box,#cartae-umfrage{display:none!important}
