@@ -1,5 +1,5 @@
 (function () {
-  if (document.getElementById("cartae-moses")) return;
+  if (document.getElementById("cartae-moses")||document.querySelector("header.top nav#hnav")) return;
   var L = (document.documentElement.lang || "de").slice(0, 2);
   var T = {
     de: { t: "Neu: Das 6. und 7. Buch Moses, kommentiert", l: "PDF ansehen", u: "/#moses-drucken" },
