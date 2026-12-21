@@ -20,3 +20,6 @@ html body #cartae-hinweis-k.sb,html body #cartae-hinweis{display:none!important}
 
 /* 21.12.: Tannenbaum und Silvester-Kachel auf Wunsch weg (Startseite zu voll) */
 html body #cartae-hinweis-k,html body #cartae-hinweis,html body #cartae-silv{display:none!important}
+
+/* 21.12.: Mail-Karte auf der Startseite kleiner und etwas hoeher */
+html body .cm-karte{zoom:.8;margin-top:-80px}
