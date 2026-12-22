@@ -14,7 +14,7 @@ a.k:first-child,li:first-child a.k{background:var(--sage);color:#fff}
 a.k:hover,a.k:focus-visible{border-color:var(--sage);outline:none}
 footer{padding:18px var(--m);font-size:.95rem;display:flex;gap:18px;flex-wrap:wrap}footer a{color:var(--soft)}
 </style><link rel="stylesheet" href="/cartae-design.css?v=2">
-</head><body>
+<link rel="stylesheet" href="/cartae-fuss-seite.css?v=1"></head><body>
 <main>
 <p class="nr">404</p>
 <h1 id="t">Diese Seite gibt es nicht</h1>
@@ -26,7 +26,7 @@ footer{padding:18px var(--m);font-size:.95rem;display:flex;gap:18px;flex-wrap:wr
 <li><a class="k" href="/tageskarte/">Tageskarte per Mail</a></li>
 </ul>
 </main>
-<footer><a href="/">Cartae</a><a href="/impressum.html">Impressum</a><a href="/privacy.html">Datenschutz</a></footer>
+
 <script>
 (function(){
 var T={
@@ -40,4 +40,15 @@ document.getElementById("t").textContent=x.t;document.getElementById("p").textCo
 document.getElementById("l").innerHTML=x.l.map(function(a){return '<li><a class="k" href="'+a[0]+'">'+a[1]+'</a></li>'}).join("");
 })();
 </script><script src="/cartae-fortschritt.js?v=1" defer></script>
+<footer class="startfuss">
+  <div class="mark" role="img" aria-label="Cartae"><span>C</span><span>A</span><span>R</span><span>T</span><span>A</span><span>E</span></div>
+  <div class="cols">
+    <div><a href="/#karten" data-tk>Tageskarte</a></div>
+    <div><a href="/#karten">Karten</a><a href="/karten/">Lenormand-Karten</a><a href="/tarot-karten/">Tarot-Karten</a><a href="/#buch">Bücher</a></div>
+    <div><a href="/#decks">Decks</a><a href="mailto:info@driftware.online">Support</a><a href="/ueber-uns/">Über uns</a><a href="/inhalt/">Alle Inhalte</a><a href="https://www.youtube.com/@Cartae.online" rel="noopener" target="_blank">YouTube</a><a href="https://www.instagram.com/lenormandcartae/" rel="noopener" target="_blank">Instagram</a></div>
+    <div><a href="/datenschutz/">Datenschutz (App)</a><a href="/privacy.html">Datenschutz (Web)</a></div>
+    <div><a href="/disclaimer/">Hinweis zu Karten</a><a href="/impressum.html">Impressum</a><a href="/verkaufsbedingungen/">Verkaufsbedingungen</a><a href="/widerruf/">Widerruf</a><p style="margin-top:.8em;color:#C4D0C8">Fragen: info@driftware.online</p></div>
+  </div>
+  <div class="last"><span>© 2026 Driftware. Cartae ist ein Produkt von <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="#">Nach oben</a></div>
+</footer>
 </body></html>

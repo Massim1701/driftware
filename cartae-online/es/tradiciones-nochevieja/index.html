@@ -129,10 +129,10 @@ details.uebersicht li{margin:.25em 0;break-inside:avoid}
 .kacheln strong{display:block;font-size:1.5rem;font-weight:600;margin-bottom:.3em}
 @media(max-width:860px){.kacheln{grid-template-columns:1fr}}
 .karten-links{margin:1.6em 0 0}.karten-links a{margin-right:.2em}
-footer{background:#070B22;padding:clamp(36px,5vw,64px) var(--rand) 48px;font-size:1rem;color:var(--weich)}
-footer a{color:var(--licht)}
-footer .gross{font-size:clamp(2rem,6vw,5rem);line-height:1;color:var(--gold);margin:0 0 .4em}
-footer p{margin:.4em 0;max-width:62em}
+.nachspann{background:#070B22;padding:clamp(36px,5vw,64px) var(--rand) 48px;font-size:1rem;color:var(--weich)}
+.nachspann a{color:var(--licht)}
+.nachspann .gross{font-size:clamp(2rem,6vw,5rem);line-height:1;color:var(--gold);margin:0 0 .4em}
+.nachspann p{margin:.4em 0;max-width:62em}
 .credits{font-size:.95rem}
 /* Einblenden */
 .js .karte,.js .zwischen p,.js .waehlen,.js .faq details{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
@@ -173,11 +173,11 @@ header.top a.back{color:var(--weich)}
 .kacheln a:hover{background:#EDF1E2;color:var(--licht)}
 .zugkarte{background:#fff;box-shadow:inset 0 0 0 1px rgba(31,43,37,.2);border-radius:6px}
 .zugkarte .land{color:var(--grun)}
-footer{background:#1E3328;color:#E4DECF}
-footer a{color:#FBF6EC}
-footer .gross{color:#D4AE5E}
+.nachspann{background:#1E3328;color:#E4DECF}
+.nachspann a{color:#FBF6EC}
+.nachspann .gross{color:#D4AE5E}
 :focus-visible{outline-color:var(--salbei)}
-</style></head><body>
+</style><link rel="stylesheet" href="/cartae-fuss-seite.css?v=1"></head><body>
 <div id="fortschritt" aria-hidden="true"></div>
 <a class="skip" href="#inhalt">Ir al contenido</a>
 <header class="top"><a class="brand" href="/es/">Cartae</a><a class="back" href="/es/">← Volver al inicio</a></header>
@@ -578,12 +578,12 @@ footer .gross{color:#D4AE5E}
 <p class="karten-links">Significados de cartas relacionados: <a href="/es/cartas-lenormand/el-trebol/">El Trébol</a> (suerte, oportunidad), <a href="/es/cartas-lenormand/el-barco/">El Barco</a> (viaje, lejanía), <a href="/es/cartas-lenormand/el-anillo/">El Anillo</a> (compromiso), <a href="/es/cartas-lenormand/las-estrellas/">Las Estrellas</a> (orientación, esperanza), <a href="/es/cartas-lenormand/el-ancla/">El Ancla</a> (estabilidad, metas).</p>
 </section>
 </main>
-<footer>
+<section class="nachspann">
 <p class="gross">Feliz Año Nuevo.</p>
 <p>¿Has encontrado un error o conoces una tradición que falta? Escríbenos a <a href="mailto:info@driftware.online">info@driftware.online</a>. Investigación a 13 de diciembre de 2026.</p>
 <p class="credits">Imágenes: <a href="https://commons.wikimedia.org/wiki/File:Cellarius-map-zodiac.jpg">Cellarius-map-zodiac</a> de Andreas Cellarius (dominio público); <a href="https://commons.wikimedia.org/wiki/File:Andreas_Cellarius%27_Theoria_Lunae,_Eius_Motum_Per_Eccentricum_Et_Epicyclum_Demonstrans.jpg">Theoria Lunae</a> de Andreas Cellarius (dominio público); <a href="https://commons.wikimedia.org/wiki/File:Milky_way1.jpg">Milky way1</a> de NASA/JPL-Caltech/UCLA (dominio público); <a href="https://commons.wikimedia.org/wiki/File:In_the_photo_there_is_one_Perseid,_Milky_Way_and_Andromega_galaxy_and_light_pollution_on_the_horizon_-_Luhasoo_bog_in_Estonia.jpg">Cielo estrellado sobre el pantano de Luhasoo</a> de Martin Mark, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=27807174">Planisphaerium Ptolemaicum</a> de Norman B. Leventhal Map Center (maps.bpl.org), <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>; todas vía Wikimedia Commons.</p>
 <p><a href="/es/">Cartae</a> · <a href="/es/sobre-nosotros/">Sobre nosotros</a> · <a href="/impressum.html">Aviso legal (alemán)</a> · <a href="/es/politica-de-privacidad/">Política de privacidad</a> · © 2026 Driftware</p>
-</footer>
+</section>
 <script>
 (function(){
   document.documentElement.classList.add('js');
@@ -653,4 +653,14 @@ footer .gross{color:#D4AE5E}
 })();
 </script>
 <script src="/cartae-brauch-teilen.js?v=3" defer></script>
+<footer class="startfuss">
+  <div class="mark" role="img" aria-label="Cartae"><span>C</span><span>A</span><span>R</span><span>T</span><span>A</span><span>E</span></div>
+  <div class="cols">
+    <div><a href="/es/#cartas">Cartas</a><a href="/es/cartas-lenormand/">Cartas Lenormand</a><a href="/es/cartas-de-tarot/">Cartas de tarot</a><a href="/es/#libro">Libro</a></div>
+    <div><a href="/es/#baraja">Baraja</a><a href="/cdn-cgi/l/email-protection#50393e363f103422393624273122357e3f3e3c393e35">Contacto</a><a href="/es/sobre-nosotros/">Sobre nosotros</a><a href="/es/contenido/">Todos los contenidos</a><a href="https://www.youtube.com/@Cartae.online" rel="noopener">YouTube</a></div>
+    <div><a href="/es/privacidad/">Privacidad (app)</a><a href="/es/politica-de-privacidad/">Política de privacidad (web)</a><a href="/es/aviso-cartas/">Aviso sobre las cartas</a><a href="/impressum.html">Aviso legal (alemán)</a></div>
+    <div><a href="/es/condiciones/">Condiciones de venta</a><a href="/es/desistimiento/">Desistimiento</a><p style="margin-top:.8em;color:#C4D0C8">Preguntas: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a1c8cfc7cee1c5d3c8c7d5d6c0d3c48fcecfcdc8cfc4">[email&#160;protected]</a></p></div>
+  </div>
+  <div class="last"><span>© 2026 Driftware. Cartae es un producto de <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="#">Volver arriba</a></div>
+</footer>
 </body></html>

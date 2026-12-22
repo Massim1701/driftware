@@ -129,10 +129,10 @@ details.uebersicht li{margin:.25em 0;break-inside:avoid}
 .kacheln strong{display:block;font-size:1.5rem;font-weight:600;margin-bottom:.3em}
 @media(max-width:860px){.kacheln{grid-template-columns:1fr}}
 .karten-links{margin:1.6em 0 0}.karten-links a{margin-right:.2em}
-footer{background:#070B22;padding:clamp(36px,5vw,64px) var(--rand) 48px;font-size:1rem;color:var(--weich)}
-footer a{color:var(--licht)}
-footer .gross{font-size:clamp(2rem,6vw,5rem);line-height:1;color:var(--gold);margin:0 0 .4em}
-footer p{margin:.4em 0;max-width:62em}
+.nachspann{background:#070B22;padding:clamp(36px,5vw,64px) var(--rand) 48px;font-size:1rem;color:var(--weich)}
+.nachspann a{color:var(--licht)}
+.nachspann .gross{font-size:clamp(2rem,6vw,5rem);line-height:1;color:var(--gold);margin:0 0 .4em}
+.nachspann p{margin:.4em 0;max-width:62em}
 .credits{font-size:.95rem}
 /* Einblenden */
 .js .karte,.js .zwischen p,.js .waehlen,.js .faq details{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
@@ -173,11 +173,11 @@ header.top a.back{color:var(--weich)}
 .kacheln a:hover{background:#EDF1E2;color:var(--licht)}
 .zugkarte{background:#fff;box-shadow:inset 0 0 0 1px rgba(31,43,37,.2);border-radius:6px}
 .zugkarte .land{color:var(--grun)}
-footer{background:#1E3328;color:#E4DECF}
-footer a{color:#FBF6EC}
-footer .gross{color:#D4AE5E}
+.nachspann{background:#1E3328;color:#E4DECF}
+.nachspann a{color:#FBF6EC}
+.nachspann .gross{color:#D4AE5E}
 :focus-visible{outline-color:var(--salbei)}
-</style></head><body>
+</style><link rel="stylesheet" href="/cartae-fuss-seite.css?v=1"></head><body>
 <div id="fortschritt" aria-hidden="true"></div>
 <a class="skip" href="#inhalt">Aller au contenu</a>
 <header class="top"><a class="brand" href="/fr/">Cartae</a><a class="back" href="/fr/">← Retour à l’accueil</a></header>
@@ -578,12 +578,12 @@ footer .gross{color:#D4AE5E}
 <p class="karten-links">Significations de cartes associées : <a href="/fr/cartes-lenormand/le-trefle/">Le Trèfle</a> (chance, opportunité), <a href="/fr/cartes-lenormand/le-navire/">Le Navire</a> (voyage, éloignement), <a href="/fr/cartes-lenormand/l-anneau/">L’Anneau</a> (engagement), <a href="/fr/cartes-lenormand/les-etoiles/">Les Étoiles</a> (orientation, espoir), <a href="/fr/cartes-lenormand/l-ancre/">L’Ancre</a> (stabilité, objectifs).</p>
 </section>
 </main>
-<footer>
+<section class="nachspann">
 <p class="gross">Bonne année.</p>
 <p>Tu as trouvé une erreur ou tu connais une tradition qui manque ? Écris-nous à <a href="mailto:info@driftware.online">info@driftware.online</a>. Recherches arrêtées au 13 décembre 2026.</p>
 <p class="credits">Images : <a href="https://commons.wikimedia.org/wiki/File:Cellarius-map-zodiac.jpg">Cellarius-map-zodiac</a> par Andreas Cellarius (domaine public); <a href="https://commons.wikimedia.org/wiki/File:Andreas_Cellarius%27_Theoria_Lunae,_Eius_Motum_Per_Eccentricum_Et_Epicyclum_Demonstrans.jpg">Theoria Lunae</a> par Andreas Cellarius (domaine public); <a href="https://commons.wikimedia.org/wiki/File:Milky_way1.jpg">Milky way1</a> par NASA/JPL-Caltech/UCLA (domaine public); <a href="https://commons.wikimedia.org/wiki/File:In_the_photo_there_is_one_Perseid,_Milky_Way_and_Andromega_galaxy_and_light_pollution_on_the_horizon_-_Luhasoo_bog_in_Estonia.jpg">Ciel étoilé au-dessus de la tourbière de Luhasoo</a> par Martin Mark, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=27807174">Planisphaerium Ptolemaicum</a> par Norman B. Leventhal Map Center (maps.bpl.org), <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>; toutes via Wikimedia Commons.</p>
 <p><a href="/fr/">Cartae</a> · <a href="/fr/a-propos/">À propos</a> · <a href="/impressum.html">Mentions légales (allemand)</a> · <a href="/fr/confidentialite/">Confidentialité</a> · © 2026 Driftware</p>
-</footer>
+</section>
 <script>
 (function(){
   document.documentElement.classList.add('js');
@@ -653,4 +653,14 @@ footer .gross{color:#D4AE5E}
 })();
 </script>
 <script src="/cartae-brauch-teilen.js?v=3" defer></script>
+<footer class="startfuss">
+  <div class="mark" role="img" aria-label="Cartae"><span>C</span><span>A</span><span>R</span><span>T</span><span>A</span><span>E</span></div>
+  <div class="cols">
+    <div><a href="/fr/#cartas">Cartes</a><a href="/fr/cartes-lenormand/">Cartes Lenormand</a><a href="/fr/cartes-de-tarot/">Cartes de tarot</a><a href="/fr/#libro">Livre</a></div>
+    <div><a href="/fr/#baraja">Jeu</a><a href="/cdn-cgi/l/email-protection#c7aea9a1a887a3b5aea1b3b0a6b5a2e9a8a9abaea9a2">Contact</a><a href="/fr/a-propos/">À propos</a><a href="/fr/contenu/">Tout le contenu</a><a href="https://www.youtube.com/@Cartae.online" rel="noopener">YouTube</a></div>
+    <div><a href="/fr/confidentialite/">Confidentialité</a><a href="/fr/avertissement/">Avertissement sur les cartes</a><a href="/impressum.html">Mentions légales (allemand)</a></div>
+    <div><a href="/fr/conditions/">Conditions de vente</a><a href="/fr/retractation/">Rétractation</a><p style="margin-top:.8em;color:#C4D0C8">Questions : <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="61080f070e210513080715160013044f0e0f0d080f04">[email&#160;protected]</a></p></div>
+  </div>
+  <div class="last"><span>© 2026 Driftware. Cartae est un produit de <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="#">Haut de page</a></div>
+</footer>
 </body></html>
