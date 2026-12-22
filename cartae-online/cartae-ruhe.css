@@ -54,3 +54,15 @@ html.ruhe .buch .acts{margin-top:22px!important;padding-top:0!important}
 html.ruhe .buch .acts{flex-wrap:nowrap!important;gap:4px!important}
 html.ruhe .buch .acts .btn.alt{padding:0 16px!important;font-size:1rem!important}
 html.ruhe .buch .acts .btn.kauf{font-size:.86rem!important;padding:0 4px!important;white-space:nowrap}
+
+/* 22.12.: Tageskarten-Anmeldung flacher */
+#tageskarte-abo.nl{padding-top:30px;padding-bottom:14px}
+#tageskarte-abo .nl-in{align-items:center}
+#tageskarte-abo h2{font-size:clamp(22px,2.2vw,30px);margin:0}
+#tageskarte-abo .nl-p{margin-top:4px;font-size:16px;max-width:none}
+#tageskarte-abo form{margin-top:10px}
+#tageskarte-abo .nl-msg{margin:6px 0 0;min-height:0}
+#tageskarte-abo .nl-msg:empty{margin:0}
+#tageskarte-abo .nl-note{margin-top:8px;font-size:12px;line-height:1.45;max-width:none}
+#tageskarte-abo .nl-fan{zoom:.62}
+@media(max-width:700px){#tageskarte-abo .nl-fan{zoom:.82}}
