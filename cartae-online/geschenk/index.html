@@ -53,7 +53,7 @@ footer{color:#5a5e52}
 <link rel="stylesheet" href="/cartae-sonder.css?v=1">
 </head>
 <body>
-<div class="aktion" role="region" aria-label="Weihnachtsangebot"><span><b>Aktion bis 31.12.:</b> Beide Bücher nur 29,99 € statt 35 €. Endet in <span class="aktion-zeit">…</span></span><a href="#werk">Jetzt verschenken</a></div>
+<div class="aktion" role="region" aria-label="Weihnachtsangebot"><span><b>Beide Bücher zusammen:</b> nur 29,99 € statt 32 €.</span><a href="#werk">Jetzt verschenken</a></div>
 <nav class="t"><a class="brand" href="/">Lenormand &amp; Tarot</a><a href="/rauhnaechte/">Rauhnächte</a></nav>
 <main class="wrap">
 <section class="hero">
@@ -65,7 +65,7 @@ footer{color:#5a5e52}
 <section class="werk" id="werk">
 <form onsubmit="return false" aria-label="Gutschein gestalten">
   <label for="buch">Welches Buch?</label>
-  <select id="buch"><option value="paket">Beide Bücher: Lenormand und Tarot</option><option value="lenormand">Lenormand-Buch (144 Seiten)</option><option value="tarot">Tarot-Buch (348 Seiten)</option></select>
+  <select id="buch"><option value="paket">Beide Bücher: Lenormand und Tarot</option><option value="lenormand">Lenormand-Buch (144 Seiten)</option><option value="tarot">Tarot-Buch (271 Seiten)</option></select>
   <p class="preis" id="preis"></p>
   <label for="fuer">Für wen?</label><input id="fuer" maxlength="40" placeholder="Name der beschenkten Person" value="">
   <label for="von">Von wem?</label><input id="von" maxlength="40" placeholder="Dein Name" value="">
@@ -80,12 +80,12 @@ footer{color:#5a5e52}
 <script src="/cartae-aktion.js"></script>
 <script>
 (function(){
-  var P={paket:{n:'Lenormand und Tarot, zwei Bücher',akt:'29,99',reg:35},lenormand:{n:'36 Schlüssel zum Unsichtbaren (Lenormand)',akt:15,reg:15},tarot:{n:'Der erste Schritt ins Tarot',akt:20,reg:20}};
+  var P={paket:{n:'Lenormand und Tarot, zwei Bücher',akt:'29,99',reg:32},lenormand:{n:'36 Schlüssel zum Unsichtbaren (Lenormand)',akt:'14,50',reg:'14,50'},tarot:{n:'Der erste Schritt ins Tarot',akt:'17,50',reg:'17,50'}};
   var $=function(i){return document.getElementById(i);};
   function aus(){return document.documentElement.classList.contains('aktion-aus');}
   function z(){
     var k=$('buch').value,p=P[k];
-    $('preis').innerHTML=(aus()||p.akt===p.reg)?'<b>'+p.reg+' €</b> als PDF':'<b>'+p.akt+' €</b> als PDF <s>statt '+p.reg+' €</s>, nur bis 31.12.';
+    $('preis').innerHTML=(p.akt===p.reg)?'<b>'+p.reg+' €</b> als PDF':'<b>'+p.akt+' €</b> als PDF <s>statt '+p.reg+' €</s>';
     $('kaufen').href='/api/kaufen?p='+k;
     $('g-fuer').textContent=$('fuer').value.trim()?'Für '+$('fuer').value.trim():'Für dich';
     $('g-buch').textContent=p.n;
