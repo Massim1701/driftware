@@ -1,30 +1,32 @@
+/* Zwei App-Pillen oben links (22.12.): Tarot und Lenormand */
 (function () {
-  if (document.getElementById("cartae-app-hinweis")) return;
+  var TAROT_LIVE = false; // auf true setzen, sobald Apple die Tarot-App freigegeben hat
+  if (document.getElementById("cartae-app-pillen")) return;
   var L = (document.documentElement.lang || "de").slice(0, 2);
-  var T = {
-    de: { n: "Neu:", t: "Cartae App", p: "/app/" },
-    en: { n: "New:", t: "Cartae app", p: "/en/app/" },
-    es: { n: "Nuevo:", t: "app Cartae", p: "/es/app/" },
-    it: { n: "Novità:", t: "app Cartae", p: "/it/app/" },
-    fr: { n: "Nouveau :", t: "appli Cartae", p: "/fr/app/" }
-  };
-  var x = T[L] || T.de;
-  if (location.pathname.replace(/\/+$/, "") === x.p.replace(/\/+$/, "")) return; // nicht auf der App-Seite selbst
+  var P = { de: "/app/", en: "/en/app/", es: "/es/app/", it: "/it/app/", fr: "/fr/app/" };
+  var p = P[L] || P.de;
+  var V = { de: "Ohne Werbung · Ohne Konto · Ohne Abo · Einmalzahlung", en: "No ads · No account · No subscription · Pay once",
+    es: "Sin publicidad · Sin cuenta · Sin suscripción · Pago único", it: "Senza pubblicità · Senza account · Senza abbonamento · Paghi una volta",
+    fr: "Sans publicité · Sans compte · Sans abonnement · Paiement unique" };
+  if (location.pathname.replace(/\/+$/, "") === p.replace(/\/+$/, "")) return; // nicht auf der App-Seite selbst
   var st = document.createElement("style");
   st.textContent =
-    "#cartae-app-hinweis{display:inline-flex;align-items:center;gap:7px;box-sizing:border-box;margin:0 auto 0 14px;padding:6px 13px 6px 10px;border-radius:999px;background:#DCE8DF;border:1px solid #46705A;color:#1F4130;font:600 13px/1.2 ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;text-decoration:none;white-space:nowrap;letter-spacing:0;transition:background .2s,transform .2s}" +
-    "#cartae-app-hinweis:hover,#cartae-app-hinweis:focus-visible{background:#BCD2C3}#cartae-app-hinweis:active{transform:scale(.97)}" +
-    "#cartae-app-hinweis svg{flex:none}#cartae-app-hinweis b{font-weight:700;color:#385C49}" +
-    "#cartae-app-hinweis.fix{position:fixed;left:12px;top:12px;z-index:50;margin:0;box-shadow:0 4px 14px rgba(31,43,37,.16)}" +
-    "@media (max-width:640px){#cartae-app-hinweis{margin-left:8px;padding:5px 10px 5px 8px;font-size:12px}#cartae-app-hinweis b{display:none}}";
+    "#cartae-app-pillen{display:inline-flex;gap:8px;margin:0 auto 0 14px;vertical-align:middle}" +
+    "#cartae-app-pillen a{display:inline-flex;align-items:center;min-height:32px;padding:0 13px;border-radius:999px;border:1px solid;font:600 13px/1.2 ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;text-decoration:none;white-space:nowrap;margin:0;letter-spacing:0;transition:filter .2s,transform .2s}" +
+    "#cartae-app-pillen a:hover,#cartae-app-pillen a:focus-visible{filter:brightness(.94)}#cartae-app-pillen a:active{transform:scale(.97)}" +
+    "#cartae-app-pillen .t{background:#e4e8f4;border-color:#2f4a7a;color:#1f3157}" +
+    "#cartae-app-pillen .t.live{background:#2f4a7a;color:#fff;box-shadow:0 0 0 3px rgba(212,174,94,.65)}" +
+    "#cartae-app-pillen .l{background:#DCE8DF;border-color:#46705A;color:#1F4130}" +
+    "#cartae-app-pillen.fix{position:fixed;left:12px;top:12px;z-index:50;margin:0}" +
+    "@media (max-width:640px){#cartae-app-pillen{gap:5px;margin-left:8px}#cartae-app-pillen a{padding:0 9px;font-size:11.5px;min-height:30px}#cartae-app-pillen .w{display:none}}";
   document.head.appendChild(st);
-  var a = document.createElement("a");
-  a.id = "cartae-app-hinweis";
-  a.href = x.p;
-  a.innerHTML = '<svg viewBox="0 0 16 22" width="11" height="15" aria-hidden="true" focusable="false"><rect x="1" y="1" width="14" height="20" rx="3" fill="none" stroke="#1F4130" stroke-width="1.6"/><circle cx="8" cy="17.5" r="1.1" fill="#1F4130"/></svg><span><b>' + x.n + "</b> " + x.t + "</span>";
+  var d = document.createElement("span");
+  d.id = "cartae-app-pillen";
+  d.innerHTML = '<a class="t' + (TAROT_LIVE ? " live" : "") + '" href="' + p + '#tarot">Tarot<span class="w">&nbsp;App</span></a><a class="l" href="' + p + '#lenormand">Lenormand<span class="w">&nbsp;App</span></a>';
+  d.title = V[L] || V.de;
   var brand = document.querySelector("header .brand") || document.querySelector(".brand");
-  if (brand && brand.parentNode) brand.parentNode.insertBefore(a, brand.nextSibling);
-  else { a.className = "fix"; document.body.appendChild(a); }
+  if (brand && brand.parentNode) brand.parentNode.insertBefore(d, brand.nextSibling);
+  else { d.className = "fix"; document.body.appendChild(d); }
 })();
 
 /* Tageskarte-Anmeldung auf den Kartenseiten (09.12.2026): kompakter Block vor der Fusszeile, gleicher Dienst wie auf der Startseite */
