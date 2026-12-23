@@ -141,7 +141,7 @@
     if(tarot()){
       daten().then(function(){
         if(!tarot())return;var k=merk();if(k&&klick){auf(knoepfe[1],k);hinweis(L.heute+k.name+L.tippe);}
-        var g=$('.lp-grid',tp);if(!g.childNodes.length)[0,1,2,3,4,6,10,11,17].forEach(function(i){var c=T[i],a=document.createElement('a');a.className='lp-k';a.href=c.url;a.innerHTML='<img src="'+c.g.replace('-g.webp','-s.webp')+'" alt="'+c.name+'" width="560" height="866" loading="lazy"><b>'+(c.nr)+'</b><span class="lp-t">'+c.name+'</span><span class="lp-r">'+c.kw+'</span>';g.appendChild(a);});
+        var g=$('.lp-grid',tp);if(!g.childNodes.length)[0,1,2].forEach(function(i){var c=T[i],a=document.createElement('a');a.className='lp-k';a.href=c.url;a.innerHTML='<img src="'+c.g.replace('-g.webp','-s.webp')+'" alt="'+c.name+'" width="560" height="866" loading="lazy"><b>'+(c.nr)+'</b><span class="lp-t">'+c.name+'</span><span class="lp-r">'+c.kw+'</span>';g.appendChild(a);});
       });
     }else if(klick){
       fetch(base+'karten-daten.json').then(function(r){return r.json();}).then(function(d){
