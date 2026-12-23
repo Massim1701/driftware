@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vogel-Orakel: Hafez-Orakel und Papageien-Orakel kostenlos | Cartae</title>
+<meta name="description" content="Zwei alte Orakel, bei denen ein Vogel die Karte zieht: Fal-e Hafez aus Persien mit echten Versen und das Papageien-Orakel nach südindischem Vorbild. Kostenlos und ohne Anmeldung.">
+<link rel="canonical" href="https://cartae.online/orakel/"><link rel="alternate" hreflang="de" href="https://cartae.online/orakel/"><link rel="alternate" hreflang="en" href="https://cartae.online/en/oracle/"><link rel="alternate" hreflang="es" href="https://cartae.online/es/oraculo/"><link rel="alternate" hreflang="it" href="https://cartae.online/it/oracolo/"><link rel="alternate" hreflang="fr" href="https://cartae.online/fr/oracle/"><link rel="alternate" hreflang="x-default" href="https://cartae.online/orakel/">
+<meta name="theme-color" content="#FAF6EC"><link rel="icon" href="/favicon.ico">
+<style>
+:root{--grund:#FAF6EC;--blatt:#fff;--moos:#E3EAD2;--tinte:#1F2B25;--weich:#53625A;--gold:#8A6A1F;--goldhell:#B8913F;--grun:#1F4130;--salbei:#46705A;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--rand:clamp(16px,4vw,48px)}
+*{box-sizing:border-box}
+html{overflow-x:clip}
+body{margin:0;background:var(--grund);color:var(--tinte);font:400 clamp(1.0625rem,1rem + .25vw,1.1875rem)/1.6 var(--serif);overflow-x:hidden}
+main a{color:var(--salbei);text-underline-offset:3px}
+.kopf{display:flex;justify-content:space-between;align-items:center;padding:18px max(var(--rand),130px) 18px var(--rand)}
+.kopf a{text-decoration:none;color:var(--weich)}.kopf a.marke{color:var(--grun);font-style:italic;font-size:1.35rem}
+.einstieg{padding:clamp(16px,3vw,40px) var(--rand) 8px;text-align:center}
+.einstieg h1{font-size:clamp(2rem,1.3rem + 3.2vw,4rem);line-height:1;margin:0 0 .35em;color:var(--grun);text-wrap:balance}
+.einstieg p{max-width:38em;margin:0 auto;color:var(--weich)}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.5vw,32px);padding:clamp(20px,3vw,36px) var(--rand);max-width:1240px;margin:0 auto;align-items:start}
+@media(max-width:820px){.paar{grid-template-columns:1fr}}
+.orakel{background:var(--blatt);border:1px solid var(--goldhell);border-radius:18px;padding:clamp(20px,3vw,34px);text-align:center;min-width:0}
+.orakel h2{margin:0;font-size:clamp(1.5rem,1.2rem + 1.2vw,2.2rem);color:var(--grun);line-height:1.15}
+.orakel .herkunft{margin:.3em 0 1.2em;color:var(--weich)}
+.orakel{position:relative}
+.vogel{position:absolute;left:0;top:0;width:150px;height:124px;margin:-62px 0 0 -75px;pointer-events:none;z-index:20;display:flex;align-items:center;justify-content:center;opacity:0;filter:drop-shadow(0 14px 12px rgba(0,0,0,.3))}
+.vogel img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}
+.vogel img+img{opacity:0}
+.vogel.flattert img{animation:schlag .34s steps(1) infinite}.vogel.flattert img+img{animation-delay:-.17s}
+@keyframes schlag{0%{opacity:1}50%{opacity:0}}
+.ergebnis .bild{display:block;width:min(200px,60%);height:auto;margin:0 auto 14px;border-radius:10px;box-shadow:0 12px 26px rgba(30,51,40,.3)}
+.faecher{display:flex;justify-content:center;height:190px;align-items:center;margin:0 0 18px}
+.faecher button{width:86px;aspect-ratio:320/495;margin:0 -24px;padding:0;border:2px solid #fff;border-radius:9px;cursor:pointer;background:var(--grun);box-shadow:0 10px 22px rgba(30,51,40,.28);transition:transform .25s cubic-bezier(.2,.7,.2,1);transform:rotate(var(--r)) translateY(var(--y));overflow:hidden;color:#E9CE8E;font:italic 1rem var(--serif)}
+.faecher button img{display:block;width:100%;height:100%;object-fit:cover}
+.faecher button:hover,.faecher button:focus-visible{transform:rotate(var(--r)) translateY(calc(var(--y) - 14px))}
+.faecher button.gezogen{transform:translateY(-34px) scale(1.14);z-index:5;transition-duration:.45s}
+.papagei .faecher button{background:#2C5A44;border-color:#E9CE8E}
+.ergebnis .bild{background:#2C5A44}
+.knopf{min-height:52px;padding:0 28px;border:0;border-radius:999px;background:var(--grun);color:#fff;font:600 1.1rem var(--serif);cursor:pointer}
+.knopf:hover{background:#2C5A44}.knopf:disabled{opacity:.6;cursor:default}
+.ergebnis{margin:22px 0 0;background:var(--grund);border-radius:12px;padding:22px 18px;box-shadow:inset 0 0 0 1px var(--goldhell)}
+.ergebnis[hidden]{display:none}
+.ergebnis.neu{animation:auf .5s ease}
+@keyframes auf{from{opacity:0;transform:rotateY(80deg)}to{opacity:1;transform:none}}
+.ergebnis h3{margin:0;font-size:1.35rem;color:var(--gold)}
+.ergebnis .unter{margin:0;color:var(--weich);font-size:.95rem}
+.ergebnis blockquote{margin:14px 0;font-style:italic;font-size:1.2rem;line-height:1.55}
+.ergebnis blockquote span{display:block}
+.ergebnis .deutung{margin:14px 0 0}
+.ergebnis .quelle{margin:12px 0 0;font-size:.9rem;color:var(--weich)}
+.wissen{background:var(--moos);padding:clamp(28px,4vw,56px) var(--rand)}
+.wissen>div{max-width:46em;margin:0 auto}
+.wissen h2{color:var(--grun);line-height:1.15;margin:1.2em 0 .4em}.wissen h2:first-child{margin-top:0}
+.wissen .klein{font-size:.95rem;color:var(--weich)}
+:focus-visible{outline:3px solid var(--goldhell);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><link rel="stylesheet" href="/cartae-fuss-seite.css?v=1"></head><body>
+<header class="kopf"><a class="marke" href="/">Cartae</a><a href="/">Zur Startseite</a></header>
+<main>
+<section class="einstieg">
+  <h1>Der Vogel zieht deine Karte</h1>
+  <p>Zwei alte Orakel aus Persien und Südindien. Denk an deine Frage, atme einmal durch und lass ziehen. Kostenlos und ohne Anmeldung.</p>
+</section>
+<div class="paar">
+  <section class="orakel hafez" data-art="hafez" aria-labelledby="h-hafez">
+    <h2 id="h-hafez">Hafez-Orakel</h2>
+    <p class="herkunft">Fal-e Hafez aus Persien. Die Cartae-Eule zieht.</p>
+    <div class="faecher"></div>
+    <button type="button" class="knopf">Eule ziehen lassen</button>
+    <div class="ergebnis" aria-live="polite" hidden></div>
+  </section>
+  <section class="orakel papagei" data-art="papagei" aria-labelledby="h-papagei">
+    <h2 id="h-papagei">Papageien-Orakel</h2>
+    <p class="herkunft">Nach dem Kili Josyam aus Südindien. Der Papagei zieht.</p>
+    <div class="faecher"></div>
+    <button type="button" class="knopf">Papagei ziehen lassen</button>
+    <div class="ergebnis" aria-live="polite" hidden></div>
+  </section>
+</div>
+<section class="wissen"><div>
+  <h2>Was ist Fal-e Hafez?</h2>
+  <p>Hafez war ein persischer Dichter des 14. Jahrhunderts aus Schiras. In Iran befragt man seine Verse bis heute, oft in der längsten Nacht des Jahres. Auf der Straße zieht manchmal ein kleiner Vogel das Kärtchen mit dem Vers.</p>
+  <p class="klein">Die Verse hier sind 36 Vierzeiler in der Übersetzung von Vincenz von Rosenzweig-Schwannau (Wien 1858, gemeinfrei), Schreibweise wie im Original. Die kurze Deutung darunter stammt von Cartae. <a href="http://www.zeno.org/nid/20004984994" rel="noopener" target="_blank">Alle Vierzeiler bei Zeno.org</a></p>
+  <h2>Was ist das Papageien-Orakel?</h2>
+  <p>Beim Kili Josyam, vor allem in Tamil Nadu, breitet ein Wahrsager verdeckte Karten aus, und ein Papagei zieht eine davon. Die traditionellen Karten zeigen meist Gottheiten.</p>
+  <p class="klein">Unser Deck ist ein eigener Entwurf: 27 Karten nach den 27 Mondhäusern der indischen Sternkunde, mit Texten von Cartae. Bei uns zieht kein echtes Tier.</p>
+  <p class="klein">Beide Orakel dienen der Unterhaltung und zum Nachdenken. Sie ersetzen keinen ärztlichen, rechtlichen oder finanziellen Rat.</p>
+</div></section>
+</main>
+<footer class="startfuss">
+  <div class="mark" role="img" aria-label="Cartae"><span>C</span><span>A</span><span>R</span><span>T</span><span>A</span><span>E</span></div>
+  <div class="cols">
+    <div><a href="/#karten" data-tk>Tageskarte</a></div>
+    <div><a href="/#karten">Karten</a><a href="/karten/">Lenormand-Karten</a><a href="/tarot-karten/">Tarot-Karten</a><a href="/#buch">Bücher</a></div>
+    <div><a href="/#decks">Decks</a><a href="mailto:info@driftware.online">Support</a><a href="/ueber-uns/">Über uns</a><a href="/inhalt/">Alle Inhalte</a><a href="https://www.youtube.com/@Cartae.online" rel="noopener" target="_blank">YouTube</a><a href="https://www.instagram.com/lenormandcartae/" rel="noopener" target="_blank">Instagram</a></div>
+    <div><a href="/datenschutz/">Datenschutz (App)</a><a href="/privacy.html">Datenschutz (Web)</a></div>
+    <div><a href="/disclaimer/">Hinweis zu Karten</a><a href="/impressum.html">Impressum</a><a href="/verkaufsbedingungen/">Verkaufsbedingungen</a><a href="/widerruf/">Widerruf</a><p style="margin-top:.8em;color:#C4D0C8">Fragen: info@driftware.online</p></div>
+  </div>
+  <div class="last"><span>© 2026 Driftware. Cartae ist ein Produkt von <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="#">Nach oben</a></div>
+</footer>
+
+<script>
+(()=>{
+const D={"hafez": [{"nr": 2, "titel": "Vierzeiler 2", "zeilen": ["Frag' um die Tapferkeit den Helden von Chăibēr,", "Frag' um den Edelmuth der Grabesstätte Herrn,", "Und labtest du, Hafis, an Gottes Huld dich gern,", "So frag' um ihren Quell den Schenken am Kjĕwsēr."], "deutung": "Du musst nicht alles selbst wissen. Frag die Richtigen, die Antwort liegt näher an der Quelle."}, {"nr": 4, "titel": "Vierzeiler 4", "zeilen": ["Ich hielt mich flehend fest an Seinen Sünbülhaaren", "Und bat Ihn, Hilfe doch mir Trauernden zu geben.", "Er sprach: »Nimm meinen Mund, lass meine Locken fahren,", "Halt' an die Freude dich, und nicht an's lange Leben.«"], "deutung": "Lass los, woran du dich klammerst. Die Freude an heute trägt weiter als die Sorge um das Lange."}, {"nr": 5, "titel": "Vierzeiler 5", "zeilen": ["Da Rosenknospen nun den duft'gen Kelch entfalten", "Und, in der Lust nach Wein, Narcissen Becher halten,", "Lebt ruhig Jener nur, der, wenn's nach Wein ihn lüstet,", "So wie das Bläschen thut, das eig'ne Haus verwüstet."], "deutung": "Etwas blüht gerade auf. Genieße es, ohne schon an das Ende zu denken."}, {"nr": 6, "titel": "Vierzeiler 6", "zeilen": ["Gib mir jenen Wein, den alten,", "Der dem Landmann Kraft verleiht,", "Denn ich will mit neuem Saume", "Zieren mir des Lebens Kleid.", "Mach' mich trunken und entfremde", "Mich der Welt, auf dass ich dann", "Dieser Welt verborg'ne Dinge", "Dir berichte, edler Mann!"], "deutung": "Gönn dir eine Pause, die dich stärkt. Mit etwas Abstand siehst du, was bisher verborgen war."}, {"nr": 8, "titel": "Vierzeiler 8", "zeilen": ["Verweile bei dem Freunde und begehre", "Des Weinpocals Genuss;", "Von jener rosigen Zipresse Lippen", "Begehre einen Kuss!", "Begehrt der wunde Mann, dass heilend schwinde", "Der Wunde letzte Spur,", "Begehre er's von der bewährten Fliete,", "Des Wundarztsohnes nur."], "deutung": "Heilung kommt von dort, wo du Vertrauen hast. Geh zu dem Menschen, der dir guttut."}, {"nr": 9, "titel": "Vierzeiler 9", "zeilen": ["So lang die himmlischen Geschicke walten,", "Soll sich dein Thun dir stets nach Wunsch gestalten!", "Der Becher, den dir Tūktămūn credenzet,", "Soll eine Summe ew'ger Lust enthalten!"], "deutung": "Die Zeichen stehen günstig. Geh deinen Plan an."}, {"nr": 15, "titel": "Vierzeiler 15", "zeilen": ["Von des Glases Lippe ziehe deine Lippe nie zurück,", "Dass dir durch des Glases Lippe werde jedes Erdenglück.", "Bitt'res ist vermengt mit Süssem in dem Glase der Natur:", "Jenes beut des Glases Lippe, dies des Freundes Lippe nur."], "deutung": "Süßes und Bitteres gehören zusammen. Nimm das Leben ganz, nicht nur die schöne Hälfte."}, {"nr": 16, "titel": "Vierzeiler 16", "zeilen": ["Du sprachst: »Dein will ich werden,", "Steh' d'rum in Sorgen nicht,", "Und freue dich; nur mache", "Dir die Geduld zur Pflicht.«", "Geduld und Herz, was sind sie?", "Das, was du nennst ein Herz,", "Ist nur Ein Tropfen Blutes", "Und tausendfacher Schmerz."], "deutung": "Ein Versprechen braucht Zeit. Geduld ist jetzt kein Stillstand, sondern dein Teil daran."}, {"nr": 17, "titel": "Vierzeiler 17", "zeilen": ["Ob der Liebe zu dem Freunde", "Tadle mich Betrübten nicht;", "Geh' mit Männern kranken Herzens", "Nicht so kleinlich in's Gericht.", "Weil du Kunde hast, o Ssofi,", "Von der Wand'rer Handlungsart,", "So beschuldige die Zecher", "Nicht so grausam und so hart."], "deutung": "Urteile nicht zu schnell über andere Wege, und lass dich für deinen nicht klein machen."}, {"nr": 19, "titel": "Vierzeiler 19", "zeilen": ["Die Schönen dieser Welt kann man mit Gold erhaschen", "Und kann gar schön mit Gold von ihren Früchten naschen:", "Sieh' die Narcisse an, die eine Krone schmücket,", "Wie sie ihr stolzes Haupt des Goldes wegen bücket."], "deutung": "Prüfe, was hinter dem Glanz steckt. Nicht jede Zuneigung gilt dir selbst."}, {"nr": 25, "titel": "Vierzeiler 25", "zeilen": ["Mach', o Wind, was mir begegnet, heimlich Ihm bekannt,", "Künde Ihm mit hundert Zungen meines Herzens Brand;", "Aber sprich auf eine Weise, dass nicht zürne Er;", "Sprich ein Wörtchen, aber sprich es wie von ungefähr."], "deutung": "Sag, was dich bewegt, aber behutsam. Der Ton entscheidet, wie es ankommt."}, {"nr": 26, "titel": "Vierzeiler 26", "zeilen": ["Ich sprach: »Was ist die Lippe?« Er sprach: »Ein Lebensborn.«", "»Dein Mund, was ist er?« sprach ich. Er sprach: »Ein Zuckerkorn.«", "Ich sprach: »Das was du sagtest sagt eben auch Hafis.«", "Er sprach: »Die schönen Geister begegnen sich gewiss.«"], "deutung": "Ein Gespräch, in dem man sich versteht. Such es, es wartet auf dich."}, {"nr": 30, "titel": "Vierzeiler 30", "zeilen": ["Stets hoffen sollst du auf das Schicksal zwar,", "Doch, Weiden gleich, vor seinem Wechsel beben.", "Du sprachst: »Nach Schwarz kann's keine Farbe geben;«", "Doch wesshalb wurde weiss mein schwarzes Haar?"], "deutung": "Hoffe, aber bleib wach. Auch was unveränderlich schien, kann sich wandeln."}, {"nr": 32, "titel": "Vierzeiler 32", "zeilen": ["Es frommt am Rande eines Baches zu weilen stets bei'm Wein,", "Es frommt am fernsten Rand zu weilen der Trauer und der Pein;", "Zehn kurze Tage, wie die Rose, währt uns're Lebenszeit:", "D'rum frommt's der Lippe stets zu lächeln, dem Antlitz frisch zu sein."], "deutung": "Die Zeit ist kostbar. Lächle früher und häufiger, der Kummer darf warten."}, {"nr": 33, "titel": "Vierzeiler 33", "zeilen": ["Du, vor dem die keusche Knospe sich erröthend neigt,", "Und die trunkene Narcisse Scham und Staunen zeigt!", "Kann mit dir doch selbst die Rose sich vergleichen nicht,", "Denn sie borget von dem Monde, er von dir das Licht."], "deutung": "Du leuchtest mehr, als du glaubst. Vergleiche dich heute mit niemandem."}, {"nr": 35, "titel": "Vierzeiler 35", "zeilen": ["An guten Menschen sollst du niemals böse handeln,", "Sollst nicht als Diw und Thier stets durch die Wüste wandeln,", "Sollst allzu gierig nicht nach deiner Nahrung streben,", "Und sollst bei eignem Werth dich nicht zu stolz erheben."], "deutung": "Bleib anständig, maßvoll und bescheiden. Das zahlt sich leiser aus, als du denkst."}, {"nr": 36, "titel": "Vierzeiler 36", "zeilen": ["Du, in dessen Sünbül-Schatten Nahrung findet der Jasmin!", "Nahrung gibt den Perlen Eden's deine Lippe von Rubin.", "Wie der Lippe, sei der Seele Nahrung stets von dir beschert,", "Durch des Weines Geist, dem Nahrung in der Tonne wird gewährt."], "deutung": "Was dich nährt, liegt in Worten und Nähe. Nimm an, was dir gegeben wird."}, {"nr": 38, "titel": "Vierzeiler 38", "zeilen": ["Was frommt es dir aus Gram zu gähren, gleich dem Wein?", "Des Grames Kriegesheer wird nie bezwungen sein.", "Es grünt die Lippe dir, halt' ihr das Glas nicht fern;", "Man trinkt am Wiesenrand den Saft der Rebe gern."], "deutung": "Grübeln vertreibt den Kummer nicht. Geh hinaus, dorthin, wo etwas wächst."}, {"nr": 39, "titel": "Vierzeiler 39", "zeilen": ["Noch währt die Zeit der Jugend, das Beste ist nun Wein;", "Das Beste für Betrübte ist: wüst und trunken sein.", "Die Welt ist wüst vom Scheitel bis an der Füsse Rand:", "Das Wüstsein ist das Beste in einem wüsten Land."], "deutung": "Nimm nicht alles so schwer. In unruhiger Zeit hilft Leichtigkeit mehr als Strenge."}, {"nr": 41, "titel": "Vierzeiler 41", "zeilen": ["Greife nach dem Glas, das Freuden ist geweiht, und komm;", "Unerblickt vom Wächter, meide jeden Streit, und komm!", "Horch dem Feind nicht, der dich heisset bleiben und nicht geh'n;", "Horch nur mir, der: Auf! dir sage, sei bereit und komm!"], "deutung": "Jemand ruft dich. Hör nicht auf die Stimmen, die dich festhalten wollen."}, {"nr": 43, "titel": "Vierzeiler 43", "zeilen": ["Nie hält ein süsser Mund was er versprochen hat,", "Verliebter Seelen thun auf Liebe nie Verzicht.", "Fügt die Geliebte sich ganz deinem Wunsch und Rath,", "Nennt unter Liebenden man deinen Namen nicht."], "deutung": "Liebe lässt sich nicht nach Wunsch lenken. Freu dich an ihr, auch wenn sie eigene Wege geht."}, {"nr": 45, "titel": "Vierzeiler 45", "zeilen": ["Mit Dornen Grames ist der Weg zu dir besä't:", "Wo lebt ein Wandersmann, der diese Wege geht?", "Weisst du, wen man berühmt durch wahre Liebe nennt?", "Den, dem der Hauche Licht im Seelenantlitz brennt."], "deutung": "Der Weg hat Dornen, und er lohnt sich trotzdem. Wer es ernst meint, geht weiter."}, {"nr": 46, "titel": "Vierzeiler 46", "zeilen": ["Entziehe deine Neigung, o Sohn, der Mutter »Welt«", "Und sieh', was ihrem Gatten zuletzt sie angethan!", "Doch ohne Herz begreif'st du keinen solchen Mann,", "Wenn dir, so wie Hafisen, ihr Angesicht gefällt."], "deutung": "Häng dein Herz nicht an Besitz und Schein. Die Welt gibt und nimmt."}, {"nr": 49, "titel": "Vierzeiler 49", "zeilen": ["Hör' ich des Wonnevogels Flügelschläge?", "Schickt Düfte mir der Wünsche Rosenflur?", "Wie, oder spricht der Wind von Seiner Lippe?", "Kurz, ich vernehme Wunderbares nur."], "deutung": "Gute Nachricht liegt in der Luft. Halte die Ohren offen."}, {"nr": 50, "titel": "Vierzeiler 50", "zeilen": ["Ein Liebchen heissen Blut's, ein Sänger, eine Flöte,", "Ein Fläschchen Wein, ein Ort, der still und ruhig sei! –", "Und, glüht mir dann der Wein durch Adern und durch Nerven,", "Begehre ich kein Korn von einem Hatem Tai."], "deutung": "Glück braucht wenig: Ruhe, Musik und einen Menschen, der dir nah ist."}, {"nr": 52, "titel": "Vierzeiler 52", "zeilen": ["Gar schmählich handelt, wer sich selbst erhebt,", "Und nach dem Vorrang vor den Andern strebt;", "Nimm bei dem Augensterne Unterricht:", "Auf Alle blickt er, auf sich selber nicht."], "deutung": "Schau auf die anderen, bevor du auf dich schaust. Größe zeigt sich im Zurücktreten."}, {"nr": 53, "titel": "Vierzeiler 53", "zeilen": ["Dem Rechtlichen will ich die Seele weih'n;", "Gern wirst das Haupt du ihm zu Füssen legen:", "Doch weisst du, was da mag die Hölle sein?", "Die Hölle ist: Mit Schurken Umgang pflegen."], "deutung": "Wähle deine Gesellschaft gut. Wer ehrlich ist, verdient deine Zeit."}, {"nr": 54, "titel": "Vierzeiler 54", "zeilen": ["Die ganze Welt im Mörser klein zerreiben,", "Mit Herzensblut auf die neun Himmel schreiben,", "Und hundert Jahr' im Kerker sein, ist leichter", "Als Einen Augenblick bei Thoren bleiben."], "deutung": "Lass dich nicht in Streit mit Unbelehrbaren ziehen. Deine Ruhe ist mehr wert."}, {"nr": 55, "titel": "Vierzeiler 55", "zeilen": ["Wenn einst mein wundes Herz erreicht, wonach es strebet,", "Und in des Körpers Reich kein König »Geist« mehr lebet,", "Will ich mit Zuversicht an Gottes Throne hoffen,", "Es stehe jedes Thor der Seligkeit mir offen."], "deutung": "Was du ersehnst, kann sich erfüllen. Geh mit Zuversicht darauf zu."}, {"nr": 56, "titel": "Vierzeiler 56", "zeilen": ["Behandle, Freund, nicht grausam deinen Feind;", "Trink' lauter'n Wein und sei vergnügt dabei;", "Den Rechtlichen gib deinen Kragen Preis,", "Doch von den Schurken mach' den Saum dir frei."], "deutung": "Sei freundlich, auch wo es schwerfällt, und halte Abstand zu denen, die dir schaden."}, {"nr": 57, "titel": "Vierzeiler 57", "zeilen": ["O dass des Schicksals Gunst sich freundlich zu mir neigte", "Und mir der Zeiten Lauf von Neuem Freundschaft zeigte!", "Da meiner Jugend Hand entrissen er die Zügel,", "Mach' er das Alter mir fusshältig gleich dem Bügel!"], "deutung": "Ein neuer Anfang in einer alten Freundschaft ist möglich. Wünsch ihn dir und geh einen Schritt."}, {"nr": 59, "titel": "Vierzeiler 59", "zeilen": ["Wenn Ihr, o Freunde, zärtlich Euch umschlinget,", "O, so vergesst des Himmelsrades Schwung;", "Und kömmt die Reih' an mich, und ich muss scheiden,", "So trinkt den Rest, mir zur Erinnerung!"], "deutung": "Die gemeinsamen Stunden zählen. Sei ganz da, wenn ihr beisammen seid."}, {"nr": 63, "titel": "Vierzeiler 63", "zeilen": ["Vor der Wirkung eines Seufzers sei, o Freund, auf deiner Huth,", "Denn von eines Seufzers Gluthen fällt auf dich auch eine Gluth;", "Lass in deinem eig'nen Gaue es nicht sorglos ausser Acht,", "Wenn bei Nacht die Thräne fliesset und der Seufzer früh erwacht."], "deutung": "Achte darauf, wen deine Worte treffen. Was du auslöst, kommt zu dir zurück."}, {"nr": 64, "titel": "Vierzeiler 64", "zeilen": ["Wirst du den Gram der Zeit noch lang im Herzen nähren? –", "Verzichte auf die Welt und was du hast in ihr;", "Ein Freund, ein Rosenbaum und Wein sei dein Begehren,", "Jetzt wo des Weines Rest in Händen blinket dir."], "deutung": "Leg die alte Last ab. Ein Freund und ein schöner Ort reichen für heute."}, {"nr": 68, "titel": "Vierzeiler 68", "zeilen": ["Wer auch nur monatlang als Fremdling irrt umher,", "Der wird zum Halme bald, und wenn ein Berg er wär':", "Und fand der Fremdling auch ein freundlich schirmend' Dach,", "Denkt er an's Vaterland, entschlüpft ihm doch ein Ach!"], "deutung": "Du sehnst dich nach Zuhause. Gib diesem Gefühl Raum, es zeigt dir, was du brauchst."}, {"nr": 69, "titel": "Vierzeiler 69", "zeilen": ["Der du, o Herr, ein Helfer in den Nöthen", "So wie ein Richter aller Streite bist!", "Was könnte ich Geheimes dir vertrauen,", "Da nichts Geheimes dir verborgen ist?"], "deutung": "Du musst niemandem alles erklären. Vertrau darauf, dass du schon verstanden wirst."}], "papagei": [{"nr": 1, "titel": "Der Pferdekopf", "unter": "Mondhaus 1 · Ashwini", "zeilen": [], "deutung": "Ein schneller Anfang. Was du heute anstößt, kommt rasch in Bewegung. Hilf, wo du kannst."}, {"nr": 2, "titel": "Das Gefäß", "unter": "Mondhaus 2 · Bharani", "zeilen": [], "deutung": "Du trägst etwas, das reifen muss. Halte es aus, bevor du es zeigst."}, {"nr": 3, "titel": "Die Flamme", "unter": "Mondhaus 3 · Krittika", "zeilen": [], "deutung": "Trenne das Echte vom Unnötigen. Ein klares Wort räumt auf."}, {"nr": 4, "titel": "Der Wagen", "unter": "Mondhaus 4 · Rohini", "zeilen": [], "deutung": "Wachstum und Fülle. Pflege, was schon gut gedeiht."}, {"nr": 5, "titel": "Der Hirschkopf", "unter": "Mondhaus 5 · Mrigashira", "zeilen": [], "deutung": "Neugier führt dich. Such weiter, aber verlier dich nicht in jeder Spur."}, {"nr": 6, "titel": "Die Träne", "unter": "Mondhaus 6 · Ardra", "zeilen": [], "deutung": "Ein Gewitter reinigt. Lass das Gefühl zu, danach wird die Luft klar."}, {"nr": 7, "titel": "Der Köcher", "unter": "Mondhaus 7 · Punarvasu", "zeilen": [], "deutung": "Ein zweiter Versuch. Was zurückkehrt, verdient eine neue Chance."}, {"nr": 8, "titel": "Die Milchschale", "unter": "Mondhaus 8 · Pushya", "zeilen": [], "deutung": "Fürsorge. Nähre andere und vergiss dich dabei nicht."}, {"nr": 9, "titel": "Die Schlange", "unter": "Mondhaus 9 · Ashlesha", "zeilen": [], "deutung": "Schau genau hin. Dein Gespür merkt, was nicht ausgesprochen wird."}, {"nr": 10, "titel": "Der Thron", "unter": "Mondhaus 10 · Magha", "zeilen": [], "deutung": "Deine Herkunft gibt dir Halt. Ehre, was andere vor dir aufgebaut haben."}, {"nr": 11, "titel": "Die Hängematte", "unter": "Mondhaus 11 · Purva Phalguni", "zeilen": [], "deutung": "Zeit zum Ausruhen und Genießen. Freude ist keine Verschwendung."}, {"nr": 12, "titel": "Das Ruhebett", "unter": "Mondhaus 12 · Uttara Phalguni", "zeilen": [], "deutung": "Verlässliche Verbindung. Ein Versprechen wird wichtig."}, {"nr": 13, "titel": "Die Hand", "unter": "Mondhaus 13 · Hasta", "zeilen": [], "deutung": "Du hast es selbst in der Hand. Geschick und Übung bringen dich weiter."}, {"nr": 14, "titel": "Die Perle", "unter": "Mondhaus 14 · Chitra", "zeilen": [], "deutung": "Schönheit zeigt sich im Detail. Mach etwas richtig schön, statt nur fertig."}, {"nr": 15, "titel": "Der junge Spross", "unter": "Mondhaus 15 · Swati", "zeilen": [], "deutung": "Sei beweglich wie ein Halm im Wind. Nachgeben heißt nicht aufgeben."}, {"nr": 16, "titel": "Der Torbogen", "unter": "Mondhaus 16 · Vishakha", "zeilen": [], "deutung": "Ein Ziel rückt näher. Entscheide dich für ein Tor und geh hindurch."}, {"nr": 17, "titel": "Der Lotos", "unter": "Mondhaus 17 · Anuradha", "zeilen": [], "deutung": "Freundschaft trägt. Auch aus trübem Wasser wächst etwas Klares."}, {"nr": 18, "titel": "Das Amulett", "unter": "Mondhaus 18 · Jyeshtha", "zeilen": [], "deutung": "Verantwortung fällt dir zu. Schütze, ohne zu bestimmen."}, {"nr": 19, "titel": "Die Wurzeln", "unter": "Mondhaus 19 · Mula", "zeilen": [], "deutung": "Geh der Sache auf den Grund. Manches Alte muss weichen."}, {"nr": 20, "titel": "Der Fächer", "unter": "Mondhaus 20 · Purva Ashadha", "zeilen": [], "deutung": "Frischer Wind und Zuversicht. Zeig, wovon du überzeugt bist."}, {"nr": 21, "titel": "Der Stoßzahn", "unter": "Mondhaus 21 · Uttara Ashadha", "zeilen": [], "deutung": "Beharrlichkeit gewinnt. Der Erfolg kommt spät und bleibt."}, {"nr": 22, "titel": "Das Ohr", "unter": "Mondhaus 22 · Shravana", "zeilen": [], "deutung": "Hör heute mehr, als du sprichst. Ein Hinweis steckt im Nebensatz."}, {"nr": 23, "titel": "Die Trommel", "unter": "Mondhaus 23 · Dhanishta", "zeilen": [], "deutung": "Dein Rhythmus zählt. Gemeinsam mit anderen klingt es besser."}, {"nr": 24, "titel": "Der Kreis", "unter": "Mondhaus 24 · Shatabhisha", "zeilen": [], "deutung": "Zieh dich kurz zurück. In der Stille ordnet sich vieles."}, {"nr": 25, "titel": "Das Schwert", "unter": "Mondhaus 25 · Purva Bhadrapada", "zeilen": [], "deutung": "Mut zur Veränderung. Handle entschlossen, aber nicht im Zorn."}, {"nr": 26, "titel": "Der Brunnen", "unter": "Mondhaus 26 · Uttara Bhadrapada", "zeilen": [], "deutung": "Ruhe aus der Tiefe. Deine Gelassenheit hilft auch anderen."}, {"nr": 27, "titel": "Der Fisch", "unter": "Mondhaus 27 · Revati", "zeilen": [], "deutung": "Ein Weg endet gut. Lass dich treiben, du kommst an."}]};
+const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+document.querySelectorAll('.orakel').forEach(box=>{
+  const art=box.dataset.art, f=box.querySelector('.faecher'), knopf=box.querySelector('.knopf'), aus=box.querySelector('.ergebnis');
+  const start=knopf.textContent; let zuletzt=-1, laeuft=false;
+  const karten=[-24,-12,0,12,24].map((r,i)=>{
+    const b=el('button');b.type='button';b.style.setProperty('--r',r+'deg');b.style.setProperty('--y',Math.abs(r)*.7+'px');
+    b.setAttribute('aria-label',"Verdeckte Karte ziehen "+(i+1));
+    const im=el('img');im.src=art==='hafez'?'/img/tarot-rueckseite.webp?v=2':'/orakel/img/rueckseite.webp';im.alt='';im.width=320;im.height=495;b.append(im);
+    b.addEventListener('click',()=>ziehen(b));f.append(b);return b});
+  function zeigen(k){
+    aus.textContent='';
+    if(art==='papagei'){const im=el('img','bild');im.src='/orakel/img/p'+String(k.nr).padStart(2,'0')+'.webp';im.alt=k.titel;im.width=320;im.height=495;aus.append(im)}
+    aus.append(el('h3',null,k.titel));
+    aus.append(el('p','unter',art==='hafez'?'Hafez':k.unter));
+    if(k.zeilen.length){const q=el('blockquote');k.zeilen.forEach(z=>q.append(el('span',null,z)));aus.append(q)}
+    aus.append(el('p','deutung',k.deutung));
+    if(art==='hafez')aus.append(el('p','quelle',"Übersetzung: Rosenzweig-Schwannau, 1858. Deutung: Cartae."));
+    aus.hidden=false;aus.classList.remove('neu');void aus.offsetWidth;aus.classList.add('neu');
+  }
+  // Vogel fliegt herein, greift die Karte und hebt sie an. Bilder ersetzen spaeter die Platzhalter.
+  const vogel=el('div','vogel'), tier=art==='hafez'?'eule':'papagei';
+  vogel.setAttribute('aria-hidden','true');for(const i of [1,2]){const im=el('img');im.src='/orakel/img/'+tier+'-'+i+'.webp';im.alt='';vogel.append(im)}box.append(vogel);
+  const seite=art==='hafez'?-1:1;
+  function flug(b,greifen){
+    const r=box.getBoundingClientRect(), k=b.getBoundingClientRect();
+    const x=k.left+k.width/2-r.left, y=k.top-r.top+4;
+    const vx=seite<0?-r.left-80:innerWidth-r.left+80;
+    const P=(px,py,g,d)=>`translate(${px}px,${py}px) rotate(${d}deg) scale(${g})`;
+    vogel.getAnimations().forEach(a=>a.cancel());
+    vogel.classList.add('flattert');
+    vogel.animate([
+      {transform:P(vx,y-230,.55,seite*14),opacity:0},
+      {opacity:1,offset:.12},
+      {transform:P(x+seite*110,y-150,.9,-seite*10),offset:.55},
+      {transform:P(x+seite*22,y-70,1.05,seite*6),offset:.82},
+      {transform:P(x,y-34,1,0),opacity:1}
+    ],{duration:1500,easing:'cubic-bezier(.35,.1,.3,1)',fill:'forwards'}).finished.then(()=>{
+      greifen();
+      return vogel.animate([
+        {transform:P(x,y-34,1,0),opacity:1},
+        {transform:P(x,y-68,1,0),opacity:1,offset:.35},
+        {transform:P(x-seite*150,y-240,.6,-seite*16),opacity:0}
+      ],{duration:1100,delay:250,easing:'ease-in',fill:'forwards'}).finished;
+    }).then(()=>vogel.classList.remove('flattert'),()=>{});
+  }
+  function ziehen(b){
+    if(laeuft)return;laeuft=true;knopf.disabled=true;aus.hidden=true;
+    karten.forEach(x=>x.classList.remove('gezogen'));
+    let n;do{n=crypto.getRandomValues(new Uint32Array(1))[0]%D[art].length}while(n===zuletzt);zuletzt=n;
+    const fertig=()=>{zeigen(D[art][n]);knopf.disabled=false;knopf.textContent="Noch einmal ziehen";laeuft=false};
+    if(ruhig){b.classList.add('gezogen');fertig();return}
+    flug(b,()=>{b.classList.add('gezogen');setTimeout(fertig,900)});
+  }
+  knopf.addEventListener('click',()=>ziehen(karten[Math.floor(Math.random()*karten.length)]));
+});
+})();
+</script>
+</body></html>

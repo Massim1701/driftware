@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oráculo del pájaro: oráculo de Hafez y del loro, gratis | Cartae</title>
+<meta name="description" content="Dos oráculos antiguos en los que un pájaro saca la carta: el Fal-e Hafez de Persia con versos auténticos y un oráculo del loro inspirado en el sur de la India. Gratis y sin registro.">
+<link rel="canonical" href="https://cartae.online/es/oraculo/"><link rel="alternate" hreflang="de" href="https://cartae.online/orakel/"><link rel="alternate" hreflang="en" href="https://cartae.online/en/oracle/"><link rel="alternate" hreflang="es" href="https://cartae.online/es/oraculo/"><link rel="alternate" hreflang="it" href="https://cartae.online/it/oracolo/"><link rel="alternate" hreflang="fr" href="https://cartae.online/fr/oracle/"><link rel="alternate" hreflang="x-default" href="https://cartae.online/orakel/">
+<meta name="theme-color" content="#FAF6EC"><link rel="icon" href="/favicon.ico">
+<style>
+:root{--grund:#FAF6EC;--blatt:#fff;--moos:#E3EAD2;--tinte:#1F2B25;--weich:#53625A;--gold:#8A6A1F;--goldhell:#B8913F;--grun:#1F4130;--salbei:#46705A;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--rand:clamp(16px,4vw,48px)}
+*{box-sizing:border-box}
+html{overflow-x:clip}
+body{margin:0;background:var(--grund);color:var(--tinte);font:400 clamp(1.0625rem,1rem + .25vw,1.1875rem)/1.6 var(--serif);overflow-x:hidden}
+main a{color:var(--salbei);text-underline-offset:3px}
+.kopf{display:flex;justify-content:space-between;align-items:center;padding:18px max(var(--rand),130px) 18px var(--rand)}
+.kopf a{text-decoration:none;color:var(--weich)}.kopf a.marke{color:var(--grun);font-style:italic;font-size:1.35rem}
+.einstieg{padding:clamp(16px,3vw,40px) var(--rand) 8px;text-align:center}
+.einstieg h1{font-size:clamp(2rem,1.3rem + 3.2vw,4rem);line-height:1;margin:0 0 .35em;color:var(--grun);text-wrap:balance}
+.einstieg p{max-width:38em;margin:0 auto;color:var(--weich)}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.5vw,32px);padding:clamp(20px,3vw,36px) var(--rand);max-width:1240px;margin:0 auto;align-items:start}
+@media(max-width:820px){.paar{grid-template-columns:1fr}}
+.orakel{background:var(--blatt);border:1px solid var(--goldhell);border-radius:18px;padding:clamp(20px,3vw,34px);text-align:center;min-width:0}
+.orakel h2{margin:0;font-size:clamp(1.5rem,1.2rem + 1.2vw,2.2rem);color:var(--grun);line-height:1.15}
+.orakel .herkunft{margin:.3em 0 1.2em;color:var(--weich)}
+.orakel{position:relative}
+.vogel{position:absolute;left:0;top:0;width:150px;height:124px;margin:-62px 0 0 -75px;pointer-events:none;z-index:20;display:flex;align-items:center;justify-content:center;opacity:0;filter:drop-shadow(0 14px 12px rgba(0,0,0,.3))}
+.vogel img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}
+.vogel img+img{opacity:0}
+.vogel.flattert img{animation:schlag .34s steps(1) infinite}.vogel.flattert img+img{animation-delay:-.17s}
+@keyframes schlag{0%{opacity:1}50%{opacity:0}}
+.ergebnis .bild{display:block;width:min(200px,60%);height:auto;margin:0 auto 14px;border-radius:10px;box-shadow:0 12px 26px rgba(30,51,40,.3)}
+.faecher{display:flex;justify-content:center;height:190px;align-items:center;margin:0 0 18px}
+.faecher button{width:86px;aspect-ratio:320/495;margin:0 -24px;padding:0;border:2px solid #fff;border-radius:9px;cursor:pointer;background:var(--grun);box-shadow:0 10px 22px rgba(30,51,40,.28);transition:transform .25s cubic-bezier(.2,.7,.2,1);transform:rotate(var(--r)) translateY(var(--y));overflow:hidden;color:#E9CE8E;font:italic 1rem var(--serif)}
+.faecher button img{display:block;width:100%;height:100%;object-fit:cover}
+.faecher button:hover,.faecher button:focus-visible{transform:rotate(var(--r)) translateY(calc(var(--y) - 14px))}
+.faecher button.gezogen{transform:translateY(-34px) scale(1.14);z-index:5;transition-duration:.45s}
+.papagei .faecher button{background:#2C5A44;border-color:#E9CE8E}
+.ergebnis .bild{background:#2C5A44}
+.knopf{min-height:52px;padding:0 28px;border:0;border-radius:999px;background:var(--grun);color:#fff;font:600 1.1rem var(--serif);cursor:pointer}
+.knopf:hover{background:#2C5A44}.knopf:disabled{opacity:.6;cursor:default}
+.ergebnis{margin:22px 0 0;background:var(--grund);border-radius:12px;padding:22px 18px;box-shadow:inset 0 0 0 1px var(--goldhell)}
+.ergebnis[hidden]{display:none}
+.ergebnis.neu{animation:auf .5s ease}
+@keyframes auf{from{opacity:0;transform:rotateY(80deg)}to{opacity:1;transform:none}}
+.ergebnis h3{margin:0;font-size:1.35rem;color:var(--gold)}
+.ergebnis .unter{margin:0;color:var(--weich);font-size:.95rem}
+.ergebnis blockquote{margin:14px 0;font-style:italic;font-size:1.2rem;line-height:1.55}
+.ergebnis blockquote span{display:block}
+.ergebnis .deutung{margin:14px 0 0}
+.ergebnis .quelle{margin:12px 0 0;font-size:.9rem;color:var(--weich)}
+.wissen{background:var(--moos);padding:clamp(28px,4vw,56px) var(--rand)}
+.wissen>div{max-width:46em;margin:0 auto}
+.wissen h2{color:var(--grun);line-height:1.15;margin:1.2em 0 .4em}.wissen h2:first-child{margin-top:0}
+.wissen .klein{font-size:.95rem;color:var(--weich)}
+:focus-visible{outline:3px solid var(--goldhell);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><link rel="stylesheet" href="/cartae-fuss-seite.css?v=1"></head><body>
+<header class="kopf"><a class="marke" href="/es/">Cartae</a><a href="/es/">Inicio</a></header>
+<main>
+<section class="einstieg">
+  <h1>El pájaro saca tu carta</h1>
+  <p>Dos oráculos antiguos de Persia y del sur de la India. Piensa en tu pregunta, respira y deja que saque. Gratis y sin registro.</p>
+</section>
+<div class="paar">
+  <section class="orakel hafez" data-art="hafez" aria-labelledby="h-hafez">
+    <h2 id="h-hafez">Oráculo de Hafez</h2>
+    <p class="herkunft">Fal-e Hafez de Persia. Saca la lechuza de Cartae.</p>
+    <div class="faecher"></div>
+    <button type="button" class="knopf">Que saque la lechuza</button>
+    <div class="ergebnis" aria-live="polite" hidden></div>
+  </section>
+  <section class="orakel papagei" data-art="papagei" aria-labelledby="h-papagei">
+    <h2 id="h-papagei">Oráculo del loro</h2>
+    <p class="herkunft">Según el Kili Josyam del sur de la India. Saca el loro.</p>
+    <div class="faecher"></div>
+    <button type="button" class="knopf">Que saque el loro</button>
+    <div class="ergebnis" aria-live="polite" hidden></div>
+  </section>
+</div>
+<section class="wissen"><div>
+  <h2>¿Qué es el Fal-e Hafez?</h2>
+  <p>Hafez fue un poeta persa del siglo XIV, de Shiraz. En Irán todavía se consultan sus versos, a menudo en la noche más larga del año. En la calle, a veces un pajarito saca la tarjeta con el verso.</p>
+  <p class="klein">Los versos son 36 cuartetas, traducidas al español por Cartae a partir de la versión alemana de Vincenz von Rosenzweig-Schwannau (Viena 1858, dominio público). La breve interpretación es de Cartae. <a href="http://www.zeno.org/nid/20004984994" rel="noopener" target="_blank">La fuente alemana en Zeno.org</a></p>
+  <h2>¿Qué es el oráculo del loro?</h2>
+  <p>En el Kili Josyam, sobre todo en Tamil Nadu, un adivino extiende cartas boca abajo y un loro elige una. Las cartas tradicionales suelen mostrar deidades.</p>
+  <p class="klein">Nuestra baraja es un diseño propio: 27 cartas según las 27 mansiones lunares de la astronomía india, con textos de Cartae. Aquí no saca ningún animal de verdad.</p>
+  <p class="klein">Los dos oráculos son para entretener y reflexionar. No sustituyen el consejo médico, jurídico ni financiero.</p>
+</div></section>
+</main>
+<footer class="startfuss">
+  <div class="mark" role="img" aria-label="Cartae"><span>C</span><span>A</span><span>R</span><span>T</span><span>A</span><span>E</span></div>
+  <div class="cols">
+    <div><a href="/es/#cartas">Cartas</a><a href="/es/cartas-lenormand/">Cartas Lenormand</a><a href="/es/cartas-de-tarot/">Cartas de tarot</a><a href="/es/#libro">Libro</a></div>
+    <div><a href="/es/#baraja">Baraja</a><a href="/cdn-cgi/l/email-protection#50393e363f103422393624273122357e3f3e3c393e35">Contacto</a><a href="/es/sobre-nosotros/">Sobre nosotros</a><a href="/es/contenido/">Todos los contenidos</a><a href="https://www.youtube.com/@Cartae.online" rel="noopener">YouTube</a></div>
+    <div><a href="/es/privacidad/">Privacidad (app)</a><a href="/es/politica-de-privacidad/">Política de privacidad (web)</a><a href="/es/aviso-cartas/">Aviso sobre las cartas</a><a href="/impressum.html">Aviso legal (alemán)</a></div>
+    <div><a href="/es/condiciones/">Condiciones de venta</a><a href="/es/desistimiento/">Desistimiento</a><p style="margin-top:.8em;color:#C4D0C8">Preguntas: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a1c8cfc7cee1c5d3c8c7d5d6c0d3c48fcecfcdc8cfc4">[email&#160;protected]</a></p></div>
+  </div>
+  <div class="last"><span>© 2026 Driftware. Cartae es un producto de <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="#">Volver arriba</a></div>
+</footer>
+<script>
+(()=>{
+const D={"hafez": [{"nr": 2, "titel": "Cuarteta 2", "zeilen": ["Pregunta por el valor al héroe de Jaibar,", "Pregunta por la nobleza al señor del sepulcro,", "Y si quieres, Hafez, gustar la gracia de Dios,", "Pregunta por su fuente al copero del Kawzar."], "deutung": "No tienes que saberlo todo tú. Pregunta a quien sabe, la respuesta está más cerca de la fuente."}, {"nr": 4, "titel": "Cuarteta 4", "zeilen": ["Me aferré suplicante a sus rizos de jacinto", "Y le pedí que ayudara a este afligido.", "Él dijo: «Toma mi boca y suelta mis cabellos,", "Aférrate a la alegría y no a la larga vida»."], "deutung": "Suelta aquello a lo que te aferras. La alegría de hoy te lleva más lejos que la preocupación por mañana."}, {"nr": 5, "titel": "Cuarteta 5", "zeilen": ["Ahora que los capullos abren su cáliz perfumado", "Y los narcisos, ansiosos de vino, sostienen sus copas,", "Solo vive en paz quien, cuando desea vino,", "Hace como la burbuja y deshace su propia casa."], "deutung": "Algo está floreciendo. Disfrútalo sin pensar ya en el final."}, {"nr": 6, "titel": "Cuarteta 6", "zeilen": ["Dame aquel vino añejo", "Que da fuerzas al labrador,", "Pues con su trago nuevo", "Quiero adornar el vestido de la vida.", "Embriágame y hazme extraño", "Al mundo, para que luego", "Te cuente, noble hombre,", "Las cosas ocultas de este mundo."], "deutung": "Regálate una pausa que te fortalezca. Con un poco de distancia verás lo que estaba oculto."}, {"nr": 8, "titel": "Cuarteta 8", "zeilen": ["Quédate junto al amigo y pide", "El gozo de la copa;", "A los labios de aquel ciprés rosado", "Pídeles un beso.", "Si el herido desea que sanando", "Desaparezca la última huella,", "Que la pida solo a la lanceta probada", "Del hijo del cirujano."], "deutung": "La curación llega de donde confías. Acude a la persona que te hace bien."}, {"nr": 9, "titel": "Cuarteta 9", "zeilen": ["Mientras gobiernen los destinos del cielo,", "Que tus actos salgan siempre como deseas.", "Que la copa que te ofrece Tuktamún", "Contenga una suma de delicia eterna."], "deutung": "Las señales son favorables. Adelante con tu plan."}, {"nr": 15, "titel": "Cuarteta 15", "zeilen": ["No apartes nunca tu labio del labio del vaso,", "Para que por él sea tuya toda dicha de la tierra.", "Lo amargo se mezcla con lo dulce en el vaso de la naturaleza:", "Uno lo ofrece el labio del vaso, lo otro el labio del amigo."], "deutung": "Lo dulce y lo amargo van juntos. Toma la vida entera, no solo la mitad bonita."}, {"nr": 16, "titel": "Cuarteta 16", "zeilen": ["Dijiste: «Quiero ser tuyo,", "No te quedes preocupado,", "Alégrate; solamente", "Haz de la paciencia tu deber».", "Paciencia y corazón, ¿qué son?", "Lo que llamas corazón", "Es solo una gota de sangre", "Y un dolor multiplicado por mil."], "deutung": "Una promesa necesita tiempo. La paciencia ahora no es quedarse quieto, es tu parte."}, {"nr": 17, "titel": "Cuarteta 17", "zeilen": ["Por amar al amigo", "No me reprendas en mi pena;", "Con los enfermos de corazón", "No juzgues con tanta mezquindad.", "Ya que conoces, oh sufí,", "Las maneras del caminante,", "No acuses a los bebedores", "Con tanta crueldad y dureza."], "deutung": "No juzgues deprisa otros caminos, y no dejes que menosprecien el tuyo."}, {"nr": 19, "titel": "Cuarteta 19", "zeilen": ["A las bellas de este mundo se las atrapa con oro,", "Y con oro se saborean sus frutos:", "Mira el narciso que luce una corona,", "Cómo inclina su orgullosa cabeza por el oro."], "deutung": "Mira detrás del brillo. No todo cariño va dirigido a ti."}, {"nr": 25, "titel": "Cuarteta 25", "zeilen": ["Viento, dile en secreto lo que me ha sucedido,", "Anúnciale con cien lenguas el fuego de mi corazón;", "Pero habla de modo que Él no se enoje;", "Di una palabrita, pero dila como al azar."], "deutung": "Di lo que te mueve, pero con suavidad. El tono decide cómo llega."}, {"nr": 26, "titel": "Cuarteta 26", "zeilen": ["Dije: «¿Qué es tu labio?». Él dijo: «Un manantial de vida».", "«¿Tu boca qué es?», dije. Dijo: «Un grano de azúcar».", "Dije: «Lo que has dicho lo dice también Hafez».", "Él dijo: «Los buenos espíritus siempre se encuentran»."], "deutung": "Una conversación en la que os entendéis. Búscala, te está esperando."}, {"nr": 30, "titel": "Cuarteta 30", "zeilen": ["Siempre has de esperar en el destino, es cierto,", "Pero temblar, como los sauces, ante sus cambios.", "Dijiste: «Después del negro no hay otro color»;", "¿Por qué entonces mi pelo negro se volvió blanco?"], "deutung": "Ten esperanza, pero atento. Lo que parecía inmutable puede cambiar."}, {"nr": 32, "titel": "Cuarteta 32", "zeilen": ["Conviene demorarse con vino a la orilla de un arroyo,", "Conviene quedarse lejos de la tristeza y la pena;", "Diez breves días, como la rosa, dura nuestra vida:", "Conviene que el labio sonría y el rostro esté fresco."], "deutung": "El tiempo es valioso. Sonríe antes y más a menudo, la pena puede esperar."}, {"nr": 33, "titel": "Cuarteta 33", "zeilen": ["Tú, ante quien el casto capullo se inclina sonrojado", "Y el narciso embriagado muestra pudor y asombro.", "Ni la rosa puede compararse contigo,", "Pues ella toma su luz de la luna, y la luna de ti."], "deutung": "Brillas más de lo que crees. Hoy no te compares con nadie."}, {"nr": 35, "titel": "Cuarteta 35", "zeilen": ["Nunca trates mal a la gente buena,", "No vagues por el desierto como demonio y fiera,", "No busques con demasiada avidez tu sustento,", "Y aun con tu propio valor no te ensalces demasiado."], "deutung": "Sé honesto, comedido y humilde. Se recompensa más en silencio de lo que piensas."}, {"nr": 36, "titel": "Cuarteta 36", "zeilen": ["Tú, a cuya sombra de jacinto se nutre el jazmín,", "Tu labio de rubí alimenta las perlas del Edén.", "Como el labio, da siempre alimento al alma", "Con el espíritu del vino que se nutre en el tonel."], "deutung": "Lo que te alimenta está en las palabras y la cercanía. Acepta lo que te dan."}, {"nr": 38, "titel": "Cuarteta 38", "zeilen": ["¿De qué sirve fermentar de pena como el vino?", "Así nunca se vence al ejército de la tristeza.", "Tu labio reverdece, no le niegues el vaso;", "A la orilla del prado se bebe con gusto el jugo de la vid."], "deutung": "Dar vueltas no espanta la pena. Sal fuera, donde algo crece."}, {"nr": 39, "titel": "Cuarteta 39", "zeilen": ["Aún dura la juventud, lo mejor es el vino;", "Para el afligido lo mejor es estar ebrio y perdido.", "El mundo está en ruinas de la cabeza a los pies:", "En una tierra en ruinas, lo mejor es perderse."], "deutung": "No te lo tomes todo tan a pecho. En tiempos revueltos la ligereza ayuda más que la dureza."}, {"nr": 41, "titel": "Cuarteta 41", "zeilen": ["Toma la copa consagrada a la alegría y ven;", "Sin que te vea el guardián, evita toda disputa y ven.", "No escuches al enemigo que te manda quedarte;", "Escúchame a mí, que te digo: ¡Levántate, prepárate y ven!"], "deutung": "Alguien te llama. No hagas caso a las voces que quieren retenerte."}, {"nr": 43, "titel": "Cuarteta 43", "zeilen": ["Nunca cumple una boca dulce lo que ha prometido,", "Las almas enamoradas nunca renuncian al amor.", "Si la amada se pliega del todo a tu deseo,", "Entre los amantes nadie pronuncia tu nombre."], "deutung": "El amor no se dirige a voluntad. Disfrútalo, aunque siga su propio camino."}, {"nr": 45, "titel": "Cuarteta 45", "zeilen": ["De espinas de dolor está sembrado el camino hacia ti:", "¿Dónde vive el caminante que anda estas sendas?", "¿Sabes a quién se celebra por su amor verdadero?", "A aquel en cuyo rostro arde la luz del alma."], "deutung": "El camino tiene espinas y aun así vale la pena. Quien va en serio sigue adelante."}, {"nr": 46, "titel": "Cuarteta 46", "zeilen": ["Retira tu afecto, hijo, de la madre «Mundo»", "Y mira lo que al final le hizo a su esposo.", "Pero sin corazón no entenderás a un hombre así,", "Si, como a Hafez, te agrada el rostro de ella."], "deutung": "No pongas el corazón en los bienes y las apariencias. El mundo da y quita."}, {"nr": 49, "titel": "Cuarteta 49", "zeilen": ["¿Oigo el aleteo del pájaro de la dicha?", "¿Me envía aromas el rosal de los deseos?", "¿O habla el viento de su labio?", "En fin, no percibo más que maravillas."], "deutung": "Hay una buena noticia en el aire. Mantén los oídos abiertos."}, {"nr": 50, "titel": "Cuarteta 50", "zeilen": ["Un amor de sangre ardiente, un cantor, una flauta,", "Un frasco de vino y un lugar quieto y sereno.", "Y cuando el vino me arda por venas y nervios,", "No quiero ni un grano de Hatim Tai."], "deutung": "La felicidad necesita poco: calma, música y alguien cercano."}, {"nr": 52, "titel": "Cuarteta 52", "zeilen": ["Obra de modo vergonzoso quien se ensalza", "Y busca ponerse por delante de los demás;", "Aprende de la niña de tus ojos:", "Mira a todos, pero nunca a sí misma."], "deutung": "Mira a los demás antes que a ti. La grandeza se ve al dar un paso atrás."}, {"nr": 53, "titel": "Cuarteta 53", "zeilen": ["Al hombre recto quiero consagrar mi alma;", "Con gusto pondrás tu cabeza a sus pies.", "Mas ¿sabes qué puede ser el infierno?", "El infierno es tratar con canallas."], "deutung": "Elige bien tu compañía. Quien es sincero merece tu tiempo."}, {"nr": 54, "titel": "Cuarteta 54", "zeilen": ["Moler el mundo entero en un mortero,", "Escribir con sangre del corazón sobre los nueve cielos", "Y estar cien años en la cárcel es más fácil", "Que quedarse un solo instante entre necios."], "deutung": "No te metas en peleas con quien no quiere aprender. Tu paz vale más."}, {"nr": 55, "titel": "Cuarteta 55", "zeilen": ["Cuando mi corazón herido alcance lo que anhela,", "Y en el reino del cuerpo no viva ya el rey «Espíritu»,", "Esperaré confiado ante el trono de Dios", "Que todas las puertas de la dicha se me abran."], "deutung": "Lo que anhelas puede cumplirse. Ve hacia ello con confianza."}, {"nr": 56, "titel": "Cuarteta 56", "zeilen": ["Amigo, no trates con crueldad a tu enemigo;", "Bebe vino puro y alégrate con ello;", "Al hombre recto entrégale tu cuello,", "Pero mantén tu manto libre de canallas."], "deutung": "Sé amable incluso cuando cueste, y mantén distancia de quien te daña."}, {"nr": 57, "titel": "Cuarteta 57", "zeilen": ["¡Ojalá el favor de la suerte se inclinara hacia mí", "Y el paso del tiempo me mostrara de nuevo su amistad!", "Ya que arrancó las riendas de la mano de mi juventud,", "Que haga mi vejez tan firme como un estribo."], "deutung": "Es posible empezar de nuevo en una vieja amistad. Deséalo y da un paso."}, {"nr": 59, "titel": "Cuarteta 59", "zeilen": ["Cuando vosotros, amigos, os abracéis con ternura,", "Olvidad entonces el giro de la rueda del cielo;", "Y cuando llegue mi turno y deba partir,", "Bebed lo que quede en mi memoria."], "deutung": "Las horas compartidas cuentan. Estad del todo presentes cuando estéis juntos."}, {"nr": 63, "titel": "Cuarteta 63", "zeilen": ["Amigo, guárdate del poder de un suspiro,", "Pues de las brasas de un suspiro también a ti te salta una;", "En tu propio barrio no lo pases por alto", "Cuando de noche corre la lágrima y el suspiro madruga."], "deutung": "Cuida a quién alcanzan tus palabras. Lo que provocas vuelve a ti."}, {"nr": 64, "titel": "Cuarteta 64", "zeilen": ["¿Hasta cuándo alimentarás en el corazón la pena del tiempo?", "Renuncia al mundo y a lo que en él tienes;", "Que un amigo, un rosal y vino sean tu deseo,", "Ahora que en tu mano brilla el último vino."], "deutung": "Deja la vieja carga. Un amigo y un lugar hermoso bastan para hoy."}, {"nr": 68, "titel": "Cuarteta 68", "zeilen": ["Quien vaga como extraño, aunque sea un mes,", "Pronto se vuelve una brizna, aunque fuera una montaña.", "Y aunque el extraño halle un techo que lo ampare,", "Al pensar en su tierra se le escapa un suspiro."], "deutung": "Añoras tu hogar. Da espacio a ese sentimiento, te muestra lo que necesitas."}, {"nr": 69, "titel": "Cuarteta 69", "zeilen": ["Tú, Señor, que auxilias en los aprietos", "Y juzgas todas las disputas,", "¿Qué secreto podría confiarte,", "Si nada secreto se te oculta?"], "deutung": "No tienes que explicarlo todo a nadie. Confía en que ya te entienden."}], "papagei": [{"nr": 1, "titel": "La cabeza de caballo", "unter": "Mansión lunar 1 · Ashwini", "zeilen": [], "deutung": "Un comienzo rápido. Lo que impulses hoy se mueve pronto. Ayuda donde puedas."}, {"nr": 2, "titel": "La vasija", "unter": "Mansión lunar 2 · Bharani", "zeilen": [], "deutung": "Llevas algo que debe madurar. Guárdalo antes de mostrarlo."}, {"nr": 3, "titel": "La llama", "unter": "Mansión lunar 3 · Krittika", "zeilen": [], "deutung": "Separa lo auténtico de lo que sobra. Una palabra clara pone orden."}, {"nr": 4, "titel": "La carreta", "unter": "Mansión lunar 4 · Rohini", "zeilen": [], "deutung": "Crecimiento y abundancia. Cuida lo que ya prospera."}, {"nr": 5, "titel": "La cabeza de ciervo", "unter": "Mansión lunar 5 · Mrigashira", "zeilen": [], "deutung": "La curiosidad te guía. Sigue buscando sin perderte en cada huella."}, {"nr": 6, "titel": "La lágrima", "unter": "Mansión lunar 6 · Ardra", "zeilen": [], "deutung": "Una tormenta limpia. Permite el sentimiento, después todo se aclara."}, {"nr": 7, "titel": "El carcaj", "unter": "Mansión lunar 7 · Punarvasu", "zeilen": [], "deutung": "Un segundo intento. Lo que vuelve merece otra oportunidad."}, {"nr": 8, "titel": "El cuenco de leche", "unter": "Mansión lunar 8 · Pushya", "zeilen": [], "deutung": "Cuidado. Alimenta a otros y no te olvides de ti."}, {"nr": 9, "titel": "La serpiente", "unter": "Mansión lunar 9 · Ashlesha", "zeilen": [], "deutung": "Mira con atención. Tu instinto nota lo que no se dice."}, {"nr": 10, "titel": "El trono", "unter": "Mansión lunar 10 · Magha", "zeilen": [], "deutung": "Tus raíces te sostienen. Honra lo que otros construyeron antes."}, {"nr": 11, "titel": "La hamaca", "unter": "Mansión lunar 11 · Purva Phalguni", "zeilen": [], "deutung": "Tiempo de descansar y disfrutar. La alegría no es un desperdicio."}, {"nr": 12, "titel": "El diván", "unter": "Mansión lunar 12 · Uttara Phalguni", "zeilen": [], "deutung": "Un vínculo fiable. Una promesa cobra importancia."}, {"nr": 13, "titel": "La mano", "unter": "Mansión lunar 13 · Hasta", "zeilen": [], "deutung": "Está en tus manos. La destreza y la práctica te hacen avanzar."}, {"nr": 14, "titel": "La perla", "unter": "Mansión lunar 14 · Chitra", "zeilen": [], "deutung": "La belleza está en el detalle. Haz algo bonito de verdad, no solo terminado."}, {"nr": 15, "titel": "El brote", "unter": "Mansión lunar 15 · Swati", "zeilen": [], "deutung": "Sé flexible como un tallo al viento. Ceder no es rendirse."}, {"nr": 16, "titel": "El arco", "unter": "Mansión lunar 16 · Vishakha", "zeilen": [], "deutung": "Una meta se acerca. Elige una puerta y crúzala."}, {"nr": 17, "titel": "El loto", "unter": "Mansión lunar 17 · Anuradha", "zeilen": [], "deutung": "La amistad sostiene. Hasta del agua turbia crece algo limpio."}, {"nr": 18, "titel": "El amuleto", "unter": "Mansión lunar 18 · Jyeshtha", "zeilen": [], "deutung": "Te toca una responsabilidad. Protege sin mandar."}, {"nr": 19, "titel": "Las raíces", "unter": "Mansión lunar 19 · Mula", "zeilen": [], "deutung": "Ve al fondo del asunto. Algo viejo tiene que ceder."}, {"nr": 20, "titel": "El abanico", "unter": "Mansión lunar 20 · Purva Ashadha", "zeilen": [], "deutung": "Aire fresco y confianza. Muestra aquello en lo que crees."}, {"nr": 21, "titel": "El colmillo", "unter": "Mansión lunar 21 · Uttara Ashadha", "zeilen": [], "deutung": "La constancia gana. El éxito llega tarde y se queda."}, {"nr": 22, "titel": "La oreja", "unter": "Mansión lunar 22 · Shravana", "zeilen": [], "deutung": "Hoy escucha más de lo que hablas. Hay una pista en una frase suelta."}, {"nr": 23, "titel": "El tambor", "unter": "Mansión lunar 23 · Dhanishta", "zeilen": [], "deutung": "Tu ritmo cuenta. Junto a otros suena mejor."}, {"nr": 24, "titel": "El círculo", "unter": "Mansión lunar 24 · Shatabhisha", "zeilen": [], "deutung": "Retírate un momento. En el silencio mucho se ordena."}, {"nr": 25, "titel": "La espada", "unter": "Mansión lunar 25 · Purva Bhadrapada", "zeilen": [], "deutung": "Valor para cambiar. Actúa con decisión, pero sin ira."}, {"nr": 26, "titel": "El pozo", "unter": "Mansión lunar 26 · Uttara Bhadrapada", "zeilen": [], "deutung": "Calma desde lo hondo. Tu serenidad también ayuda a otros."}, {"nr": 27, "titel": "El pez", "unter": "Mansión lunar 27 · Revati", "zeilen": [], "deutung": "Un camino termina bien. Déjate llevar, llegarás."}]};
+const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+document.querySelectorAll('.orakel').forEach(box=>{
+  const art=box.dataset.art, f=box.querySelector('.faecher'), knopf=box.querySelector('.knopf'), aus=box.querySelector('.ergebnis');
+  const start=knopf.textContent; let zuletzt=-1, laeuft=false;
+  const karten=[-24,-12,0,12,24].map((r,i)=>{
+    const b=el('button');b.type='button';b.style.setProperty('--r',r+'deg');b.style.setProperty('--y',Math.abs(r)*.7+'px');
+    b.setAttribute('aria-label',"Sacar carta boca abajo "+(i+1));
+    const im=el('img');im.src=art==='hafez'?'/img/tarot-rueckseite.webp?v=2':'/orakel/img/rueckseite.webp';im.alt='';im.width=320;im.height=495;b.append(im);
+    b.addEventListener('click',()=>ziehen(b));f.append(b);return b});
+  function zeigen(k){
+    aus.textContent='';
+    if(art==='papagei'){const im=el('img','bild');im.src='/orakel/img/p'+String(k.nr).padStart(2,'0')+'.webp';im.alt=k.titel;im.width=320;im.height=495;aus.append(im)}
+    aus.append(el('h3',null,k.titel));
+    aus.append(el('p','unter',art==='hafez'?'Hafez':k.unter));
+    if(k.zeilen.length){const q=el('blockquote');k.zeilen.forEach(z=>q.append(el('span',null,z)));aus.append(q)}
+    aus.append(el('p','deutung',k.deutung));
+    if(art==='hafez')aus.append(el('p','quelle',"Traducción de Cartae a partir de Rosenzweig-Schwannau, 1858. Interpretación: Cartae."));
+    aus.hidden=false;aus.classList.remove('neu');void aus.offsetWidth;aus.classList.add('neu');
+  }
+  // Vogel fliegt herein, greift die Karte und hebt sie an. Bilder ersetzen spaeter die Platzhalter.
+  const vogel=el('div','vogel'), tier=art==='hafez'?'eule':'papagei';
+  vogel.setAttribute('aria-hidden','true');for(const i of [1,2]){const im=el('img');im.src='/orakel/img/'+tier+'-'+i+'.webp';im.alt='';vogel.append(im)}box.append(vogel);
+  const seite=art==='hafez'?-1:1;
+  function flug(b,greifen){
+    const r=box.getBoundingClientRect(), k=b.getBoundingClientRect();
+    const x=k.left+k.width/2-r.left, y=k.top-r.top+4;
+    const vx=seite<0?-r.left-80:innerWidth-r.left+80;
+    const P=(px,py,g,d)=>`translate(${px}px,${py}px) rotate(${d}deg) scale(${g})`;
+    vogel.getAnimations().forEach(a=>a.cancel());
+    vogel.classList.add('flattert');
+    vogel.animate([
+      {transform:P(vx,y-230,.55,seite*14),opacity:0},
+      {opacity:1,offset:.12},
+      {transform:P(x+seite*110,y-150,.9,-seite*10),offset:.55},
+      {transform:P(x+seite*22,y-70,1.05,seite*6),offset:.82},
+      {transform:P(x,y-34,1,0),opacity:1}
+    ],{duration:1500,easing:'cubic-bezier(.35,.1,.3,1)',fill:'forwards'}).finished.then(()=>{
+      greifen();
+      return vogel.animate([
+        {transform:P(x,y-34,1,0),opacity:1},
+        {transform:P(x,y-68,1,0),opacity:1,offset:.35},
+        {transform:P(x-seite*150,y-240,.6,-seite*16),opacity:0}
+      ],{duration:1100,delay:250,easing:'ease-in',fill:'forwards'}).finished;
+    }).then(()=>vogel.classList.remove('flattert'),()=>{});
+  }
+  function ziehen(b){
+    if(laeuft)return;laeuft=true;knopf.disabled=true;aus.hidden=true;
+    karten.forEach(x=>x.classList.remove('gezogen'));
+    let n;do{n=crypto.getRandomValues(new Uint32Array(1))[0]%D[art].length}while(n===zuletzt);zuletzt=n;
+    const fertig=()=>{zeigen(D[art][n]);knopf.disabled=false;knopf.textContent="Sacar otra vez";laeuft=false};
+    if(ruhig){b.classList.add('gezogen');fertig();return}
+    flug(b,()=>{b.classList.add('gezogen');setTimeout(fertig,900)});
+  }
+  knopf.addEventListener('click',()=>ziehen(karten[Math.floor(Math.random()*karten.length)]));
+});
+})();
+</script>
+</body></html>

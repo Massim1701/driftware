@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bird Oracle: free Hafez oracle and parrot oracle | Cartae</title>
+<meta name="description" content="Two old oracles where a bird draws the card: Fal-e Hafez from Persia with real verses, and a parrot oracle inspired by South India. Free, no sign-up.">
+<link rel="canonical" href="https://cartae.online/en/oracle/"><link rel="alternate" hreflang="de" href="https://cartae.online/orakel/"><link rel="alternate" hreflang="en" href="https://cartae.online/en/oracle/"><link rel="alternate" hreflang="es" href="https://cartae.online/es/oraculo/"><link rel="alternate" hreflang="it" href="https://cartae.online/it/oracolo/"><link rel="alternate" hreflang="fr" href="https://cartae.online/fr/oracle/"><link rel="alternate" hreflang="x-default" href="https://cartae.online/orakel/">
+<meta name="theme-color" content="#FAF6EC"><link rel="icon" href="/favicon.ico">
+<style>
+:root{--grund:#FAF6EC;--blatt:#fff;--moos:#E3EAD2;--tinte:#1F2B25;--weich:#53625A;--gold:#8A6A1F;--goldhell:#B8913F;--grun:#1F4130;--salbei:#46705A;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--rand:clamp(16px,4vw,48px)}
+*{box-sizing:border-box}
+html{overflow-x:clip}
+body{margin:0;background:var(--grund);color:var(--tinte);font:400 clamp(1.0625rem,1rem + .25vw,1.1875rem)/1.6 var(--serif);overflow-x:hidden}
+main a{color:var(--salbei);text-underline-offset:3px}
+.kopf{display:flex;justify-content:space-between;align-items:center;padding:18px max(var(--rand),130px) 18px var(--rand)}
+.kopf a{text-decoration:none;color:var(--weich)}.kopf a.marke{color:var(--grun);font-style:italic;font-size:1.35rem}
+.einstieg{padding:clamp(16px,3vw,40px) var(--rand) 8px;text-align:center}
+.einstieg h1{font-size:clamp(2rem,1.3rem + 3.2vw,4rem);line-height:1;margin:0 0 .35em;color:var(--grun);text-wrap:balance}
+.einstieg p{max-width:38em;margin:0 auto;color:var(--weich)}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.5vw,32px);padding:clamp(20px,3vw,36px) var(--rand);max-width:1240px;margin:0 auto;align-items:start}
+@media(max-width:820px){.paar{grid-template-columns:1fr}}
+.orakel{background:var(--blatt);border:1px solid var(--goldhell);border-radius:18px;padding:clamp(20px,3vw,34px);text-align:center;min-width:0}
+.orakel h2{margin:0;font-size:clamp(1.5rem,1.2rem + 1.2vw,2.2rem);color:var(--grun);line-height:1.15}
+.orakel .herkunft{margin:.3em 0 1.2em;color:var(--weich)}
+.orakel{position:relative}
+.vogel{position:absolute;left:0;top:0;width:150px;height:124px;margin:-62px 0 0 -75px;pointer-events:none;z-index:20;display:flex;align-items:center;justify-content:center;opacity:0;filter:drop-shadow(0 14px 12px rgba(0,0,0,.3))}
+.vogel img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}
+.vogel img+img{opacity:0}
+.vogel.flattert img{animation:schlag .34s steps(1) infinite}.vogel.flattert img+img{animation-delay:-.17s}
+@keyframes schlag{0%{opacity:1}50%{opacity:0}}
+.ergebnis .bild{display:block;width:min(200px,60%);height:auto;margin:0 auto 14px;border-radius:10px;box-shadow:0 12px 26px rgba(30,51,40,.3)}
+.faecher{display:flex;justify-content:center;height:190px;align-items:center;margin:0 0 18px}
+.faecher button{width:86px;aspect-ratio:320/495;margin:0 -24px;padding:0;border:2px solid #fff;border-radius:9px;cursor:pointer;background:var(--grun);box-shadow:0 10px 22px rgba(30,51,40,.28);transition:transform .25s cubic-bezier(.2,.7,.2,1);transform:rotate(var(--r)) translateY(var(--y));overflow:hidden;color:#E9CE8E;font:italic 1rem var(--serif)}
+.faecher button img{display:block;width:100%;height:100%;object-fit:cover}
+.faecher button:hover,.faecher button:focus-visible{transform:rotate(var(--r)) translateY(calc(var(--y) - 14px))}
+.faecher button.gezogen{transform:translateY(-34px) scale(1.14);z-index:5;transition-duration:.45s}
+.papagei .faecher button{background:#2C5A44;border-color:#E9CE8E}
+.ergebnis .bild{background:#2C5A44}
+.knopf{min-height:52px;padding:0 28px;border:0;border-radius:999px;background:var(--grun);color:#fff;font:600 1.1rem var(--serif);cursor:pointer}
+.knopf:hover{background:#2C5A44}.knopf:disabled{opacity:.6;cursor:default}
+.ergebnis{margin:22px 0 0;background:var(--grund);border-radius:12px;padding:22px 18px;box-shadow:inset 0 0 0 1px var(--goldhell)}
+.ergebnis[hidden]{display:none}
+.ergebnis.neu{animation:auf .5s ease}
+@keyframes auf{from{opacity:0;transform:rotateY(80deg)}to{opacity:1;transform:none}}
+.ergebnis h3{margin:0;font-size:1.35rem;color:var(--gold)}
+.ergebnis .unter{margin:0;color:var(--weich);font-size:.95rem}
+.ergebnis blockquote{margin:14px 0;font-style:italic;font-size:1.2rem;line-height:1.55}
+.ergebnis blockquote span{display:block}
+.ergebnis .deutung{margin:14px 0 0}
+.ergebnis .quelle{margin:12px 0 0;font-size:.9rem;color:var(--weich)}
+.wissen{background:var(--moos);padding:clamp(28px,4vw,56px) var(--rand)}
+.wissen>div{max-width:46em;margin:0 auto}
+.wissen h2{color:var(--grun);line-height:1.15;margin:1.2em 0 .4em}.wissen h2:first-child{margin-top:0}
+.wissen .klein{font-size:.95rem;color:var(--weich)}
+:focus-visible{outline:3px solid var(--goldhell);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><link rel="stylesheet" href="/cartae-fuss-seite.css?v=1"></head><body>
+<header class="kopf"><a class="marke" href="/en/">Cartae</a><a href="/en/">Home</a></header>
+<main>
+<section class="einstieg">
+  <h1>The bird draws your card</h1>
+  <p>Two old oracles from Persia and South India. Think of your question, take a breath and let the bird draw. Free and without sign-up.</p>
+</section>
+<div class="paar">
+  <section class="orakel hafez" data-art="hafez" aria-labelledby="h-hafez">
+    <h2 id="h-hafez">Hafez oracle</h2>
+    <p class="herkunft">Fal-e Hafez from Persia. The Cartae owl draws.</p>
+    <div class="faecher"></div>
+    <button type="button" class="knopf">Let the owl draw</button>
+    <div class="ergebnis" aria-live="polite" hidden></div>
+  </section>
+  <section class="orakel papagei" data-art="papagei" aria-labelledby="h-papagei">
+    <h2 id="h-papagei">Parrot oracle</h2>
+    <p class="herkunft">After Kili Josyam from South India. The parrot draws.</p>
+    <div class="faecher"></div>
+    <button type="button" class="knopf">Let the parrot draw</button>
+    <div class="ergebnis" aria-live="polite" hidden></div>
+  </section>
+</div>
+<section class="wissen"><div>
+  <h2>What is Fal-e Hafez?</h2>
+  <p>Hafez was a 14th-century Persian poet from Shiraz. In Iran people still consult his verses, often on the longest night of the year. In the street a small bird sometimes picks the slip with the verse.</p>
+  <p class="klein">The verses here are 36 quatrains, translated into English by Cartae from the German rendering by Vincenz von Rosenzweig-Schwannau (Vienna 1858, public domain). The short reading below each verse is by Cartae. <a href="http://www.zeno.org/nid/20004984994" rel="noopener" target="_blank">The German source at Zeno.org</a></p>
+  <h2>What is the parrot oracle?</h2>
+  <p>In Kili Josyam, mainly in Tamil Nadu, a fortune teller spreads cards face down and a parrot picks one. The traditional cards mostly show deities.</p>
+  <p class="klein">Our deck is our own design: 27 cards after the 27 lunar mansions of Indian astronomy, with texts by Cartae. No real animal draws here.</p>
+  <p class="klein">Both oracles are for entertainment and reflection. They do not replace medical, legal or financial advice.</p>
+</div></section>
+</main>
+<footer class="startfuss">
+  <div class="mark" role="img" aria-label="Cartae"><span>C</span><span>A</span><span>R</span><span>T</span><span>A</span><span>E</span></div>
+  <div class="cols">
+    <div><a href="/en/#karten" data-tk>Daily card</a></div>
+    <div><a href="/en/#karten">Cards</a><a href="/en/lenormand-cards/">Lenormand cards</a><a href="/en/tarot-cards/">Tarot cards</a><a href="/en/#buch">Books</a></div>
+    <div><a href="/en/#decks">Decks</a><a href="/cdn-cgi/l/email-protection#c6afa8a0a986a2b4afa0b2b1a7b4a3e8a9a8aaafa8a3">Support</a><a href="/en/about/">About us</a><a href="/en/contents/">All contents</a><a href="https://www.youtube.com/@Cartae.online" rel="noopener">YouTube</a></div>
+    <div><a href="/en/privacy/">Privacy (app)</a><a href="/en/privacy-policy/">Privacy policy (web)</a></div>
+    <div><a href="/en/disclaimer/">Note on the cards</a><a href="/impressum.html">Legal notice (German)</a><a href="/en/terms/">Terms of sale</a><a href="/en/withdrawal/">Withdrawal</a><p style="margin-top:.8em;color:#C4D0C8">Questions: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="88e1e6eee7c8ecfae1eefcffe9faeda6e7e6e4e1e6ed">[email&#160;protected]</a></p></div>
+  </div>
+  <div class="last"><span>© 2026 Driftware. Cartae is a product of <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="#">Back to top</a></div>
+</footer>
+<script>
+(()=>{
+const D={"hafez": [{"nr": 2, "titel": "Quatrain 2", "zeilen": ["Ask of courage from the hero of Khaybar,", "Ask of noble heart from the lord of the tomb,", "And if, Hafez, you would taste the grace of God,", "Ask its spring of the cupbearer at Kawthar."], "deutung": "You need not know everything yourself. Ask the right people, the answer lies closer to the source."}, {"nr": 4, "titel": "Quatrain 4", "zeilen": ["I clung imploring to His hyacinth locks", "And begged Him: help me in my sorrow.", "He said: “Take my mouth and let my tresses go,", "Hold fast to joy, and not to a long life.”"], "deutung": "Let go of what you cling to. Joy in today carries you further than worry about the long run."}, {"nr": 5, "titel": "Quatrain 5", "zeilen": ["Now that the rosebuds open their fragrant cups", "And the narcissi, longing for wine, hold up their goblets,", "Only he lives in peace who, when he thirsts for wine,", "Does as the bubble does and lays waste his own house."], "deutung": "Something is just coming into bloom. Enjoy it without thinking of the end already."}, {"nr": 6, "titel": "Quatrain 6", "zeilen": ["Give me that old wine", "That lends the farmer strength,", "For with its fresh draught", "I want to adorn the garment of life.", "Make me drunk and make me a stranger", "To the world, so that I may then", "Report to you, noble man,", "The hidden things of this world."], "deutung": "Allow yourself a pause that strengthens you. From a little distance you will see what was hidden."}, {"nr": 8, "titel": "Quatrain 8", "zeilen": ["Stay beside the friend and ask", "For the joy of the cup;", "From the lips of that rosy cypress", "Ask a kiss!", "If the wounded man wishes", "The last trace of his wound to vanish,", "Let him ask it only of the proven lancet", "Of the surgeon’s son."], "deutung": "Healing comes from where you trust. Go to the person who does you good."}, {"nr": 9, "titel": "Quatrain 9", "zeilen": ["As long as the heavens’ fortunes rule,", "May your deeds always turn out as you wish!", "May the cup that Tuktamun offers you", "Hold a sum of everlasting delight!"], "deutung": "The signs are favourable. Go ahead with your plan."}, {"nr": 15, "titel": "Quatrain 15", "zeilen": ["Never draw your lip back from the lip of the glass,", "So that through the glass’s lip every joy on earth be yours.", "Bitter is mixed with sweet in the glass of nature:", "One the lip of the glass offers, the other the lip of the friend."], "deutung": "Sweet and bitter belong together. Take life whole, not just the lovely half."}, {"nr": 16, "titel": "Quatrain 16", "zeilen": ["You said: “I will be yours,", "So do not stand in worry,", "Be glad, and only", "Make patience your duty.”", "Patience and heart, what are they?", "What you call a heart", "Is only one drop of blood", "And pain a thousandfold."], "deutung": "A promise needs time. Patience is not standing still now, it is your part in it."}, {"nr": 17, "titel": "Quatrain 17", "zeilen": ["For loving the friend", "Do not scold me in my grief;", "With people sick at heart", "Do not be so petty in your judgement.", "Since you know, O Sufi,", "The ways of the wanderer,", "Do not accuse the revellers", "So cruelly and so harshly."], "deutung": "Do not judge other paths too quickly, and do not let anyone belittle yours."}, {"nr": 19, "titel": "Quatrain 19", "zeilen": ["The beauties of this world can be caught with gold,", "And with gold one tastes their fruits:", "See the narcissus adorned with a crown,", "How it bows its proud head for gold’s sake."], "deutung": "Look behind the shine. Not every affection is meant for you."}, {"nr": 25, "titel": "Quatrain 25", "zeilen": ["O wind, tell Him in secret what has befallen me,", "Announce to Him with a hundred tongues the fire of my heart;", "But speak in such a way that He is not angry;", "Say a little word, but say it as if by chance."], "deutung": "Say what moves you, but gently. The tone decides how it arrives."}, {"nr": 26, "titel": "Quatrain 26", "zeilen": ["I said: “What is your lip?” He said: “A spring of life.”", "“Your mouth, what is it?” I said. He said: “A grain of sugar.”", "I said: “What you have said, Hafez says as well.”", "He said: “Fine minds are sure to meet.”"], "deutung": "A conversation where you understand each other. Seek it, it is waiting for you."}, {"nr": 30, "titel": "Quatrain 30", "zeilen": ["You should always hope in fate, it is true,", "Yet tremble, like the willows, at its turning.", "You said: “After black no other colour comes;”", "Then why has my black hair turned white?"], "deutung": "Hope, but stay alert. What seemed unchangeable can change."}, {"nr": 32, "titel": "Quatrain 32", "zeilen": ["It is good to linger always with wine beside a brook,", "It is good to keep far away from grief and pain;", "Ten short days, like the rose, our lifetime lasts:", "So it is good for the lip to smile and the face to be fresh."], "deutung": "Time is precious. Smile sooner and more often, sorrow can wait."}, {"nr": 33, "titel": "Quatrain 33", "zeilen": ["You before whom the modest bud bows blushing", "And the drunken narcissus shows shame and wonder!", "Even the rose cannot compare with you,", "For she borrows her light from the moon, the moon from you."], "deutung": "You shine more than you think. Compare yourself with no one today."}, {"nr": 35, "titel": "Quatrain 35", "zeilen": ["Never treat good people badly,", "Do not roam the wilds like demon and beast,", "Do not strive too greedily for your bread,", "And for all your worth, do not raise yourself too high."], "deutung": "Stay decent, moderate and modest. It pays off more quietly than you think."}, {"nr": 36, "titel": "Quatrain 36", "zeilen": ["You in whose hyacinth shade the jasmine finds its food!", "Your ruby lip gives food to the pearls of Eden.", "Like the lip, may you always give food to the soul,", "Through the spirit of wine that is nourished in the cask."], "deutung": "What nourishes you lies in words and closeness. Accept what is given to you."}, {"nr": 38, "titel": "Quatrain 38", "zeilen": ["What good is it to ferment with grief like wine?", "The army of sorrow is never defeated that way.", "Your lip is budding, do not keep the glass from it;", "One gladly drinks the juice of the vine at the meadow’s edge."], "deutung": "Brooding does not drive sorrow away. Go outside, where something grows."}, {"nr": 39, "titel": "Quatrain 39", "zeilen": ["The time of youth still lasts, so wine is best;", "Best for the troubled is to be wild and drunk.", "The world is waste from its crown down to its feet:", "In a wasted land, to be undone is best."], "deutung": "Do not take everything so hard. In restless times lightness helps more than strictness."}, {"nr": 41, "titel": "Quatrain 41", "zeilen": ["Reach for the glass that is devoted to joy, and come;", "Unseen by the watchman, avoid all strife, and come!", "Do not heed the foe who bids you stay and not go;", "Heed only me, who says: Arise! be ready and come!"], "deutung": "Someone is calling you. Do not listen to the voices that want to hold you back."}, {"nr": 43, "titel": "Quatrain 43", "zeilen": ["A sweet mouth never keeps what it has promised,", "Souls in love never give up loving.", "If the beloved bows entirely to your wish and counsel,", "Among lovers your name will not be spoken."], "deutung": "Love cannot be steered at will. Enjoy it, even when it goes its own way."}, {"nr": 45, "titel": "Quatrain 45", "zeilen": ["The way to you is strewn with thorns of grief:", "Where is the wanderer who walks these paths?", "Do you know whom we call renowned for true love?", "The one in whose face the light of the soul burns."], "deutung": "The path has thorns and is still worth it. Whoever is serious walks on."}, {"nr": 46, "titel": "Quatrain 46", "zeilen": ["Withdraw your affection, son, from the mother called “World”", "And see what she did to her husband in the end!", "But without a heart you cannot understand such a man,", "If, like Hafez, her face pleases you."], "deutung": "Do not hang your heart on possessions and appearances. The world gives and takes."}, {"nr": 49, "titel": "Quatrain 49", "zeilen": ["Do I hear the wingbeat of the bird of bliss?", "Does the rose garden of wishes send me scents?", "Or is the wind speaking of His lip?", "In short, I hear nothing but wonders."], "deutung": "Good news is in the air. Keep your ears open."}, {"nr": 50, "titel": "Quatrain 50", "zeilen": ["A warm-blooded sweetheart, a singer, a flute,", "A flask of wine, a place that is still and calm!", "And when the wine glows through my veins and nerves,", "I want not a single grain from Hatim Tai."], "deutung": "Happiness needs little: quiet, music and a person close to you."}, {"nr": 52, "titel": "Quatrain 52", "zeilen": ["He acts shamefully who exalts himself", "And strives for rank above the others;", "Take a lesson from the apple of your eye:", "It looks at everyone, but never at itself."], "deutung": "Look to others before you look to yourself. Greatness shows in stepping back."}, {"nr": 53, "titel": "Quatrain 53", "zeilen": ["To the upright man I will devote my soul;", "Gladly will you lay your head at his feet.", "Yet do you know what hell may be?", "Hell is: keeping company with rogues."], "deutung": "Choose your company well. The honest ones deserve your time."}, {"nr": 54, "titel": "Quatrain 54", "zeilen": ["To grind the whole world small in a mortar,", "To write on the nine heavens with one’s heart’s blood,", "And to be in prison a hundred years is easier", "Than to stay a single moment with fools."], "deutung": "Do not get drawn into quarrels with those who will not learn. Your peace is worth more."}, {"nr": 55, "titel": "Quatrain 55", "zeilen": ["When once my wounded heart attains what it strives for,", "And in the body’s realm no king called “Spirit” lives,", "I will hope with confidence before the throne of God", "That every gate of bliss stands open to me."], "deutung": "What you long for can come true. Walk towards it with confidence."}, {"nr": 56, "titel": "Quatrain 56", "zeilen": ["Friend, do not treat your enemy cruelly;", "Drink clear wine and be merry with it;", "To the upright offer your collar,", "But keep your hem free from rogues."], "deutung": "Be kind even where it is hard, and keep your distance from those who harm you."}, {"nr": 57, "titel": "Quatrain 57", "zeilen": ["Oh, that fortune would kindly incline to me", "And the course of time show me friendship anew!", "Since it has torn the reins from my youth’s hand,", "May it make old age as steady for me as a stirrup!"], "deutung": "A new start in an old friendship is possible. Wish for it and take a step."}, {"nr": 59, "titel": "Quatrain 59", "zeilen": ["When you, O friends, embrace each other tenderly,", "Oh, then forget the turning wheel of heaven;", "And when my turn comes and I must depart,", "Then drink what is left, in memory of me!"], "deutung": "The hours together count. Be fully there when you are with each other."}, {"nr": 63, "titel": "Quatrain 63", "zeilen": ["Friend, be on your guard against the power of a sigh,", "For from the embers of a sigh a spark falls on you too;", "In your own district do not carelessly ignore it", "When at night the tear flows and the sigh wakes early."], "deutung": "Mind whom your words strike. What you set off comes back to you."}, {"nr": 64, "titel": "Quatrain 64", "zeilen": ["How long will you nourish the grief of the times in your heart?", "Give up the world and what you own in it;", "A friend, a rosebush and wine be your desire,", "Now while the last of the wine gleams in your hands."], "deutung": "Put down the old burden. A friend and a beautiful place are enough for today."}, {"nr": 68, "titel": "Quatrain 68", "zeilen": ["Whoever roams as a stranger, if only for a month,", "Soon becomes a blade of grass, were he a mountain.", "And though the stranger finds a kindly sheltering roof,", "When he thinks of home, a sigh still escapes him."], "deutung": "You long for home. Give this feeling room, it shows you what you need."}, {"nr": 69, "titel": "Quatrain 69", "zeilen": ["You, O Lord, a helper in distress", "And the judge of every quarrel!", "What secret could I confide to you,", "When nothing secret is hidden from you?"], "deutung": "You do not have to explain everything to everyone. Trust that you are already understood."}], "papagei": [{"nr": 1, "titel": "The horse’s head", "unter": "Lunar mansion 1 · Ashwini", "zeilen": [], "deutung": "A quick start. What you set going today moves fast. Help where you can."}, {"nr": 2, "titel": "The vessel", "unter": "Lunar mansion 2 · Bharani", "zeilen": [], "deutung": "You carry something that must ripen. Hold it before you show it."}, {"nr": 3, "titel": "The flame", "unter": "Lunar mansion 3 · Krittika", "zeilen": [], "deutung": "Separate what is real from what is not needed. A clear word tidies up."}, {"nr": 4, "titel": "The wagon", "unter": "Lunar mansion 4 · Rohini", "zeilen": [], "deutung": "Growth and plenty. Tend what is already thriving."}, {"nr": 5, "titel": "The deer’s head", "unter": "Lunar mansion 5 · Mrigashira", "zeilen": [], "deutung": "Curiosity leads you. Keep searching, but do not get lost in every track."}, {"nr": 6, "titel": "The tear", "unter": "Lunar mansion 6 · Ardra", "zeilen": [], "deutung": "A storm clears the air. Allow the feeling, then things become clear."}, {"nr": 7, "titel": "The quiver", "unter": "Lunar mansion 7 · Punarvasu", "zeilen": [], "deutung": "A second attempt. What returns deserves a new chance."}, {"nr": 8, "titel": "The bowl of milk", "unter": "Lunar mansion 8 · Pushya", "zeilen": [], "deutung": "Care. Nourish others and do not forget yourself."}, {"nr": 9, "titel": "The serpent", "unter": "Lunar mansion 9 · Ashlesha", "zeilen": [], "deutung": "Look closely. Your instinct notices what is not said."}, {"nr": 10, "titel": "The throne", "unter": "Lunar mansion 10 · Magha", "zeilen": [], "deutung": "Your roots give you support. Honour what others built before you."}, {"nr": 11, "titel": "The hammock", "unter": "Lunar mansion 11 · Purva Phalguni", "zeilen": [], "deutung": "Time to rest and enjoy. Joy is not a waste."}, {"nr": 12, "titel": "The daybed", "unter": "Lunar mansion 12 · Uttara Phalguni", "zeilen": [], "deutung": "A reliable bond. A promise becomes important."}, {"nr": 13, "titel": "The hand", "unter": "Lunar mansion 13 · Hasta", "zeilen": [], "deutung": "It is in your own hands. Skill and practice take you further."}, {"nr": 14, "titel": "The pearl", "unter": "Lunar mansion 14 · Chitra", "zeilen": [], "deutung": "Beauty shows in the detail. Make something truly lovely, not just finished."}, {"nr": 15, "titel": "The young shoot", "unter": "Lunar mansion 15 · Swati", "zeilen": [], "deutung": "Bend like a blade in the wind. Yielding is not giving up."}, {"nr": 16, "titel": "The archway", "unter": "Lunar mansion 16 · Vishakha", "zeilen": [], "deutung": "A goal comes closer. Choose one gate and walk through."}, {"nr": 17, "titel": "The lotus", "unter": "Lunar mansion 17 · Anuradha", "zeilen": [], "deutung": "Friendship carries you. Even from murky water something clear grows."}, {"nr": 18, "titel": "The amulet", "unter": "Lunar mansion 18 · Jyeshtha", "zeilen": [], "deutung": "Responsibility falls to you. Protect without controlling."}, {"nr": 19, "titel": "The roots", "unter": "Lunar mansion 19 · Mula", "zeilen": [], "deutung": "Get to the bottom of it. Some old things have to give way."}, {"nr": 20, "titel": "The fan", "unter": "Lunar mansion 20 · Purva Ashadha", "zeilen": [], "deutung": "A fresh wind and confidence. Show what you believe in."}, {"nr": 21, "titel": "The tusk", "unter": "Lunar mansion 21 · Uttara Ashadha", "zeilen": [], "deutung": "Persistence wins. Success comes late and stays."}, {"nr": 22, "titel": "The ear", "unter": "Lunar mansion 22 · Shravana", "zeilen": [], "deutung": "Listen more than you speak today. A hint hides in a side remark."}, {"nr": 23, "titel": "The drum", "unter": "Lunar mansion 23 · Dhanishta", "zeilen": [], "deutung": "Your rhythm matters. It sounds better together with others."}, {"nr": 24, "titel": "The circle", "unter": "Lunar mansion 24 · Shatabhisha", "zeilen": [], "deutung": "Withdraw for a moment. Much sorts itself out in silence."}, {"nr": 25, "titel": "The sword", "unter": "Lunar mansion 25 · Purva Bhadrapada", "zeilen": [], "deutung": "Courage to change. Act decisively, but not in anger."}, {"nr": 26, "titel": "The well", "unter": "Lunar mansion 26 · Uttara Bhadrapada", "zeilen": [], "deutung": "Calm from the depths. Your composure helps others too."}, {"nr": 27, "titel": "The fish", "unter": "Lunar mansion 27 · Revati", "zeilen": [], "deutung": "A path ends well. Let yourself drift, you will arrive."}]};
+const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+document.querySelectorAll('.orakel').forEach(box=>{
+  const art=box.dataset.art, f=box.querySelector('.faecher'), knopf=box.querySelector('.knopf'), aus=box.querySelector('.ergebnis');
+  const start=knopf.textContent; let zuletzt=-1, laeuft=false;
+  const karten=[-24,-12,0,12,24].map((r,i)=>{
+    const b=el('button');b.type='button';b.style.setProperty('--r',r+'deg');b.style.setProperty('--y',Math.abs(r)*.7+'px');
+    b.setAttribute('aria-label',"Draw face-down card "+(i+1));
+    const im=el('img');im.src=art==='hafez'?'/img/tarot-rueckseite.webp?v=2':'/orakel/img/rueckseite.webp';im.alt='';im.width=320;im.height=495;b.append(im);
+    b.addEventListener('click',()=>ziehen(b));f.append(b);return b});
+  function zeigen(k){
+    aus.textContent='';
+    if(art==='papagei'){const im=el('img','bild');im.src='/orakel/img/p'+String(k.nr).padStart(2,'0')+'.webp';im.alt=k.titel;im.width=320;im.height=495;aus.append(im)}
+    aus.append(el('h3',null,k.titel));
+    aus.append(el('p','unter',art==='hafez'?'Hafez':k.unter));
+    if(k.zeilen.length){const q=el('blockquote');k.zeilen.forEach(z=>q.append(el('span',null,z)));aus.append(q)}
+    aus.append(el('p','deutung',k.deutung));
+    if(art==='hafez')aus.append(el('p','quelle',"Translated by Cartae after Rosenzweig-Schwannau, 1858. Reading: Cartae."));
+    aus.hidden=false;aus.classList.remove('neu');void aus.offsetWidth;aus.classList.add('neu');
+  }
+  // Vogel fliegt herein, greift die Karte und hebt sie an. Bilder ersetzen spaeter die Platzhalter.
+  const vogel=el('div','vogel'), tier=art==='hafez'?'eule':'papagei';
+  vogel.setAttribute('aria-hidden','true');for(const i of [1,2]){const im=el('img');im.src='/orakel/img/'+tier+'-'+i+'.webp';im.alt='';vogel.append(im)}box.append(vogel);
+  const seite=art==='hafez'?-1:1;
+  function flug(b,greifen){
+    const r=box.getBoundingClientRect(), k=b.getBoundingClientRect();
+    const x=k.left+k.width/2-r.left, y=k.top-r.top+4;
+    const vx=seite<0?-r.left-80:innerWidth-r.left+80;
+    const P=(px,py,g,d)=>`translate(${px}px,${py}px) rotate(${d}deg) scale(${g})`;
+    vogel.getAnimations().forEach(a=>a.cancel());
+    vogel.classList.add('flattert');
+    vogel.animate([
+      {transform:P(vx,y-230,.55,seite*14),opacity:0},
+      {opacity:1,offset:.12},
+      {transform:P(x+seite*110,y-150,.9,-seite*10),offset:.55},
+      {transform:P(x+seite*22,y-70,1.05,seite*6),offset:.82},
+      {transform:P(x,y-34,1,0),opacity:1}
+    ],{duration:1500,easing:'cubic-bezier(.35,.1,.3,1)',fill:'forwards'}).finished.then(()=>{
+      greifen();
+      return vogel.animate([
+        {transform:P(x,y-34,1,0),opacity:1},
+        {transform:P(x,y-68,1,0),opacity:1,offset:.35},
+        {transform:P(x-seite*150,y-240,.6,-seite*16),opacity:0}
+      ],{duration:1100,delay:250,easing:'ease-in',fill:'forwards'}).finished;
+    }).then(()=>vogel.classList.remove('flattert'),()=>{});
+  }
+  function ziehen(b){
+    if(laeuft)return;laeuft=true;knopf.disabled=true;aus.hidden=true;
+    karten.forEach(x=>x.classList.remove('gezogen'));
+    let n;do{n=crypto.getRandomValues(new Uint32Array(1))[0]%D[art].length}while(n===zuletzt);zuletzt=n;
+    const fertig=()=>{zeigen(D[art][n]);knopf.disabled=false;knopf.textContent="Draw again";laeuft=false};
+    if(ruhig){b.classList.add('gezogen');fertig();return}
+    flug(b,()=>{b.classList.add('gezogen');setTimeout(fertig,900)});
+  }
+  knopf.addEventListener('click',()=>ziehen(karten[Math.floor(Math.random()*karten.length)]));
+});
+})();
+</script>
+</body></html>
