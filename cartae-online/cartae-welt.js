@@ -166,14 +166,94 @@
       +'#mitmachen summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 20px;border:1px solid #D4AE5E;border-radius:999px;font:600 1rem var(--serif,Georgia,serif)}#mitmachen summary::-webkit-details-marker{display:none}#mitmachen summary::after{content:"\\25BE"}#mitmachen details[open]>summary::after{content:"\\25B4"}'
       +'#mitmachen details[open]{flex-basis:100%}#mitmachen .box{max-width:560px;margin:12px auto 4px;font-size:.95rem}'
       +'#mitmachen p{margin:0 0 12px;line-height:1.5}#mitmachen .kn{display:inline-block;background:#D4AE5E;color:#14261c;border-radius:999px;padding:10px 20px;text-decoration:none;font:600 .98rem var(--serif,Georgia,serif)}'
-      +'#mitmachen .mm-tl{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}#mitmachen .mm-tl a,#mitmachen .mm-tl button{font:inherit;font-size:.85rem;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;padding:6px 12px;text-decoration:none;cursor:pointer}#mitmachen small{display:block;margin-top:10px;opacity:.8}';
+      +'#mitmachen .mm-tl{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}#mitmachen .mm-tl a,#mitmachen .mm-tl button{font:inherit;font-size:.85rem;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;padding:6px 12px;text-decoration:none;cursor:pointer}#mitmachen small{display:block;margin-top:10px;opacity:.8}'
+      +'#mitmachen .mm-f{display:flex;flex-direction:column;gap:12px;text-align:left;max-width:440px;margin:0 auto}#mitmachen .mm-f label{display:flex;flex-direction:column;gap:4px;font-weight:600}'
+      +'#mitmachen .mm-f input:not([type=radio]):not([type=checkbox]),#mitmachen .mm-f textarea{font:inherit;font-size:16px;font-weight:400;color:inherit;background:transparent;border:1px solid #D4AE5E;border-radius:10px;padding:10px 12px;width:100%;box-sizing:border-box}'
+      +'#mitmachen .mm-f .mm-ja{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}#mitmachen .mm-ja input{width:20px;height:20px;flex:none;accent-color:#D4AE5E}'
+      +'#mitmachen .mm-f .kn{border:0;cursor:pointer;align-self:center}#mitmachen .mm-f .kn[disabled]{opacity:.6}#mitmachen .mm-m{margin:0;text-align:center;font-weight:600}#mitmachen .mm-m:empty{display:none}#mitmachen .mm-f small{margin:0;text-align:center}#mitmachen .mm-f small a{color:inherit}'
+      +'#mitmachen .mm-hp{position:absolute!important;left:-9999px!important;width:1px!important;opacity:0}'
+      +'#mitmachen .mm-s{border:0;margin:0;padding:0;display:flex;flex-direction:row-reverse;justify-content:flex-end;flex-wrap:wrap}#mitmachen .mm-s legend{font-weight:600;padding:0;margin-bottom:2px}#mitmachen .mm-s input{position:absolute;opacity:0;width:1px;height:1px}'
+      +'#mitmachen .mm-s label{font-size:2rem;line-height:1.2;padding:0 4px;cursor:pointer;color:#8a8f86}#mitmachen .mm-s input:checked~label,#mitmachen .mm-s label:hover,#mitmachen .mm-s label:hover~label{color:#D4AE5E}#mitmachen .mm-s input:focus-visible+label{outline:2px solid #D4AE5E}#mitmachen .mm-u{position:absolute;left:-9999px}'
+      +'#mm-band{display:flex;align-items:center;gap:8px;max-width:920px;margin:0 auto 16px;position:relative;border-top:1px solid rgba(212,174,94,.55);border-bottom:1px solid rgba(212,174,94,.55)}#mm-band[hidden]{display:none}'
+      +'#mm-band .mm-fenster{flex:1;min-width:0;overflow:hidden;white-space:nowrap;cursor:pointer;padding:9px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}'
+      +'#mm-band .mm-zug{display:inline-flex;gap:56px;font-size:.92rem;will-change:transform}#mm-band .mm-zug>span{display:inline-flex;gap:10px;align-items:baseline}#mm-band b{color:#D4AE5E;font-weight:400;letter-spacing:1px}#mm-band cite{font-style:italic;opacity:.7}'
+      +'#mm-band .mm-info summary{min-height:0;border:0;padding:4px 6px;font-size:.95rem;opacity:.6}#mm-band .mm-info summary::after{content:none}#mitmachen #mm-band details[open]{flex-basis:auto}#mm-band .mm-info small{position:absolute;right:0;bottom:calc(100% + 6px);width:min(320px,90vw);padding:10px 12px;border:1px solid #D4AE5E;border-radius:12px;background:#FBF6EC;color:#1E3328;text-align:left;white-space:normal;z-index:5;margin:0}';
     document.head.appendChild(css);
     var sec=document.createElement('section');sec.id='mitmachen';
-    sec.innerHTML='<div class="mm"><details><summary>'+M.h1+'</summary><div class="box"><p>'+M.p1+'</p><a class="kn" href="'+ml(M.b1,M.t1)+'">'+M.k1+'</a>'
+    /* Formulare statt E-Mail (23.12.2026): kein Mailprogramm noetig, nichts erscheint ohne Freigabe */
+    var F5={
+     de:{name:'Name oder Spitzname',sterne:'Deine Wertung',st:'Sterne',text:'Dein Text (bis 500 Zeichen)',web:'Adresse deiner Webseite',dtext:'Kurz zu dir und deinem Deck (bis 500 Zeichen)',jaR:'Name, Sterne und Text dürfen auf cartae.online veröffentlicht werden.',jaD:'Name, Webadresse und Text dürfen auf cartae.online veröffentlicht werden.',send:'Absenden',danke:'Danke! Wir lesen deinen Eintrag, bevor er erscheint. Deine Nummer zum Löschen: ',fehl:'Das hat nicht geklappt. Bitte versuche es später noch einmal.',f:{name:'Bitte gib einen Namen an.',sterne:'Bitte wähle 1 bis 5 Sterne.',text:'Bitte schreib mindestens 10 Zeichen.',url:'Bitte prüfe die Webadresse.',ja:'Bitte setze das Häkchen.',oft:'Zu viele Einträge. Bitte versuche es in einer Stunde noch einmal.'},ohne:'Ohne E-Mail. Wir speichern keine IP-Adresse.',ds:'Datenschutz',dp:'/privacy.html',hinweis:'Rezensionen lesen wir vor der Veröffentlichung. Ob die Verfasser Cartae genutzt haben, prüfen wir nicht. Kritik veröffentlichen wir genauso, Werbung, Beleidigungen, politische Parolen und persönliche Daten nicht.',von:'von 5'},
+     en:{name:'Name or nickname',sterne:'Your rating',st:'stars',text:'Your text (up to 500 characters)',web:'Your website address',dtext:'A few words about you and your deck (up to 500 characters)',jaR:'Name, stars and text may be published on cartae.online.',jaD:'Name, web address and text may be published on cartae.online.',send:'Send',danke:'Thank you! We read your entry before it appears. Your number for deletion: ',fehl:'That did not work. Please try again later.',f:{name:'Please enter a name.',sterne:'Please choose 1 to 5 stars.',text:'Please write at least 10 characters.',url:'Please check the web address.',ja:'Please tick the box.',oft:'Too many entries. Please try again in an hour.'},ohne:'No email needed. We do not store your IP address.',ds:'Privacy',dp:'/en/privacy-policy/',hinweis:'We read reviews before publishing them. We do not check whether the authors have used Cartae. We publish criticism too, but no advertising, insults, political slogans or personal data.',von:'out of 5'},
+     es:{name:'Nombre o apodo',sterne:'Tu valoración',st:'estrellas',text:'Tu texto (hasta 500 caracteres)',web:'Dirección de tu web',dtext:'Unas palabras sobre ti y tu baraja (hasta 500 caracteres)',jaR:'El nombre, las estrellas y el texto pueden publicarse en cartae.online.',jaD:'El nombre, la dirección web y el texto pueden publicarse en cartae.online.',send:'Enviar',danke:'¡Gracias! Leemos tu texto antes de que aparezca. Tu número para borrarlo: ',fehl:'No ha funcionado. Inténtalo más tarde.',f:{name:'Escribe un nombre.',sterne:'Elige de 1 a 5 estrellas.',text:'Escribe al menos 10 caracteres.',url:'Revisa la dirección web.',ja:'Marca la casilla.',oft:'Demasiados envíos. Inténtalo dentro de una hora.'},ohne:'Sin correo. No guardamos tu dirección IP.',ds:'Privacidad',dp:'/es/politica-de-privacidad/',hinweis:'Leemos las reseñas antes de publicarlas. No comprobamos si sus autores han usado Cartae. También publicamos las críticas, pero no publicidad, insultos, consignas políticas ni datos personales.',von:'de 5'},
+     it:{name:'Nome o soprannome',sterne:'La tua valutazione',st:'stelle',text:'Il tuo testo (fino a 500 caratteri)',web:'Indirizzo del tuo sito',dtext:'Due parole su di te e sul tuo mazzo (fino a 500 caratteri)',jaR:'Nome, stelle e testo possono essere pubblicati su cartae.online.',jaD:'Nome, indirizzo web e testo possono essere pubblicati su cartae.online.',send:'Invia',danke:'Grazie! Leggiamo il tuo testo prima che appaia. Il tuo numero per cancellarlo: ',fehl:'Non ha funzionato. Riprova più tardi.',f:{name:'Inserisci un nome.',sterne:'Scegli da 1 a 5 stelle.',text:'Scrivi almeno 10 caratteri.',url:'Controlla l’indirizzo web.',ja:'Spunta la casella.',oft:'Troppi invii. Riprova tra un’ora.'},ohne:'Senza e-mail. Non salviamo il tuo indirizzo IP.',ds:'Privacy',dp:'/it/informativa-privacy/',hinweis:'Leggiamo le recensioni prima di pubblicarle. Non verifichiamo se gli autori hanno usato Cartae. Pubblichiamo anche le critiche, ma non pubblicità, insulti, slogan politici o dati personali.',von:'su 5'},
+     fr:{name:'Prénom ou pseudo',sterne:'Ta note',st:'étoiles',text:'Ton texte (500 caractères max.)',web:'Adresse de ton site',dtext:'Quelques mots sur toi et ton jeu (500 caractères max.)',jaR:'Le nom, les étoiles et le texte peuvent être publiés sur cartae.online.',jaD:'Le nom, l’adresse web et le texte peuvent être publiés sur cartae.online.',send:'Envoyer',danke:'Merci ! Nous lisons ton message avant qu’il apparaisse. Ton numéro pour le supprimer : ',fehl:'Cela n’a pas fonctionné. Réessaie plus tard.',f:{name:'Indique un nom.',sterne:'Choisis de 1 à 5 étoiles.',text:'Écris au moins 10 caractères.',url:'Vérifie l’adresse web.',ja:'Coche la case.',oft:'Trop d’envois. Réessaie dans une heure.'},ohne:'Sans e-mail. Nous n’enregistrons pas ton adresse IP.',ds:'Confidentialité',dp:'/fr/confidentialite/',hinweis:'Nous lisons les avis avant de les publier. Nous ne vérifions pas si leurs auteurs ont utilisé Cartae. Nous publions aussi les critiques, mais pas la publicité, les insultes, les slogans politiques ni les données personnelles.',von:'sur 5'}
+    }[lang];
+    function formular(art){
+      var r=art==='rezension',h='<form class="mm-f" data-art="'+art+'" novalidate><label>'+F5.name+'<input name="name" maxlength="40" autocomplete="nickname"></label>';
+      if(r){h+='<fieldset class="mm-s"><legend>'+F5.sterne+'</legend>';for(var i=5;i>0;i--)h+='<input type="radio" name="sterne" id="mm-s'+i+'" value="'+i+'"><label for="mm-s'+i+'" title="'+i+' '+F5.st+'"><span class="mm-u">'+i+' '+F5.st+'</span>★</label>';h+='</fieldset>';}
+      else h+='<label>'+F5.web+'<input name="url" maxlength="200" inputmode="url" autocomplete="url" autocapitalize="off"></label>';
+      return h+'<label>'+(r?F5.text:F5.dtext)+'<textarea name="text" rows="4" maxlength="500"></textarea></label>'
+       +'<input class="mm-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'
+       +'<label class="mm-ja"><input type="checkbox" name="ja"><span>'+(r?F5.jaR:F5.jaD)+'</span></label>'
+       +'<button type="submit" class="kn">'+F5.send+'</button><p class="mm-m" role="status" aria-live="polite"></p>'
+       +'<small>'+F5.ohne+' <a href="'+F5.dp+'#rezensionen">'+F5.ds+'</a></small></form>';
+    }
+    sec.innerHTML='<div class="mm"><details><summary>'+M.h1+'</summary><div class="box"><p>'+M.p1+'</p>'+formular('deck')
      +'<div class="mm-tl"><a target="_blank" rel="noopener noreferrer" href="https://wa.me/?text='+E(satz+' '+url)+'">WhatsApp</a><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u='+E(url)+'">Facebook</a><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text='+E(satz)+'&url='+E(url)+'">X</a><button type="button" id="mm-kopie">'+L.kopie+'</button></div></div></details>'
-     +'<details><summary>'+M.h2+'</summary><div class="box"><p>'+M.p2+'</p><a class="kn" href="'+ml(M.b2,M.t2)+'">'+M.k2+'</a><small>'+M.nur+mail+'</small></div></details></div>';
+     +'<details><summary>'+M.h2+'</summary><div class="box"><p>'+M.p2+'</p>'+formular('rezension')+'</div></details></div>';
     var m=document.querySelector('main');m.appendChild(sec);
     var k=document.getElementById('mm-kopie');k.addEventListener('click',function(){navigator.clipboard.writeText(url).then(function(){k.textContent=L.kopiert;});});
+    [].forEach.call(sec.querySelectorAll('form.mm-f'),function(f){
+      f.addEventListener('submit',function(e){
+        e.preventDefault();
+        var art=f.getAttribute('data-art'),m=f.querySelector('.mm-m'),b=f.querySelector('button[type=submit]'),el=f.elements;
+        var d={art:art,sprache:lang,name:el.name.value,text:el.text.value,ja:el.ja.checked,website:el.website.value};
+        if(art==='rezension'){var w=f.querySelector('input[name=sterne]:checked');d.sterne=w?+w.value:0;}else d.url=el.url.value;
+        var fehl=d.name.trim().length<2?'name':art==='rezension'&&!d.sterne?'sterne':art==='deck'&&!d.url.trim()?'url':d.text.trim().length<10?'text':!d.ja?'ja':'';
+        if(fehl){m.textContent=F5.f[fehl];return;}
+        b.disabled=true;m.textContent='';
+        fetch('/post/neu',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+          .then(function(r){return r.json();}).then(function(j){
+            if(j.ok){f.innerHTML='<p class="mm-m">'+F5.danke+'<b></b></p>';f.querySelector('b').textContent=j.nummer;}
+            else{b.disabled=false;m.textContent=F5.f[j.feld]||F5.fehl;}
+          }).catch(function(){b.disabled=false;m.textContent=F5.fehl;});
+      });
+    });
+    /* Laufband mit den freigegebenen Rezensionen; Texte nur als Text einsetzen */
+    var band=document.createElement('div');band.id='mm-band';band.hidden=true;
+    band.innerHTML='<div class="mm-fenster" tabindex="0"><div class="mm-zug"></div></div><details class="mm-info"><summary>ⓘ</summary><small></small></details>';
+    sec.insertBefore(band,sec.firstChild);
+    var fenster=band.firstChild,zug=fenster.firstChild,lauf=null,halt={};
+    band.querySelector('small').textContent=F5.hinweis;band.querySelector('summary').setAttribute('aria-label',F5.hinweis);
+    function stopp(warum,an){halt[warum]=an;if(!lauf)return;if(halt.maus||halt.fokus||halt.tipp||halt.weg)lauf.pause();else lauf.play();}
+    fenster.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')stopp('maus',true);});
+    fenster.addEventListener('pointerleave',function(){stopp('maus',false);});
+    fenster.addEventListener('focus',function(){stopp('fokus',fenster.matches(':focus-visible'));});
+    fenster.addEventListener('blur',function(){stopp('fokus',false);});
+    fenster.addEventListener('click',function(){stopp('tipp',!halt.tipp);});
+    function starten(){
+      if(matchMedia('(prefers-reduced-motion: reduce)').matches||!zug.animate){fenster.style.overflowX='auto';return;}
+      var w=fenster.clientWidth,z=zug.scrollWidth;if(lauf)lauf.cancel();
+      lauf=zug.animate([{transform:'translateX('+w+'px)'},{transform:'translateX(-'+z+'px)'}],{duration:(w+z)/45*1000,iterations:Infinity});
+      /* beim ersten Blick ist schon Text zu sehen */
+      lauf.currentTime=w*.85/45*1000;stopp('',false);
+    }
+    function laden(){
+      fetch('/post/rezensionen').then(function(r){return r.json();}).then(function(j){
+        if(!j.ok||!j.liste.length)return;
+        j.liste.forEach(function(x){
+          var q=document.createElement('span'),st=document.createElement('b'),p=document.createElement('span'),c=document.createElement('cite'),n=x.sterne;
+          st.textContent='★★★★★'.slice(0,n)+'☆☆☆☆☆'.slice(0,5-n);st.setAttribute('aria-label',n+' '+F5.von);
+          p.textContent='„'+x.text.replace(/\s+/g,' ')+'“';p.lang=x.sprache;c.textContent=x.name;
+          q.appendChild(st);q.appendChild(p);q.appendChild(c);zug.appendChild(q);
+        });
+        band.hidden=false;starten();
+      }).catch(function(){});
+    }
+    if(window.IntersectionObserver){var io=new IntersectionObserver(function(a){
+      var da=a[0].isIntersecting;if(da&&!io.geladen){io.geladen=1;laden();}stopp('weg',!da);},{rootMargin:'300px'});io.observe(sec);}
+    else laden();
+    addEventListener('resize',function(){if(lauf&&!band.hidden)starten();});
   })();
 
   /* Deckt das Lenormand-Skript spaet noch eine Karte auf, waehrend Tarot gewaehlt ist, wird sie zurueckgenommen */
