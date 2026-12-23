@@ -1,4 +1,4 @@
-/* Zwei App-Pillen oben links (22.12.): Tarot und Lenormand */
+/* Eine App-Pille oben links (23.12.): beide Apps stehen auf derselben Seite */
 (function () {
   var TAROT_LIVE = false; // auf true setzen, sobald Apple die Tarot-App freigegeben hat
   if (document.getElementById("cartae-app-pillen")) return;
@@ -22,7 +22,7 @@
   document.head.appendChild(st);
   var d = document.createElement("span");
   d.id = "cartae-app-pillen";
-  d.innerHTML = '<a class="t' + (TAROT_LIVE ? " live" : "") + '" href="' + p + '#tarot">Tarot<span class="w">&nbsp;App</span></a><a class="l" href="' + p + '#lenormand">Lenormand<span class="w">&nbsp;App</span></a>';
+  d.innerHTML = '<a class="l" href="' + p + '">Apps</a>';
   d.title = V[L] || V.de;
   var brand = document.querySelector("header .brand") || document.querySelector(".brand");
   if (brand && brand.parentNode) brand.parentNode.insertBefore(d, brand.nextSibling);

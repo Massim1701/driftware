@@ -131,7 +131,7 @@
     $$('.welt button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.w===w));});
     dlg.classList.remove('offen');dlg.setAttribute('aria-hidden','true');
     zu();
-    $$('.rueck',F).forEach(function(i){i.src=tarot()?'/img/tarot-rueckseite.webp':'/img/rueckseite.webp';});
+    $$('.rueck',F).forEach(function(i){i.src=tarot()?'/img/tarot-rueckseite.webp?v=2':'/img/rueckseite.webp';});
     /* Fester Fächer (EN, ES, IT, FR): Bilder je nach Welt */
     if(!klick)$$('.k img',F).forEach(function(i,n){i.src=tarot()?'/img/galerie/'+lang+'/t-'+['17','19','18'][n%3]+'-g.webp':lbilder[n];});
     if(lGold){lGold.href=tarot()?L.tarotseite:alt.g[0];(lGold.querySelector('span')||lGold).textContent=tarot()?L.entdecken:alt.g[1].trim();}
@@ -162,7 +162,7 @@
      fr:{satz:'Apprendre le Lenormand et le Tarot, imprimer les cartes gratuitement :',h1:'Tu tires les cartes ou tu crées des jeux ?',p1:'Montre-nous ton travail. Nous mettons ici sur Cartae un lien vers ton jeu et ton site, gratuitement. Et si Cartae te plaît, nous sommes heureux quand tu en parles.',k1:'Présenter ton jeu ou ton site',b1:'Mon jeu sur Cartae',t1:'Nom :\nSite :\nJeu ou offre :\nQuelques mots sur moi (2 à 3 phrases) :\n',h2:'Que penses-tu de Cartae ?',p2:'Écris-nous quelques phrases : ce qui t’aide, ce qui manque, ce qui peut être amélioré. Chaque avis sincère compte, même critique.',k2:'Écrire un avis',b2:'Mon avis sur Cartae',t2:'Mon avis :\n\n\nCe texte peut-il paraître sur cartae.online avec mon prénom ? (oui/non) :\nPrénom :\n',nur:'Nous publions seulement avec ton accord. Adresse : '}
     }[lang],satz=M.satz;
     var css=document.createElement('style');
-    css.textContent='#mitmachen{padding:22px var(--m,24px)}#mitmachen .mm{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:12px;max-width:920px;margin:0 auto;text-align:center}'
+    css.textContent='@media(max-width:860px){html body .hero-neu .hintzeile{margin-bottom:30px}}#mitmachen{padding:22px var(--m,24px)}#mitmachen .mm{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:12px;max-width:920px;margin:0 auto;text-align:center}'
       +'#mitmachen summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 20px;border:1px solid #D4AE5E;border-radius:999px;font:600 1rem var(--serif,Georgia,serif)}#mitmachen summary::-webkit-details-marker{display:none}#mitmachen summary::after{content:"\\25BE"}#mitmachen details[open]>summary::after{content:"\\25B4"}'
       +'#mitmachen details[open]{flex-basis:100%}#mitmachen .box{max-width:560px;margin:12px auto 4px;font-size:.95rem}'
       +'#mitmachen p{margin:0 0 12px;line-height:1.5}#mitmachen .kn{display:inline-block;background:#D4AE5E;color:#14261c;border-radius:999px;padding:10px 20px;text-decoration:none;font:600 .98rem var(--serif,Georgia,serif)}'

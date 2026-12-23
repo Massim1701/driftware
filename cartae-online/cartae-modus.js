@@ -101,6 +101,11 @@ function schalter(){const top=document.querySelector(".top");const host=document
  @media(prefers-reduced-motion:reduce){.k{transition:none}}</style>
  <button type="button" role="switch" aria-checked="${an}" aria-label="Dunkelmodus" title="Hell / Dunkel"><span class="i s">${sonne}</span><span class="i m">${mond}</span><span class="k">${an?mond:sonne}</span></button>`;
  r.querySelector("button").onclick=ev=>{const b=ev.currentTarget.getBoundingClientRect();wechsel(an?"hell":ton(),b.left+b.width/2,b.top+b.height/2)};
+ /* Am Handy steht der Hell/Dunkel-Schalter in der Kopfzeile, nicht im Menue (23.12.) */
+ const menu=top&&top.querySelector(".menu");
+ if(menu){const kurz=document.createElement("span");kurz.id="dm-kurz";const kr=kurz.attachShadow({mode:"open"});
+  kr.innerHTML=r.innerHTML;kr.querySelector("button").onclick=r.querySelector("button").onclick;menu.parentNode.insertBefore(kurz,menu);
+  host.dataset.kurz=1;r.querySelector("style").textContent+="@media(max-width:860px){:host([data-kurz]) button[role=switch]{display:none}}"}
  const nav=top&&top.querySelector(":scope > nav"), mq=matchMedia("(max-width:860px)");
  const platz=()=>{if(!nav){if(top)top.append(host);else{host.style.cssText+=';position:fixed;top:10px;right:10px;z-index:60';document.body.append(host)}return}mq.matches?nav.prepend(host):nav.append(host);sprache(host,mq.matches)};platz();mq.addEventListener("change",platz,{signal:horcher.signal})}
 function toene(){const host=document.getElementById("dm-schalter"),r=host.shadowRoot, L=(document.documentElement.lang||"de").slice(0,2);
@@ -143,7 +148,7 @@ function sprache(host){const r=host.shadowRoot;if(r.querySelector(".sp"))return;
  document.addEventListener("click",e=>{if(e.target!==host)auf(false)},{signal:horcher.signal});
  document.addEventListener("keydown",e=>{if(e.key==="Escape")auf(false)},{signal:horcher.signal})}
 
-const enger=()=>{const s=document.createElement("style");s.textContent="html body header.top.top nav#hnav a[hreflang][hreflang]{display:none!important}@media(min-width:861px) and (max-width:1300px){html body .top nav a:not([hreflang]){margin-left:4px;padding:0 8px;font-size:.8rem}html body .top .brand{font-size:1.15rem}}@media print{#dm-schalter{display:none!important}}@media(max-width:480px){html body header.top.top{padding-left:12px;padding-right:12px}html body .top .brand{font-size:1rem;min-width:0;gap:6px}html body .top .cartae-app-pillen{margin-left:4px;gap:4px}html body .top .cartae-app-pillen a{padding-left:8px;padding-right:8px;margin-left:0}html body .top .menu{flex:none;margin-left:auto}}@media(max-width:374px){html body .top .brand svg{display:none}html body .top .brand{font-size:.92rem}}@media(max-width:340px){html body header.top.top{padding-left:8px;padding-right:8px}html body .top .brand{font-size:.8rem}html body .top .cartae-app-pillen a{font-size:.68rem;padding-left:6px;padding-right:6px}html body .top .menu{width:34px;min-width:34px;padding-left:4px;padding-right:4px}}";document.head.append(s)};
+const enger=()=>{const s=document.createElement("style");s.textContent="html body header.top.top nav#hnav a[hreflang][hreflang]{display:none!important}@media(min-width:861px) and (max-width:1300px){html body .top nav a:not([hreflang]){margin-left:4px;padding:0 8px;font-size:.8rem}html body .top .brand{font-size:1.15rem}}@media print{#dm-schalter,#dm-kurz{display:none!important}}#dm-kurz{display:none}@media(max-width:860px){#dm-kurz{display:inline-flex;flex:none;align-items:center;margin-left:auto;position:relative;z-index:30}html body header.top.top .menu{margin-left:8px}}@media(max-width:480px){html body header.top.top{padding-left:12px;padding-right:12px}html body .top .brand{font-size:1rem;min-width:0;gap:6px}html body .top .cartae-app-pillen{margin-left:4px;gap:4px}html body .top .cartae-app-pillen a{padding-left:8px;padding-right:8px;margin-left:0}html body .top .menu{flex:none;margin-left:auto}}@media(max-width:374px){html body .top .brand svg{display:none}html body .top .brand{font-size:.92rem}}@media(max-width:340px){html body header.top.top{padding-left:8px;padding-right:8px}html body .top .brand{font-size:.8rem}html body .top .cartae-app-pillen a{font-size:.68rem;padding-left:6px;padding-right:6px}html body .top .menu{width:34px;min-width:34px;padding-left:4px;padding-right:4px}}";document.head.append(s)};
 function kopfzeile(){enger();schalter();toene()}
 let w1,w2;
 /* Auch Teile ausserhalb des Bildschirms sofort neu berechnen, sonst haengen dort Knoepfe in der alten Farbe */
@@ -156,6 +161,7 @@ function umfaerben(k){
  key=k;th=T[k];if(th)merke("cartae-ton",k);
  horcher.abort();horcher=new AbortController();
  const alt=document.getElementById("dm-schalter");if(alt)alt.remove();
+ const kurz=document.getElementById("dm-kurz");if(kurz)kurz.remove();
  if(th){faerbe();lesbar()}schalter();toene();
  neuberechnen();
  /* CSS-Uebergaenge erst wieder zulassen, wenn der Farbwechsel fertig ist, sonst bleiben Knoepfe in der alten Farbe haengen */
