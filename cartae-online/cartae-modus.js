@@ -12,7 +12,7 @@ const T={wald:{n:"Waldnacht",bg:"#121A15",s:"#1B261F",s2:"#223027",deep:"#0C120E
 const lies=k=>{try{return localStorage.getItem(k)}catch(e){return null}}, merke=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const GOLD="#D4AE5E", RX=/#[0-9a-fA-F]{3,8}\b|rgba?\([^)]*\)|\bwhite\b|\bblack\b/g;
 const gueltig=k=>k==="hell"||!!T[k];
-const key=gueltig(lies("cartae-modus"))?lies("cartae-modus"):(matchMedia("(prefers-color-scheme: dark)").matches?"wald":"hell"), th=T[key];
+let key=gueltig(lies("cartae-modus"))?lies("cartae-modus"):(matchMedia("(prefers-color-scheme: dark)").matches?"wald":"hell"), th=T[key];
 if(th)merke("cartae-ton",key);
 const ton=()=>T[lies("cartae-ton")]?lies("cartae-ton"):"wald";
 function parse(c){let m;if(c[0]==="#"){let h=c.slice(1);if(h.length<5)h=[...h].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(h.substr(i,2),16)).concat(h.length>6?parseInt(h.substr(6,2),16)/255:1)}
@@ -99,9 +99,9 @@ function schalter(){const top=document.querySelector(".top");const host=document
  .k{position:absolute;top:2.5px;left:2.5px;width:24px;height:24px;border-radius:50%;background:${an?"#D4AE5E":"#fff"};color:${an?"#14211a":"#B8892A"};display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px #0005;transform:translateX(${an?28:0}px);transition:transform .25s}
  @media(prefers-reduced-motion:reduce){.k{transition:none}}</style>
  <button type="button" role="switch" aria-checked="${an}" aria-label="Dunkelmodus" title="Hell / Dunkel"><span class="i s">${sonne}</span><span class="i m">${mond}</span><span class="k">${an?mond:sonne}</span></button>`;
- r.querySelector("button").onclick=()=>{const n=an?"hell":ton();localStorage.setItem("cartae-modus",n);r.querySelector(".k").style.transform=`translateX(${an?0:28}px)`;setTimeout(()=>location.reload(),260)};
+ r.querySelector("button").onclick=()=>{wechsel(an?"hell":ton())};
  const nav=top&&top.querySelector(":scope > nav"), mq=matchMedia("(max-width:860px)");
- const platz=()=>{if(!nav){if(top)top.append(host);else{host.style.cssText+=';position:fixed;top:10px;right:10px;z-index:60';document.body.append(host)}return}mq.matches?nav.prepend(host):nav.append(host);sprache(host,mq.matches)};platz();mq.addEventListener("change",platz)}
+ const platz=()=>{if(!nav){if(top)top.append(host);else{host.style.cssText+=';position:fixed;top:10px;right:10px;z-index:60';document.body.append(host)}return}mq.matches?nav.prepend(host):nav.append(host);sprache(host,mq.matches)};platz();mq.addEventListener("change",platz,{signal:horcher.signal})}
 function toene(){const host=document.getElementById("dm-schalter"),r=host.shadowRoot, L=(document.documentElement.lang||"de").slice(0,2);
  const N={de:["Hell","Waldnacht","Anthrazit","Nachtblau","Farbton"],en:["Light","Forest night","Anthracite","Night blue","Colour theme"],es:["Claro","Noche de bosque","Antracita","Azul noche","Tono"],it:["Chiaro","Notte nel bosco","Antracite","Blu notte","Tono"],fr:["Clair","Nuit en forêt","Anthracite","Bleu nuit","Teinte"]}[L]||["Hell","Waldnacht","Anthrazit","Nachtblau","Farbton"];
  const F=[["hell","#FBF6EC"],["wald","#121A15"],["anthrazit","#161616"],["blau","#0F1424"]];
@@ -118,10 +118,10 @@ function toene(){const host=document.getElementById("dm-schalter"),r=host.shadow
  r.querySelector("button[role=switch]").after(w);const b=w.querySelector(".tb"),l=w.querySelector(".tl");
  const auf=v=>{l.hidden=!v;b.setAttribute("aria-expanded",v)};
  b.onclick=e=>{e.stopPropagation();auf(l.hidden)};
- l.querySelectorAll("button").forEach(x=>x.onclick=()=>{localStorage.setItem("cartae-modus",x.dataset.k);location.reload()});
+ l.querySelectorAll("button").forEach(x=>x.onclick=()=>{auf(false);wechsel(x.dataset.k)});
  r.addEventListener("click",e=>{if(!e.composedPath().includes(w))auf(false);else e.stopPropagation()});
- document.addEventListener("click",e=>{if(e.target!==host)auf(false)});
- document.addEventListener("keydown",e=>{if(e.key==="Escape")auf(false)})}
+ document.addEventListener("click",e=>{if(e.target!==host)auf(false)},{signal:horcher.signal});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape")auf(false)},{signal:horcher.signal})}
 function sprache(host){const r=host.shadowRoot;if(r.querySelector(".sp"))return;
  const links=[...document.querySelectorAll(".top nav a[hreflang]")], ich=(document.documentElement.lang||"de").slice(0,2);
  const N={de:["🇩🇪","Deutsch","/"],en:["🇬🇧","English","/en/"],es:["🇪🇸","Español","/es/"],it:["🇮🇹","Italiano","/it/"],fr:["🇫🇷","Français","/fr/"]};
@@ -139,21 +139,52 @@ function sprache(host){const r=host.shadowRoot;if(r.querySelector(".sp"))return;
  r.append(w);const b=w.querySelector(".b"),l=w.querySelector(".l");
  const auf=v=>{l.hidden=!v;b.setAttribute("aria-expanded",v)};
  b.onclick=e=>{e.stopPropagation();auf(l.hidden)};
- document.addEventListener("click",e=>{if(e.target!==host)auf(false)});
- document.addEventListener("keydown",e=>{if(e.key==="Escape")auf(false)})}
+ document.addEventListener("click",e=>{if(e.target!==host)auf(false)},{signal:horcher.signal});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape")auf(false)},{signal:horcher.signal})}
 
 const enger=()=>{const s=document.createElement("style");s.textContent="html body header.top.top nav#hnav a[hreflang][hreflang]{display:none!important}@media(min-width:861px) and (max-width:1300px){html body .top nav a:not([hreflang]){margin-left:4px;padding:0 8px;font-size:.8rem}html body .top .brand{font-size:1.15rem}}@media print{#dm-schalter{display:none!important}}@media(max-width:480px){html body header.top.top{padding-left:12px;padding-right:12px}html body .top .brand{font-size:1rem;min-width:0;gap:6px}html body .top .cartae-app-pillen{margin-left:4px;gap:4px}html body .top .cartae-app-pillen a{padding-left:8px;padding-right:8px;margin-left:0}html body .top .menu{flex:none;margin-left:auto}}@media(max-width:374px){html body .top .brand svg{display:none}html body .top .brand{font-size:.92rem}}@media(max-width:340px){html body header.top.top{padding-left:8px;padding-right:8px}html body .top .brand{font-size:.8rem}html body .top .cartae-app-pillen a{font-size:.68rem;padding-left:6px;padding-right:6px}html body .top .menu{width:34px;min-width:34px;padding-left:4px;padding-right:4px}}";document.head.append(s)};
 function kopfzeile(){enger();schalter();toene()}
 let w1,w2;
+/* Auch Teile ausserhalb des Bildschirms sofort neu berechnen, sonst haengen dort Knoepfe in der alten Farbe */
+function neuberechnen(){document.querySelectorAll("body *").forEach(e=>{void getComputedStyle(e).backgroundColor})}
+/* Farbwechsel ohne Neuladen: zwischen Hell und Dunkel zieht die neue Farbe wie Nebel von oben herab */
+function umfaerben(k){
+ const ruhe=document.createElement("style");ruhe.textContent="*,*::before,*::after{transition:none!important}";document.head.append(ruhe);
+ for(let i=merker.length-1;i>=0;i--){const[e,p,v,pr]=merker[i];v?e.style.setProperty(p,v,pr):e.style.removeProperty(p)}
+ merker=[];document.querySelectorAll("[data-cd]").forEach(e=>delete e.dataset.cd);blatt.remove();blatt.textContent="";
+ key=k;th=T[k];if(th)merke("cartae-ton",k);
+ horcher.abort();horcher=new AbortController();
+ const alt=document.getElementById("dm-schalter");if(alt)alt.remove();
+ if(th){faerbe();lesbar()}schalter();toene();
+ neuberechnen();
+ /* CSS-Uebergaenge erst wieder zulassen, wenn der Farbwechsel fertig ist, sonst bleiben Knoepfe in der alten Farbe haengen */
+ return ()=>setTimeout(()=>{neuberechnen();ruhe.remove();neuberechnen();
+  document.getAnimations().forEach(a=>{if(window.CSSTransition&&a instanceof CSSTransition)a.finish()})},60)}
+let horcher=new AbortController(), laufend=null;
+function wechsel(k){
+ if(k===key)return;merke("cartae-modus",k);
+ if(!document.startViewTransition||matchMedia("(prefers-reduced-motion: reduce)").matches){umfaerben(k)();return}
+ const warDunkel=!!th, wz=document.documentElement;
+ /* nur zwischen Hell und Dunkel inszenieren; zwischen zwei Dunkeltoenen kurz ueberblenden */
+ const art=warDunkel===(k!=="hell")?"ton":"nebel";
+ wz.dataset.wipe=art;
+ let frei=()=>{};const v=document.startViewTransition(()=>{frei=umfaerben(k)});laufend=v;
+ const ende=new AbortController(), weg=()=>v.skipTransition();
+ ["pointerdown","keydown","wheel","touchstart"].forEach(n=>addEventListener(n,weg,{capture:true,passive:true,signal:ende.signal}));
+ const laeuft=[];
+ v.finished.finally(()=>{frei();ende.abort();laeuft.forEach(a=>a.cancel());if(laufend===v){laufend=null;delete wz.dataset.wipe}});
+ v.ready.then(()=>{laeuft.push(wz.animate(art==="ton"?[{opacity:0},{opacity:1}]:[{maskPosition:"0 100%"},{maskPosition:"0 0"}],
+  {duration:art==="ton"?900:4500,easing:"cubic-bezier(.45,0,.55,1)",fill:"both",pseudoElement:"::view-transition-new(root)"}))}).catch(()=>{})}
 function start(){
- if(th){faerbe();
+ const vt=document.createElement("style");vt.textContent="::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}html[data-wipe=nebel]::view-transition-new(root){-webkit-mask-image:linear-gradient(#000 40%,transparent 60%);mask-image:linear-gradient(#000 40%,transparent 60%);mask-size:100% 250%;mask-repeat:no-repeat;mask-position:0 100%}";document.head.append(vt);
+ if(th)faerbe();
   const neue=ms=>ms.flatMap(m=>m.target===blatt?[]:[...m.addedNodes]).filter(n=>n.nodeType===1&&n!==blatt);
-  new MutationObserver(ms=>{const n=neue(ms);if(!n.length)return;
+  new MutationObserver(ms=>{const n=neue(ms);if(!n.length||!th)return;
    if(n.some(e=>e.matches("style,link[rel=stylesheet]")||e.querySelector("style"))){clearTimeout(w1);w1=setTimeout(faerbe,60)}
    clearTimeout(w2);w2=setTimeout(()=>{faerbe();lesbar()},400)}).observe(document.documentElement,{childList:true,subtree:true});
-  document.addEventListener("click",()=>setTimeout(lesbar,500));
+  document.addEventListener("click",()=>setTimeout(()=>th&&lesbar(),500));
   addEventListener("beforeprint",()=>{for(let i=merker.length-1;i>=0;i--){const[e,p,v,pr]=merker[i];v?e.style.setProperty(p,v,pr):e.style.removeProperty(p)}});
-  addEventListener("afterprint",()=>merker.forEach(([e,p,,,v])=>e.style.setProperty(p,v,"important")));}
+  addEventListener("afterprint",()=>merker.forEach(([e,p,,,v])=>e.style.setProperty(p,v,"important")));
  document.addEventListener("DOMContentLoaded",()=>{kopfzeile();if(th)faerbe()});
  addEventListener("load",()=>{if(th){faerbe();setTimeout(lesbar,600)}});
 }
