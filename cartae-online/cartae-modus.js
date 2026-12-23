@@ -13,6 +13,7 @@ const lies=k=>{try{return localStorage.getItem(k)}catch(e){return null}}, merke=
 const GOLD="#D4AE5E", RX=/#[0-9a-fA-F]{3,8}\b|rgba?\([^)]*\)|\bwhite\b|\bblack\b/g;
 const gueltig=k=>k==="hell"||!!T[k];
 let key=gueltig(lies("cartae-modus"))?lies("cartae-modus"):(matchMedia("(prefers-color-scheme: dark)").matches?"wald":"hell"), th=T[key];
+let letzter={x:innerWidth-80,y:80};
 if(th)merke("cartae-ton",key);
 const ton=()=>T[lies("cartae-ton")]?lies("cartae-ton"):"wald";
 function parse(c){let m;if(c[0]==="#"){let h=c.slice(1);if(h.length<5)h=[...h].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(h.substr(i,2),16)).concat(h.length>6?parseInt(h.substr(6,2),16)/255:1)}
@@ -99,7 +100,7 @@ function schalter(){const top=document.querySelector(".top");const host=document
  .k{position:absolute;top:2.5px;left:2.5px;width:24px;height:24px;border-radius:50%;background:${an?"#D4AE5E":"#fff"};color:${an?"#14211a":"#B8892A"};display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px #0005;transform:translateX(${an?28:0}px);transition:transform .25s}
  @media(prefers-reduced-motion:reduce){.k{transition:none}}</style>
  <button type="button" role="switch" aria-checked="${an}" aria-label="Dunkelmodus" title="Hell / Dunkel"><span class="i s">${sonne}</span><span class="i m">${mond}</span><span class="k">${an?mond:sonne}</span></button>`;
- r.querySelector("button").onclick=()=>{wechsel(an?"hell":ton())};
+ r.querySelector("button").onclick=ev=>{const b=ev.currentTarget.getBoundingClientRect();wechsel(an?"hell":ton(),b.left+b.width/2,b.top+b.height/2)};
  const nav=top&&top.querySelector(":scope > nav"), mq=matchMedia("(max-width:860px)");
  const platz=()=>{if(!nav){if(top)top.append(host);else{host.style.cssText+=';position:fixed;top:10px;right:10px;z-index:60';document.body.append(host)}return}mq.matches?nav.prepend(host):nav.append(host);sprache(host,mq.matches)};platz();mq.addEventListener("change",platz,{signal:horcher.signal})}
 function toene(){const host=document.getElementById("dm-schalter"),r=host.shadowRoot, L=(document.documentElement.lang||"de").slice(0,2);
@@ -118,7 +119,7 @@ function toene(){const host=document.getElementById("dm-schalter"),r=host.shadow
  r.querySelector("button[role=switch]").after(w);const b=w.querySelector(".tb"),l=w.querySelector(".tl");
  const auf=v=>{l.hidden=!v;b.setAttribute("aria-expanded",v)};
  b.onclick=e=>{e.stopPropagation();auf(l.hidden)};
- l.querySelectorAll("button").forEach(x=>x.onclick=()=>{auf(false);wechsel(x.dataset.k)});
+ l.querySelectorAll("button").forEach(x=>x.onclick=()=>{const q=b.getBoundingClientRect();auf(false);wechsel(x.dataset.k,q.left+q.width/2,q.top+q.height/2)});
  r.addEventListener("click",e=>{if(!e.composedPath().includes(w))auf(false);else e.stopPropagation()});
  document.addEventListener("click",e=>{if(e.target!==host)auf(false)},{signal:horcher.signal});
  document.addEventListener("keydown",e=>{if(e.key==="Escape")auf(false)},{signal:horcher.signal})}
@@ -147,7 +148,7 @@ function kopfzeile(){enger();schalter();toene()}
 let w1,w2;
 /* Auch Teile ausserhalb des Bildschirms sofort neu berechnen, sonst haengen dort Knoepfe in der alten Farbe */
 function neuberechnen(){document.querySelectorAll("body *").forEach(e=>{void getComputedStyle(e).backgroundColor})}
-/* Farbwechsel ohne Neuladen: zwischen Hell und Dunkel zieht die neue Farbe wie Nebel von oben herab */
+/* Farbwechsel ohne Neuladen: hell->dunkel zieht Nebel von oben herab, dunkel->hell brechen Sonnenstrahlen herein */
 function umfaerben(k){
  const ruhe=document.createElement("style");ruhe.textContent="*,*::before,*::after{transition:none!important}";document.head.append(ruhe);
  for(let i=merker.length-1;i>=0;i--){const[e,p,v,pr]=merker[i];v?e.style.setProperty(p,v,pr):e.style.removeProperty(p)}
@@ -161,22 +162,30 @@ function umfaerben(k){
  return ()=>setTimeout(()=>{neuberechnen();ruhe.remove();neuberechnen();
   document.getAnimations().forEach(a=>{if(window.CSSTransition&&a instanceof CSSTransition)a.finish()})},60)}
 let horcher=new AbortController(), laufend=null;
-function wechsel(k){
+function wechsel(k,x,y){
  if(k===key)return;merke("cartae-modus",k);
  if(!document.startViewTransition||matchMedia("(prefers-reduced-motion: reduce)").matches){umfaerben(k)();return}
  const warDunkel=!!th, wz=document.documentElement;
  /* nur zwischen Hell und Dunkel inszenieren; zwischen zwei Dunkeltoenen kurz ueberblenden */
- const art=warDunkel===(k!=="hell")?"ton":"nebel";
- wz.dataset.wipe=art;
+ const art=warDunkel===(k!=="hell")?"ton":(warDunkel?"sonne":"nebel");
+ wz.dataset.wipe=art;wz.style.setProperty("--sx",x+"px");wz.style.setProperty("--sy",y+"px");
  let frei=()=>{};const v=document.startViewTransition(()=>{frei=umfaerben(k)});laufend=v;
  const ende=new AbortController(), weg=()=>v.skipTransition();
  ["pointerdown","keydown","wheel","touchstart"].forEach(n=>addEventListener(n,weg,{capture:true,passive:true,signal:ende.signal}));
  const laeuft=[];
  v.finished.finally(()=>{frei();ende.abort();laeuft.forEach(a=>a.cancel());if(laufend===v){laufend=null;delete wz.dataset.wipe}});
- v.ready.then(()=>{laeuft.push(wz.animate(art==="ton"?[{opacity:0},{opacity:1}]:[{maskPosition:"0 100%"},{maskPosition:"0 0"}],
-  {duration:art==="ton"?900:4500,easing:"cubic-bezier(.45,0,.55,1)",fill:"both",pseudoElement:"::view-transition-new(root)"}))}).catch(()=>{})}
+ v.ready.then(()=>{const neu="::view-transition-new(root)", alt="::view-transition-old(root)";
+  const r0=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+  const lauf=(f,p,o)=>laeuft.push(wz.animate(f,Object.assign({duration:art==="ton"?900:4500,fill:"both",pseudoElement:p},o)));
+  if(art==="ton"){lauf([{opacity:0},{opacity:1}],neu,{})}
+  else if(art==="sonne"){
+   lauf([{"--w":"0.5deg","--o":0,"--d":"0px",offset:0},{"--w":"3deg","--o":.8,"--d":r0*.25+"px",offset:.3},{"--w":"8deg","--o":.95,"--d":r0*.9+"px",offset:.65},{"--w":"16deg","--o":1,"--d":r0*2.3+"px",offset:1}],neu,{easing:"cubic-bezier(.4,0,.6,1)"});
+   lauf([{filter:"sepia(.55) saturate(1.5) brightness(1.18)",offset:0},{filter:"sepia(.35) saturate(1.3) brightness(1.1)",offset:.6},{filter:"sepia(0) saturate(1) brightness(1)",offset:1}],neu,{});
+  }else{
+   lauf([{maskPosition:"0 100%"},{maskPosition:"0 0"}],neu,{easing:"cubic-bezier(.45,0,.55,1)"});
+  }}).catch(()=>{})}
 function start(){
- const vt=document.createElement("style");vt.textContent="::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}html[data-wipe=nebel]::view-transition-new(root){-webkit-mask-image:linear-gradient(#000 40%,transparent 60%);mask-image:linear-gradient(#000 40%,transparent 60%);mask-size:100% 250%;mask-repeat:no-repeat;mask-position:0 100%}";document.head.append(vt);
+ const vt=document.createElement("style");vt.textContent="::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}@property --w{syntax:'<angle>';inherits:false;initial-value:0deg}@property --o{syntax:'<number>';inherits:false;initial-value:0}@property --d{syntax:'<length>';inherits:false;initial-value:0px}html[data-wipe=sonne]::view-transition-new(root){mask-image:radial-gradient(circle at var(--sx) var(--sy),#000 calc(var(--d) * .5),transparent var(--d)),repeating-conic-gradient(from 7deg at var(--sx) var(--sy),rgba(0,0,0,var(--o)) 0deg,rgba(0,0,0,var(--o)) var(--w),transparent calc(var(--w) + 2deg),transparent 13deg,rgba(0,0,0,var(--o)) 15deg)}html[data-wipe=nebel]::view-transition-new(root){-webkit-mask-image:linear-gradient(#000 40%,transparent 60%);mask-image:linear-gradient(#000 40%,transparent 60%);mask-size:100% 250%;mask-repeat:no-repeat;mask-position:0 100%}";document.head.append(vt);
  if(th)faerbe();
   const neue=ms=>ms.flatMap(m=>m.target===blatt?[]:[...m.addedNodes]).filter(n=>n.nodeType===1&&n!==blatt);
   new MutationObserver(ms=>{const n=neue(ms);if(!n.length||!th)return;
