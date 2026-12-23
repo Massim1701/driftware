@@ -157,5 +157,7 @@ function start(){
  document.addEventListener("DOMContentLoaded",()=>{kopfzeile();if(th)faerbe()});
  addEventListener("load",()=>{if(th){faerbe();setTimeout(lesbar,600)}});
 }
+/* Zurueck-Taste: Safari holt die alte Ansicht aus dem Speicher, die Wahl kann sich inzwischen geaendert haben */
+addEventListener("pageshow",ev=>{const w=lies("cartae-modus");if(ev.persisted&&gueltig(w)&&w!==key)location.reload()});
 start();
 })();
