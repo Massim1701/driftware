@@ -1,0 +1,578 @@
+[
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-001",
+  "deck": "lenormand",
+  "card_number": 1,
+  "language": "de",
+  "name": "Der Reiter",
+  "keywords": [
+   "Nachricht",
+   "Besuch",
+   "Tempo"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-reiter/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-002",
+  "deck": "lenormand",
+  "card_number": 2,
+  "language": "de",
+  "name": "Der Klee",
+  "keywords": [
+   "Glück",
+   "Chance",
+   "kurze Dauer"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-klee/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-003",
+  "deck": "lenormand",
+  "card_number": 3,
+  "language": "de",
+  "name": "Das Schiff",
+  "keywords": [
+   "Reise",
+   "Ferne",
+   "Handel"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/das-schiff/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-004",
+  "deck": "lenormand",
+  "card_number": 4,
+  "language": "de",
+  "name": "Das Haus",
+  "keywords": [
+   "Zuhause",
+   "Familie",
+   "Sicherheit"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/das-haus/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-005",
+  "deck": "lenormand",
+  "card_number": 5,
+  "language": "de",
+  "name": "Der Baum",
+  "keywords": [
+   "Gesundheit",
+   "Wachstum",
+   "Geduld"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-baum/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-006",
+  "deck": "lenormand",
+  "card_number": 6,
+  "language": "de",
+  "name": "Die Wolken",
+  "keywords": [
+   "Unklarheit",
+   "Zweifel",
+   "Trübung"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-wolken/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-007",
+  "deck": "lenormand",
+  "card_number": 7,
+  "language": "de",
+  "name": "Die Schlange",
+  "keywords": [
+   "Umweg",
+   "Komplikation",
+   "Klugheit"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-schlange/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-008",
+  "deck": "lenormand",
+  "card_number": 8,
+  "language": "de",
+  "name": "Der Sarg",
+  "keywords": [
+   "Ende",
+   "Abschied",
+   "Pause"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-sarg/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-009",
+  "deck": "lenormand",
+  "card_number": 9,
+  "language": "de",
+  "name": "Die Blumen",
+  "keywords": [
+   "Freude",
+   "Geschenk",
+   "Schönheit"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-blumen/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-010",
+  "deck": "lenormand",
+  "card_number": 10,
+  "language": "de",
+  "name": "Die Sense",
+  "keywords": [
+   "Schnitt",
+   "Plötzlichkeit",
+   "Ernte"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-sense/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-011",
+  "deck": "lenormand",
+  "card_number": 11,
+  "language": "de",
+  "name": "Die Rute",
+  "keywords": [
+   "Streit",
+   "Wiederholung",
+   "Aussprache"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-rute/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-012",
+  "deck": "lenormand",
+  "card_number": 12,
+  "language": "de",
+  "name": "Die Vögel",
+  "keywords": [
+   "Gespräch",
+   "Unruhe",
+   "Austausch"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-voegel/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-013",
+  "deck": "lenormand",
+  "card_number": 13,
+  "language": "de",
+  "name": "Das Kind",
+  "keywords": [
+   "Neubeginn",
+   "Unschuld",
+   "Vertrauen"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/das-kind/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-014",
+  "deck": "lenormand",
+  "card_number": 14,
+  "language": "de",
+  "name": "Der Fuchs",
+  "keywords": [
+   "List",
+   "Vorsicht",
+   "Arbeit"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-fuchs/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-015",
+  "deck": "lenormand",
+  "card_number": 15,
+  "language": "de",
+  "name": "Der Bär",
+  "keywords": [
+   "Stärke",
+   "Autorität",
+   "Fülle"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-baer/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-016",
+  "deck": "lenormand",
+  "card_number": 16,
+  "language": "de",
+  "name": "Die Sterne",
+  "keywords": [
+   "Orientierung",
+   "Hoffnung",
+   "Klarheit"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-sterne/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-017",
+  "deck": "lenormand",
+  "card_number": 17,
+  "language": "de",
+  "name": "Der Storch",
+  "keywords": [
+   "Veränderung",
+   "Wechsel",
+   "Neues"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-storch/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-018",
+  "deck": "lenormand",
+  "card_number": 18,
+  "language": "de",
+  "name": "Der Hund",
+  "keywords": [
+   "Treue",
+   "Freund",
+   "Vertrauen"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-hund/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-019",
+  "deck": "lenormand",
+  "card_number": 19,
+  "language": "de",
+  "name": "Der Turm",
+  "keywords": [
+   "Distanz",
+   "Amt",
+   "Alleinsein"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-turm/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-020",
+  "deck": "lenormand",
+  "card_number": 20,
+  "language": "de",
+  "name": "Der Garten",
+  "keywords": [
+   "Öffentlichkeit",
+   "Treffen",
+   "Natur"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-garten/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-021",
+  "deck": "lenormand",
+  "card_number": 21,
+  "language": "de",
+  "name": "Der Berg",
+  "keywords": [
+   "Hindernis",
+   "Blockade",
+   "Geduld"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-berg/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-022",
+  "deck": "lenormand",
+  "card_number": 22,
+  "language": "de",
+  "name": "Die Wege",
+  "keywords": [
+   "Entscheidung",
+   "Wahl",
+   "Weggabelung"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-wege/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-023",
+  "deck": "lenormand",
+  "card_number": 23,
+  "language": "de",
+  "name": "Die Mäuse",
+  "keywords": [
+   "Verlust",
+   "Schwund",
+   "Stress"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-maeuse/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-024",
+  "deck": "lenormand",
+  "card_number": 24,
+  "language": "de",
+  "name": "Das Herz",
+  "keywords": [
+   "Liebe",
+   "Gefühl",
+   "Mitgefühl"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/das-herz/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-025",
+  "deck": "lenormand",
+  "card_number": 25,
+  "language": "de",
+  "name": "Der Ring",
+  "keywords": [
+   "Bindung",
+   "Vertrag",
+   "Verpflichtung"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-ring/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-026",
+  "deck": "lenormand",
+  "card_number": 26,
+  "language": "de",
+  "name": "Das Buch",
+  "keywords": [
+   "Wissen",
+   "Geheimnis",
+   "Lernen"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/das-buch/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-027",
+  "deck": "lenormand",
+  "card_number": 27,
+  "language": "de",
+  "name": "Der Brief",
+  "keywords": [
+   "Nachricht",
+   "Dokument",
+   "Schreiben"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-brief/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-028",
+  "deck": "lenormand",
+  "card_number": 28,
+  "language": "de",
+  "name": "Der Mann",
+  "keywords": [
+   "Person",
+   "Fragender",
+   "männlich"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-mann/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-029",
+  "deck": "lenormand",
+  "card_number": 29,
+  "language": "de",
+  "name": "Die Frau",
+  "keywords": [
+   "Person",
+   "Fragende",
+   "weiblich"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-frau/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-030",
+  "deck": "lenormand",
+  "card_number": 30,
+  "language": "de",
+  "name": "Die Lilie",
+  "keywords": [
+   "Ruhe",
+   "Reife",
+   "Harmonie"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-lilie/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-031",
+  "deck": "lenormand",
+  "card_number": 31,
+  "language": "de",
+  "name": "Die Sonne",
+  "keywords": [
+   "Erfolg",
+   "Energie",
+   "Lebensfreude"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-sonne/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-032",
+  "deck": "lenormand",
+  "card_number": 32,
+  "language": "de",
+  "name": "Der Mond",
+  "keywords": [
+   "Anerkennung",
+   "Gefühl",
+   "Kreativität"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-mond/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-033",
+  "deck": "lenormand",
+  "card_number": 33,
+  "language": "de",
+  "name": "Der Schlüssel",
+  "keywords": [
+   "Lösung",
+   "Zugang",
+   "Gewissheit"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-schluessel/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-034",
+  "deck": "lenormand",
+  "card_number": 34,
+  "language": "de",
+  "name": "Die Fische",
+  "keywords": [
+   "Geld",
+   "Fülle",
+   "Fluss"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/die-fische/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-035",
+  "deck": "lenormand",
+  "card_number": 35,
+  "language": "de",
+  "name": "Der Anker",
+  "keywords": [
+   "Halt",
+   "Beständigkeit",
+   "Ziel"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/der-anker/",
+  "publisher": "Cartae / Driftware"
+ },
+ {
+  "schema_version": "1.0.0",
+  "card_id": "lenormand-036",
+  "deck": "lenormand",
+  "card_number": 36,
+  "language": "de",
+  "name": "Das Kreuz",
+  "keywords": [
+   "Schicksal",
+   "Last",
+   "Sinn"
+  ],
+  "content_type": "interpretive_tradition",
+  "source_url": "https://cartae.online/karten/das-kreuz/",
+  "publisher": "Cartae / Driftware"
+ }
+]

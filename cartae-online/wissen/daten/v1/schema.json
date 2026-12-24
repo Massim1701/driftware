@@ -1,0 +1,62 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "array",
+ "minItems": 36,
+ "maxItems": 36,
+ "items": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "schema_version",
+   "card_id",
+   "deck",
+   "card_number",
+   "language",
+   "name",
+   "keywords",
+   "content_type",
+   "source_url",
+   "publisher"
+  ],
+  "properties": {
+   "schema_version": {
+    "const": "1.0.0"
+   },
+   "card_id": {
+    "type": "string",
+    "pattern": "^lenormand-0(0[1-9]|[12][0-9]|3[0-6])$"
+   },
+   "deck": {
+    "const": "lenormand"
+   },
+   "card_number": {
+    "type": "integer",
+    "minimum": 1,
+    "maximum": 36
+   },
+   "language": {
+    "const": "de"
+   },
+   "name": {
+    "type": "string"
+   },
+   "keywords": {
+    "type": "array",
+    "maxItems": 3,
+    "items": {
+     "type": "string"
+    }
+   },
+   "content_type": {
+    "const": "interpretive_tradition"
+   },
+   "source_url": {
+    "type": "string",
+    "pattern": "^https://cartae\\.online/karten/"
+   },
+   "publisher": {
+    "type": "string"
+   }
+  }
+ }
+}

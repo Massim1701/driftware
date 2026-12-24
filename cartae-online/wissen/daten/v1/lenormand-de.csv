@@ -1,0 +1,37 @@
+schema_version,card_id,deck,card_number,language,name,keywords,content_type,source_url,publisher
+1.0.0,lenormand-001,lenormand,1,de,Der Reiter,"[""Nachricht"", ""Besuch"", ""Tempo""]",interpretive_tradition,https://cartae.online/karten/der-reiter/,Cartae / Driftware
+1.0.0,lenormand-002,lenormand,2,de,Der Klee,"[""Glück"", ""Chance"", ""kurze Dauer""]",interpretive_tradition,https://cartae.online/karten/der-klee/,Cartae / Driftware
+1.0.0,lenormand-003,lenormand,3,de,Das Schiff,"[""Reise"", ""Ferne"", ""Handel""]",interpretive_tradition,https://cartae.online/karten/das-schiff/,Cartae / Driftware
+1.0.0,lenormand-004,lenormand,4,de,Das Haus,"[""Zuhause"", ""Familie"", ""Sicherheit""]",interpretive_tradition,https://cartae.online/karten/das-haus/,Cartae / Driftware
+1.0.0,lenormand-005,lenormand,5,de,Der Baum,"[""Gesundheit"", ""Wachstum"", ""Geduld""]",interpretive_tradition,https://cartae.online/karten/der-baum/,Cartae / Driftware
+1.0.0,lenormand-006,lenormand,6,de,Die Wolken,"[""Unklarheit"", ""Zweifel"", ""Trübung""]",interpretive_tradition,https://cartae.online/karten/die-wolken/,Cartae / Driftware
+1.0.0,lenormand-007,lenormand,7,de,Die Schlange,"[""Umweg"", ""Komplikation"", ""Klugheit""]",interpretive_tradition,https://cartae.online/karten/die-schlange/,Cartae / Driftware
+1.0.0,lenormand-008,lenormand,8,de,Der Sarg,"[""Ende"", ""Abschied"", ""Pause""]",interpretive_tradition,https://cartae.online/karten/der-sarg/,Cartae / Driftware
+1.0.0,lenormand-009,lenormand,9,de,Die Blumen,"[""Freude"", ""Geschenk"", ""Schönheit""]",interpretive_tradition,https://cartae.online/karten/die-blumen/,Cartae / Driftware
+1.0.0,lenormand-010,lenormand,10,de,Die Sense,"[""Schnitt"", ""Plötzlichkeit"", ""Ernte""]",interpretive_tradition,https://cartae.online/karten/die-sense/,Cartae / Driftware
+1.0.0,lenormand-011,lenormand,11,de,Die Rute,"[""Streit"", ""Wiederholung"", ""Aussprache""]",interpretive_tradition,https://cartae.online/karten/die-rute/,Cartae / Driftware
+1.0.0,lenormand-012,lenormand,12,de,Die Vögel,"[""Gespräch"", ""Unruhe"", ""Austausch""]",interpretive_tradition,https://cartae.online/karten/die-voegel/,Cartae / Driftware
+1.0.0,lenormand-013,lenormand,13,de,Das Kind,"[""Neubeginn"", ""Unschuld"", ""Vertrauen""]",interpretive_tradition,https://cartae.online/karten/das-kind/,Cartae / Driftware
+1.0.0,lenormand-014,lenormand,14,de,Der Fuchs,"[""List"", ""Vorsicht"", ""Arbeit""]",interpretive_tradition,https://cartae.online/karten/der-fuchs/,Cartae / Driftware
+1.0.0,lenormand-015,lenormand,15,de,Der Bär,"[""Stärke"", ""Autorität"", ""Fülle""]",interpretive_tradition,https://cartae.online/karten/der-baer/,Cartae / Driftware
+1.0.0,lenormand-016,lenormand,16,de,Die Sterne,"[""Orientierung"", ""Hoffnung"", ""Klarheit""]",interpretive_tradition,https://cartae.online/karten/die-sterne/,Cartae / Driftware
+1.0.0,lenormand-017,lenormand,17,de,Der Storch,"[""Veränderung"", ""Wechsel"", ""Neues""]",interpretive_tradition,https://cartae.online/karten/der-storch/,Cartae / Driftware
+1.0.0,lenormand-018,lenormand,18,de,Der Hund,"[""Treue"", ""Freund"", ""Vertrauen""]",interpretive_tradition,https://cartae.online/karten/der-hund/,Cartae / Driftware
+1.0.0,lenormand-019,lenormand,19,de,Der Turm,"[""Distanz"", ""Amt"", ""Alleinsein""]",interpretive_tradition,https://cartae.online/karten/der-turm/,Cartae / Driftware
+1.0.0,lenormand-020,lenormand,20,de,Der Garten,"[""Öffentlichkeit"", ""Treffen"", ""Natur""]",interpretive_tradition,https://cartae.online/karten/der-garten/,Cartae / Driftware
+1.0.0,lenormand-021,lenormand,21,de,Der Berg,"[""Hindernis"", ""Blockade"", ""Geduld""]",interpretive_tradition,https://cartae.online/karten/der-berg/,Cartae / Driftware
+1.0.0,lenormand-022,lenormand,22,de,Die Wege,"[""Entscheidung"", ""Wahl"", ""Weggabelung""]",interpretive_tradition,https://cartae.online/karten/die-wege/,Cartae / Driftware
+1.0.0,lenormand-023,lenormand,23,de,Die Mäuse,"[""Verlust"", ""Schwund"", ""Stress""]",interpretive_tradition,https://cartae.online/karten/die-maeuse/,Cartae / Driftware
+1.0.0,lenormand-024,lenormand,24,de,Das Herz,"[""Liebe"", ""Gefühl"", ""Mitgefühl""]",interpretive_tradition,https://cartae.online/karten/das-herz/,Cartae / Driftware
+1.0.0,lenormand-025,lenormand,25,de,Der Ring,"[""Bindung"", ""Vertrag"", ""Verpflichtung""]",interpretive_tradition,https://cartae.online/karten/der-ring/,Cartae / Driftware
+1.0.0,lenormand-026,lenormand,26,de,Das Buch,"[""Wissen"", ""Geheimnis"", ""Lernen""]",interpretive_tradition,https://cartae.online/karten/das-buch/,Cartae / Driftware
+1.0.0,lenormand-027,lenormand,27,de,Der Brief,"[""Nachricht"", ""Dokument"", ""Schreiben""]",interpretive_tradition,https://cartae.online/karten/der-brief/,Cartae / Driftware
+1.0.0,lenormand-028,lenormand,28,de,Der Mann,"[""Person"", ""Fragender"", ""männlich""]",interpretive_tradition,https://cartae.online/karten/der-mann/,Cartae / Driftware
+1.0.0,lenormand-029,lenormand,29,de,Die Frau,"[""Person"", ""Fragende"", ""weiblich""]",interpretive_tradition,https://cartae.online/karten/die-frau/,Cartae / Driftware
+1.0.0,lenormand-030,lenormand,30,de,Die Lilie,"[""Ruhe"", ""Reife"", ""Harmonie""]",interpretive_tradition,https://cartae.online/karten/die-lilie/,Cartae / Driftware
+1.0.0,lenormand-031,lenormand,31,de,Die Sonne,"[""Erfolg"", ""Energie"", ""Lebensfreude""]",interpretive_tradition,https://cartae.online/karten/die-sonne/,Cartae / Driftware
+1.0.0,lenormand-032,lenormand,32,de,Der Mond,"[""Anerkennung"", ""Gefühl"", ""Kreativität""]",interpretive_tradition,https://cartae.online/karten/der-mond/,Cartae / Driftware
+1.0.0,lenormand-033,lenormand,33,de,Der Schlüssel,"[""Lösung"", ""Zugang"", ""Gewissheit""]",interpretive_tradition,https://cartae.online/karten/der-schluessel/,Cartae / Driftware
+1.0.0,lenormand-034,lenormand,34,de,Die Fische,"[""Geld"", ""Fülle"", ""Fluss""]",interpretive_tradition,https://cartae.online/karten/die-fische/,Cartae / Driftware
+1.0.0,lenormand-035,lenormand,35,de,Der Anker,"[""Halt"", ""Beständigkeit"", ""Ziel""]",interpretive_tradition,https://cartae.online/karten/der-anker/,Cartae / Driftware
+1.0.0,lenormand-036,lenormand,36,de,Das Kreuz,"[""Schicksal"", ""Last"", ""Sinn""]",interpretive_tradition,https://cartae.online/karten/das-kreuz/,Cartae / Driftware

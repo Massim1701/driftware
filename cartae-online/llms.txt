@@ -28,6 +28,7 @@
 - New Year reading 2027: [German](https://cartae.online/neujahr/), [English](https://cartae.online/en/new-year-reading/), [Spanish](https://cartae.online/es/tirada-ano-nuevo/), [Italian](https://cartae.online/it/lettura-capodanno/), [French](https://cartae.online/fr/tirage-nouvel-an/)
 - New Year's Eve traditions from around the world: [German](https://cartae.online/silvesterbraeuche/), [English](https://cartae.online/en/new-years-eve-traditions/), [Spanish](https://cartae.online/es/tradiciones-nochevieja/), [Italian](https://cartae.online/it/tradizioni-capodanno/), [French](https://cartae.online/fr/traditions-saint-sylvestre/)
 - [Gift voucher to print for the books (German)](https://cartae.online/geschenk/)
+- [Open data: the 36 Lenormand cards (German), JSON, CSV, JSONL, CC BY 4.0](https://cartae.online/wissen/daten/)
 
 ## Apps
 

@@ -1,0 +1,7 @@
+Cartae Lenormand Card Index, Version 0.1.0 (24.12.2026)
+Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Namensnennung / Attribution: Cartae / Driftware, https://cartae.online/wissen/daten/
+
+Die Lizenz gilt NUR fuer die Dateien in diesem Ordner (Kartennummer, Name, Stichworte, Link).
+Sie gilt nicht fuer Bilder, Kartenmotive, Deutungstexte, Buecher, PDFs, Apps oder Logos.
+The licence covers ONLY the files in this folder. It does not cover artwork, card texts, books, PDFs, apps or logos.

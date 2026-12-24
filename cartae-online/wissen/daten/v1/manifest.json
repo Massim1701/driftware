@@ -1,0 +1,45 @@
+{
+ "dataset_id": "cartae-lenormand-card-index",
+ "release_version": "0.1.0",
+ "schema_version": "1.0.0",
+ "publisher": "Cartae / Driftware",
+ "landing_page": "https://cartae.online/wissen/daten/",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "released_at": "2026-12-24",
+ "languages": [
+  "de"
+ ],
+ "record_count": 36,
+ "distribution": [
+  {
+   "url": "https://cartae.online/wissen/daten/v1/lenormand-de.json",
+   "media_type": "application/json",
+   "bytes": 12807,
+   "sha256": "2b74603ea7e926165b4a6c74ec3b9069162508a6133c176912d95d2975c0e36a"
+  },
+  {
+   "url": "https://cartae.online/wissen/daten/v1/lenormand-de.jsonl",
+   "media_type": "application/x-ndjson",
+   "bytes": 11436,
+   "sha256": "3645d7904fc7d404e60f360cfdbf7bbd34e2b9e53c6b661253811b74aed6c094"
+  },
+  {
+   "url": "https://cartae.online/wissen/daten/v1/lenormand-de.csv",
+   "media_type": "text/csv",
+   "bytes": 6314,
+   "sha256": "3f914e12cc664eb0341a6f5a5641b6186b24eaa6b200fd139946faf947df68ae"
+  },
+  {
+   "url": "https://cartae.online/wissen/daten/v1/schema.json",
+   "media_type": "application/schema+json",
+   "bytes": 1055,
+   "sha256": "cfdca1b3e54d4095c057022315899b7af74e158e4788b18f0fc4d4566e640acb"
+  },
+  {
+   "url": "https://cartae.online/wissen/daten/v1/LICENSE.txt",
+   "media_type": "text/plain",
+   "bytes": 565,
+   "sha256": "22ea5aa6b519e18ae8cdd8a215894c7396b07451aff738c2d56ad4843803268c"
+  }
+ ]
+}
