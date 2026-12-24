@@ -69,7 +69,7 @@
   tp.innerHTML='<p class="lp-ue">'+L.frei+'</p><h2>'+L.h2+'</h2><p class="lp-lead">'+L.lead+'</p><div class="lp-grid"></div>';
   lp.parentNode.insertBefore(tp,lp);
 
-  var lGold=$('.hero-neu .cta a.pill.gold:not([data-tk])'),lDecks=$('.hero-neu .vidhint a[href="#lernpfad"]'),jahr=$('.hero-neu .vidhint a[href$="/2027/"]');
+  var lGold=$('.hero-neu .cta a.pill.gold:not([data-tk])'),lDecks=$('.hero-neu .vidhint a[href="#lernpfad"]');
   var alt={g:lGold&&[lGold.getAttribute('href'),lGold.textContent],v:lDecks&&[lDecks.getAttribute('href'),lDecks.innerHTML]};
   var lbilder=$$('.k img',F).map(function(i){return i.getAttribute('src');}),klick=!!$('button.k',F);
 
@@ -136,7 +136,6 @@
     if(!klick)$$('.k img',F).forEach(function(i,n){i.src=tarot()?'/img/galerie/'+lang+'/t-'+['17','19','18'][n%3]+'-g.webp':lbilder[n];});
     if(lGold){lGold.href=tarot()?L.tarotseite:alt.g[0];(lGold.querySelector('span')||lGold).textContent=tarot()?L.entdecken:alt.g[1].trim();}
     if(lDecks){lDecks.href=tarot()?'#tarotpfad':alt.v[0];lDecks.innerHTML=tarot()?'<span class="pl" aria-hidden="true">▶</span>'+L.alle:alt.v[1];}
-    if(jahr)jahr.parentNode.style.display=tarot()?'none':'';
     hinweis(L.zieh);leisteSetzen();
     if(tarot()){
       daten().then(function(){
