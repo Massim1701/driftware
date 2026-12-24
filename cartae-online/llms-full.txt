@@ -4,6 +4,9 @@ Cartae is a website by Driftware (https://driftware.online/). It offers watercol
 This file lists what exists and where. Status: 24 December 2026. Prices and offers change, so please check the linked page before quoting a price.
 
 ## Free printable cards (PDF)
+
+All card PDFs download directly: no sign-up, no account, no purchase.
+
 - 36 Lenormand cards and 78 Tarot cards (114 in total), watercolour artwork, free as PDF with crop marks, front and a matching back.
 - Each page also explains how to print them: at a copy shop, on a duplex printer, by hand, or as blank cards.
 - Lenormand: https://cartae.online/lenormand/ (de), /lenormand/en/, /lenormand/es/, /lenormand/it/, /lenormand/fr/
