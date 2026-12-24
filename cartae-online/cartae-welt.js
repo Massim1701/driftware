@@ -91,9 +91,10 @@
     var i=document.getElementById('tk-bild');i.src=k.g;i.alt=k.name;
     ['name','kw','kern'].forEach(function(f){document.getElementById('tk-'+f).textContent=k[f];});
     var l=document.getElementById('tk-lernen');if(l)l.href=k.url;
-    var u='https://cartae.online'+k.url+'?utm_source=teilen',t=L.meine+k.name+'. '+k.kw,E=encodeURIComponent;
+    var u='https://cartae.online'+k.url+'?utm_source=teilen',kopf=L.meine+k.name+(k.kw?'\n'+k.kw:''),t=[kopf,k.kern].filter(Boolean).join('\n\n'),x=t,E=encodeURIComponent;
+    if(x.length>250){var r=x.slice(0,249),p=r.lastIndexOf('. '),a=r.lastIndexOf(' ');x=p>kopf.length+40?r.slice(0,p+1):(a>kopf.length?r.slice(0,a):kopf)+'\u2026';}
     tl.innerHTML='<span>'+L.teilen+'</span>';
-    [['WhatsApp','https://wa.me/?text='+E(t+' '+u)],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+E(u)],['X','https://twitter.com/intent/tweet?text='+E(t)+'&url='+E(u)]].forEach(function(z){var a=document.createElement('a');a.href=z[1];a.textContent=z[0];a.target='_blank';a.rel='noopener noreferrer';tl.appendChild(a);});
+    [['WhatsApp','https://wa.me/?text='+E(t+' '+u)],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+E(u)],['X','https://twitter.com/intent/tweet?text='+E(x)+'&url='+E(u)]].forEach(function(z){var a=document.createElement('a');a.href=z[1];a.textContent=z[0];a.target='_blank';a.rel='noopener noreferrer';tl.appendChild(a);});
     var c=document.createElement('button');c.type='button';c.textContent=L.kopie;c.addEventListener('click',function(){navigator.clipboard.writeText(t+' '+u).then(function(){c.textContent=L.kopiert;});});tl.appendChild(c);
   }
   function oeffnen(){
