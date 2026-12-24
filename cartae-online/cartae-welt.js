@@ -266,3 +266,37 @@
 
 /* Weniger Scrollen (23.12.): engere Startseite */
 (function(){var s=document.createElement('style');s.textContent='html body section.price,html body section.wall{padding-top:34px!important;padding-bottom:34px!important}html body section.lernpfad{padding-top:18px!important;padding-bottom:18px!important}@media(max-width:700px){html body section.lernpfad .lp-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}html body section.lernpfad a.lp-k{grid-column:auto!important;padding:8px 4px!important;min-width:0}html body section.lernpfad a.lp-k img{width:100%!important;max-width:92px!important;height:auto!important}html body section.lernpfad a.lp-k .lp-r{display:none}html body section.price .buecher{gap:10px!important}html body section.price .buecher .blatt{display:grid!important;grid-template-columns:88px minmax(0,1fr);column-gap:14px;align-content:center;align-items:center;text-align:left;padding:12px!important;min-height:0!important}html body section.price .buecher .blatt>.fig{display:contents!important}html body section.price .buecher .blatt>.fig>.cover{grid-column:1!important;grid-row:1/span 4;width:88px!important;height:auto!important;margin:0!important;align-self:center}html body section.price .buecher .cover img{width:88px!important;height:auto!important}html body section.price .buecher .cover .siegel{display:none!important}html body section.price .buecher .blatt>.eyebrow-b,html body section.price .buecher .blatt>.titel-b{grid-column:2;margin:0!important;min-height:0!important;text-align:left}html body section.price .buecher .fig>.n,html body section.price .buecher .fig>.cur,html body section.price .buecher .fig>.per{grid-column:2;justify-self:start}html body section.price .buecher .fig>.n{grid-row:3;font-size:2rem!important;line-height:1.1}html body section.price .buecher .fig>.cur{grid-row:3;margin-left:4.9rem;align-self:start}html body section.price .buecher .fig>.per{grid-row:4;font-size:.85rem}html body section.price .buecher .fig>.per br{display:none}html body section.price .buecher .blatt>.bk-d{grid-column:1/-1;margin-top:8px}html body section.price .paket{padding-top:16px!important;padding-bottom:16px!important;gap:8px!important}html body section.price .paket-bilder{display:none!important}}';document.head.appendChild(s);})();
+
+/* Leichter Nebel im Feld "Beide Buecher zusammen" (24.12.) */
+(function(){
+  var feld=document.querySelector('div.paket');
+  if(!feld||feld.querySelector('canvas.nebel'))return;
+  var s=document.createElement('style');
+  s.textContent='div.paket{position:relative;isolation:isolate;overflow:hidden}canvas.nebel{position:absolute;left:0;top:0;width:100%;height:100%;z-index:-1;pointer-events:none}@media print{canvas.nebel{display:none}}';
+  document.head.appendChild(s);
+  var cv=document.createElement('canvas');cv.className='nebel';cv.setAttribute('aria-hidden','true');feld.appendChild(cv);
+  var x=cv.getContext('2d');if(!x)return;
+  var W=0,H=0,dunkel=false,geprueft=-1e9,sichtbar=false,laeuft=false;
+  var ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var HELL=['70,125,95','60,75,140','255,255,255','184,145,63'],DUNKEL=['120,185,145','120,140,230','200,210,225','212,174,94'];
+  var z=7;function zufall(){z=(z*16807)%2147483647;return z/2147483647;}
+  var n=[];for(var i=0;i<14;i++)n.push({f:i%4,x:zufall(),y:zufall(),r:.5+zufall()*.7,v:(.012+zufall()*.02)*(i%2?1:-1),p:zufall()*6.3});
+  function mass(){var d=Math.min(window.devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);}
+  function bild(ms){
+    if(ms-geprueft>600||ruhig){geprueft=ms;var m=(getComputedStyle(feld).backgroundColor.match(/[\d.]+/g)||[255,255,255]).map(Number);dunkel=m[0]+m[1]+m[2]<300;}
+    if(cv.clientWidth!==W||cv.clientHeight!==H)mass();
+    var t=ms/1000+9;x.clearRect(0,0,W,H);
+    n.forEach(function(w){
+      var r=H*w.r*.6,b=r*2.4,l=W+b*2,cx=(((w.x+t*w.v)%1+1)%1)*l-b,cy=H*(w.y+.22*Math.sin(t*.35+w.p));
+      var basis=dunkel?(w.f===2?.09:.13):(w.f===2?.55:.13),a=basis*(.7+.3*Math.sin(t*.5+w.p*2)),f=(dunkel?DUNKEL:HELL)[w.f];
+      x.save();x.translate(cx,cy);x.scale(2.4,.8+.25*Math.sin(t*.27+w.p));
+      var g=x.createRadialGradient(0,0,0,0,0,r);g.addColorStop(0,'rgba('+f+','+a+')');g.addColorStop(.55,'rgba('+f+','+a*.45+')');g.addColorStop(1,'rgba('+f+',0)');
+      x.fillStyle=g;x.beginPath();x.arc(0,0,r,0,7);x.fill();x.restore();
+    });
+  }
+  function lauf(ms){if(!sichtbar||document.hidden){laeuft=false;return;}bild(ms);requestAnimationFrame(lauf);}
+  function start(){if(ruhig){bild(0);return;}if(!laeuft&&sichtbar&&!document.hidden){laeuft=true;requestAnimationFrame(lauf);}}
+  new IntersectionObserver(function(e){sichtbar=e[0].isIntersecting;if(sichtbar)start();}).observe(feld);
+  document.addEventListener('visibilitychange',start);
+  if(ruhig){new MutationObserver(function(){setTimeout(start,100);}).observe(document.documentElement,{attributes:true});addEventListener('resize',start);}
+})();
