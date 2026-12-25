@@ -32,7 +32,7 @@
 /* Tageskarte-Anmeldung auf den Kartenseiten (09.12.2026): kompakter Block vor der Fusszeile, gleicher Dienst wie auf der Startseite */
 (function () {
   var p = location.pathname;
-  if (!/^\/(karten|tarot-karten|en\/lenormand-cards|en\/tarot-cards|es\/cartas-lenormand|es\/cartas-de-tarot|it\/carte-lenormand|it\/carte-dei-tarocchi|fr\/cartes-lenormand|fr\/cartes-de-tarot)(\/|$)/.test(p)) return;
+  if (!/^\/(karten|tarot-karten|en\/lenormand-cards|en\/tarot-cards|es\/cartas-lenormand|es\/cartas-de-tarot|it\/carte-lenormand|it\/carte-dei-tarocchi|fr\/cartes-lenormand|fr\/cartes-de-tarot|Kipper|en\/kipper-cards|es\/cartas-kipper|it\/carte-kipper|fr\/cartes-kipper)(\/|$)/.test(p)) return;
   if (document.getElementById("cartae-kn")) return;
   var L = (document.documentElement.lang || "de").slice(0, 2);
   var T = {
