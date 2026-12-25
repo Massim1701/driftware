@@ -43,3 +43,39 @@ body:has(#kaufleiste.zeigen) footer.glasfuss .glas{margin-bottom:82px}`;
 
 /* Flacherer Footer (23.12.) */
 (function(){if(!document.querySelector('footer.glasfuss'))return;var s=document.createElement('style');s.textContent='@media(min-width:701px){html body footer.glasfuss{min-height:600px}html body .glasfuss .faecher{top:36px}html body .glasfuss .faecher img{width:min(14vw,180px)}html body .glasfuss .glas{padding-top:26px}}@media(max-width:700px){html body .glasfuss .faecher{padding-top:14px;margin-bottom:-54px}html body .glasfuss .faecher img{width:19vw}html body .glasfuss .glas{padding:20px 18px 16px}html body .glasfuss .marke{font-size:30px;margin-bottom:12px}html body .glasfuss .cols{gap:12px!important}html body .glasfuss .cols a{margin:0!important;padding:1px 0!important;line-height:1.5!important;min-height:0!important}html body .glasfuss .last{margin-top:10px!important;padding-top:10px!important;gap:8px!important}}@media(min-width:701px){html body footer.glasfuss{min-height:450px}html body .glasfuss .faecher{top:18px}html body .glasfuss .faecher img{width:min(10vw,128px)}html body .glasfuss .glas{padding:18px clamp(20px,4vw,56px) 14px;margin-bottom:12px}html body .glasfuss .marke{font-size:30px;margin-bottom:10px}html body .glasfuss .cols a{margin:0!important;padding:1px 0!important;line-height:1.55!important;min-height:0!important}html body .glasfuss .last{margin-top:10px!important;padding-top:10px!important}}@media(max-width:700px){html body .glasfuss .faecher{padding-top:8px;margin-bottom:-40px}html body .glasfuss .faecher img{width:14vw}html body .glasfuss .glas{padding:12px 14px 10px}html body .glasfuss .marke{font-size:24px;margin-bottom:8px}html body .glasfuss .cols{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}html body .glasfuss .cols a,html body .glasfuss .cols p{font-size:.8rem!important;line-height:1.45!important;overflow-wrap:anywhere;margin-top:0!important}html body .glasfuss .last{font-size:.8rem;margin-top:6px!important;padding-top:6px!important;gap:4px!important;flex-direction:row!important;align-items:center}}@media(min-width:701px){html body .glasfuss .cols{margin:0!important;padding:0!important}html body .glasfuss .marke{margin-bottom:6px}html body .glasfuss .glas{padding-top:12px;padding-bottom:10px}html body .glasfuss .cols a,html body .glasfuss .cols p{font-size:.9rem!important;line-height:1.4!important;margin-top:0!important}html body .glasfuss .faecher{top:10px}}@media(max-width:700px){html body .glasfuss .cols{display:block!important;columns:2;column-gap:16px;margin:0!important}html body .glasfuss .cols>div{display:contents}html body .glasfuss .cols a,html body .glasfuss .cols p{display:block!important;overflow-wrap:normal}html body .glasfuss .faecher{padding-top:10px;margin-bottom:-22px}}';document.head.appendChild(s);})();
+
+/* Handy: Footer ein- und ausfahren (25.12.) */
+(()=>{
+  const f=document.querySelector('footer.glasfuss'); if(!f) return;
+  const l=(document.documentElement.lang||'de').slice(0,2).toLowerCase();
+  const T={de:['Fußbereich hochfahren','Fußbereich runterfahren'],en:['Show footer','Hide footer'],es:['Mostrar pie de página','Ocultar pie de página'],it:['Mostra il piè di pagina','Nascondi il piè di pagina'],fr:['Afficher le pied de page','Masquer le pied de page']}[l]||['Show footer','Hide footer'];
+  const s=document.createElement('style');
+  s.textContent=`.fussknopf{display:none}
+@media(max-width:700px){
+html body footer.glasfuss .fussknopf{display:flex;align-items:center;justify-content:space-between;width:calc(100% - 20px);margin:10px 10px calc(10px + env(safe-area-inset-bottom));padding:0 18px;min-height:52px;border-radius:16px;border:1px solid rgba(212,174,94,.45);background:#1e3328;color:#D4AE5E;font:400 24px/1 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;cursor:pointer}
+.fussknopf i{font-style:normal;font-size:14px;width:30px;height:30px;border-radius:50%;background:#D4AE5E;color:#1e3328;display:grid;place-items:center}
+.fussklapp{display:grid;grid-template-rows:1fr;transition:grid-template-rows .35s ease}
+.fussklapp>div{min-height:0;overflow:hidden}
+footer.glasfuss.zu .fussklapp{grid-template-rows:0fr}
+html body footer.glasfuss.zu{background:none}
+html body footer.glasfuss .glas .marke{display:none}
+body:has(#kaufleiste.zeigen) footer.glasfuss .glas{margin-bottom:10px}
+body:has(#kaufleiste.zeigen) footer.glasfuss{padding-bottom:82px}}
+@media(prefers-reduced-motion:reduce){.fussklapp{transition:none}}`;
+  document.head.appendChild(s);
+  const klapp=document.createElement('div'), innen=document.createElement('div');
+  klapp.className='fussklapp'; innen.append(...f.children); klapp.append(innen);
+  const b=document.createElement('button'); b.type='button'; b.className='fussknopf';
+  b.innerHTML='<span>Cartae</span><i aria-hidden="true"></i>';
+  f.append(b,klapp);
+  const handy=matchMedia('(max-width:700px)'); let zu=true;
+  const stell=()=>{
+    const z=zu&&handy.matches; f.classList.toggle('zu',z); klapp.inert=z;
+    b.lastChild.textContent=z?'▲':'▼'; b.setAttribute('aria-expanded',String(!z)); b.setAttribute('aria-label',T[z?0:1]);
+  };
+  b.addEventListener('click',()=>{
+    zu=!zu; stell();
+    if(!zu){ const ende=performance.now()+420; (function mit(){window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}); if(performance.now()<ende) requestAnimationFrame(mit);})(); }
+  });
+  handy.addEventListener('change',stell); stell();
+})();
