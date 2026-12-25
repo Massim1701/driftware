@@ -150,3 +150,7 @@ html body .hero-neu .pill.rand{background:transparent;box-shadow:none;border-rad
   html body #cartae-hinweis{font-size:13px;line-height:1.3;padding:6px 12px;gap:4px 8px}
   html body #cartae-hinweis a{padding:2px 12px}
 }
+
+/* 25.12.: Ecken geschlossen (Innenfeld rundet mit), Buchcover fast eckig wie echte Buecher */
+.rahmen .passepartout,.rahmen .blatt{border-radius:5px!important}
+.buch .fig .cover,.buch .fig .cover img{border-radius:2px!important}
