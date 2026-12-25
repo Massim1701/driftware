@@ -1,3 +1,21 @@
+(async()=>{
+/* Seiten ohne Fußzeile (Druckseiten u. a.) bekommen die der Startseite in ihrer Sprache (25.12.) */
+if(!document.querySelector('footer')){
+  try{
+    const l=(document.documentElement.lang||'de').slice(0,2).toLowerCase(), home=['en','es','it','fr'].includes(l)?'/'+l+'/':'/';
+    const r=await fetch(home); if(r.ok){
+      const q=new DOMParser().parseFromString(await r.text(),'text/html').querySelector('footer');
+      if(q){
+        q.querySelectorAll('a[href^="#"]').forEach(a=>{const h=a.getAttribute('href'); if(h!=='#top') a.setAttribute('href',home+h); a.removeAttribute('data-tk');});
+        const s=document.createElement('style');
+        s.textContent='html body footer{clear:both;box-sizing:border-box;color:#E9EFEA;text-align:left;font:400 16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}html body footer *{box-sizing:border-box}html body footer .cols{display:grid;grid-template-columns:repeat(4,1fr) 1.4fr;gap:24px}html body footer .cols a{display:block;color:#E9EFEA;text-decoration:none;border:0;background:none;padding:0;font-weight:400}html body footer .cols a:hover{text-decoration:underline}html body footer .last{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:#C4D0C8;font-size:.9rem}html body footer .last .btn{display:inline-flex;align-items:center;width:auto;min-height:40px;margin:0;padding:0 18px;border:0;border-radius:10px;background:#DCE8DF;color:#1E3328;font-size:.9rem;font-weight:600;text-decoration:none}@media(max-width:700px){html body footer .cols{grid-template-columns:1fr 1fr}}@media print{html body footer{display:none!important}}';
+        document.head.appendChild(s);
+        if(!document.getElementById('top')) document.body.id=document.body.id||'top';
+        document.body.appendChild(document.importNode(q,true));
+      }
+    }
+  }catch(e){}
+}
 /* Cartae-Footer "Milchglas": stellt den großen CARTAE-Footer um (22.12.). Seiten ohne .mark bleiben unberührt. */
 (()=>{
   // Mailadresse lesbar machen, wo Cloudflares Entschlüsselungs-Skript fehlt
@@ -78,4 +96,6 @@ body:has(#kaufleiste.zeigen) footer.glasfuss{padding-bottom:82px}}
     if(!zu){ const ende=performance.now()+420; (function mit(){window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}); if(performance.now()<ende) requestAnimationFrame(mit);})(); }
   });
   handy.addEventListener('change',stell); stell();
+})();
+
 })();

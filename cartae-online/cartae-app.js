@@ -17,7 +17,7 @@
     "#cartae-app-pillen .t{background:#e4e8f4;border-color:#2f4a7a;color:#1f3157}" +
     "#cartae-app-pillen .t.live{background:#2f4a7a;color:#fff;box-shadow:0 0 0 3px rgba(212,174,94,.65)}" +
     "#cartae-app-pillen .l{background:#DCE8DF;border-color:#46705A;color:#1F4130}" +
-    "#cartae-app-pillen.fix{position:fixed;left:12px;top:12px;z-index:50;margin:0}" +
+    "#cartae-app-pillen.fix{display:flex;margin:0;padding:10px 0 0}body>#cartae-app-pillen.fix{padding:10px 12px 0}" +
     "@media (max-width:640px){#cartae-app-pillen{gap:5px;margin-left:8px}#cartae-app-pillen a{padding:0 9px;font-size:11.5px;min-height:30px}#cartae-app-pillen .w{display:none}}";
   document.head.appendChild(st);
   var d = document.createElement("span");
@@ -26,7 +26,7 @@
   d.title = V[L] || V.de;
   var brand = document.querySelector("header .brand") || document.querySelector(".brand");
   if (brand && brand.parentNode) brand.parentNode.insertBefore(d, brand.nextSibling);
-  else { d.className = "fix"; document.body.appendChild(d); }
+  else { d.className = "fix"; var m = document.querySelector("main") || document.body; m.insertBefore(d, m.firstChild); }
 })();
 
 /* Tageskarte-Anmeldung auf den Kartenseiten (09.12.2026): kompakter Block vor der Fusszeile, gleicher Dienst wie auf der Startseite */
