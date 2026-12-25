@@ -558,7 +558,50 @@ body{padding-top:40px}.top{top:40px!important}
 .lernpfad .lp-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:32px 0 0}
 @media(max-width:720px){.lernpfad .lp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lernpfad .lp-k:last-child:nth-child(odd){grid-column:1/-1}}
 </style>
-</head>
+<style>
+.appsek{padding:clamp(28px,4vh,52px) 20px;background:#F3F6EA;border-bottom:1px solid rgba(184,145,63,.35);text-align:center;font-family:var(--serif)}
+.appsek h2{font-weight:700;font-size:clamp(2.1rem,5vw,3.4rem);color:#1F4130;margin:0;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+.appsek .vor{font-size:clamp(1.05rem,2vw,1.25rem);color:#2a2a24;margin:12px 0 0}
+.appsek .zwei{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:1040px;margin:20px auto 0}
+.appsek .app{border-radius:28px;padding:20px 18px 20px;display:flex;flex-direction:column;align-items:center;background:rgba(44,90,68,.16);color:#1F4130}
+.appsek .app.tarot{background:rgba(58,92,170,.24);color:#1f3157}
+.appsek .kopf{display:flex;align-items:center;gap:14px;text-align:left}
+.appsek .kopf img{width:72px;height:72px;border-radius:17px;box-shadow:0 10px 18px -10px rgba(20,30,40,.55)}
+.appsek h3{font-size:clamp(1.5rem,2.6vw,2rem);margin:0;color:inherit;font-style:italic}
+.appsek .kopf p{margin:2px 0 0;font-size:1rem;color:inherit}
+.appsek .handys{display:flex;justify-content:center;margin:16px 0 22px}
+.appsek .handys img{width:min(42%,158px);height:auto;border-radius:26px;border:5px solid #1c201d;box-shadow:0 22px 34px -18px rgba(20,30,30,.6)}
+.appsek .handys img:first-child{transform:rotate(-5deg);margin-right:-12px}
+.appsek .handys img:last-child{transform:rotate(5deg) translateY(14px);margin-left:-12px}
+.appsek .preis{font-size:1.35rem;font-weight:700;margin:auto 0 12px}
+.appsek .knoepfe{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.appsek .knoepfe a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid #2C5A44;text-decoration:none;font:600 1rem/1.2 system-ui,sans-serif;color:#1F4130;transition:transform .2s}
+.appsek .knoepfe a.voll{background:#2C5A44;color:#fff}
+.appsek .tarot .knoepfe a{border-color:#2f4a7a;color:#1f3157}.appsek .tarot .knoepfe a.voll{background:#2f4a7a;color:#fff}
+.appsek .knoepfe a:hover{transform:translateY(-2px)}.appsek .knoepfe a:active{transform:scale(.97)}
+.appsek .knoepfe a.laden{min-height:0;height:50px;padding:0;border:0;border-radius:9px;background:none}
+.appsek .laden img{display:block;height:50px;width:auto}
+.appsek .knoepfe a.droid{gap:10px;padding:0 16px;background:#000;color:#fff;border:1px solid #a6a6a6;text-align:left}
+.appsek .tarot .knoepfe a.droid{color:#fff;border-color:#a6a6a6}
+.appsek .droid img{height:26px}.appsek .droid small{display:block;font-size:.68rem;font-weight:500}
+.appsek .mehr{display:inline-block;margin-top:22px;font-size:1.1rem;color:#1F4130}
+@media(max-width:760px){.appsek .zwei{grid-template-columns:1fr}}
+.hero-neu .apphint{display:flex;justify-content:center;width:100%;margin:6px 0}
+.hero-neu .apphint a{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:6px 22px 6px 10px;border-radius:999px;background:#D4AE5E;color:#1b1b14;text-decoration:none;font:700 1.05rem/1.25 system-ui,sans-serif;box-shadow:0 12px 26px -12px rgba(0,0,0,.6)}
+.hero-neu .apphint img{width:40px;height:40px;border-radius:10px}
+.hero-neu .apphint img+img{margin-left:-22px}
+#cartae-app-pillen a.l{display:inline-flex!important;align-items:center;gap:6px;background:#D4AE5E!important;border-color:#D4AE5E!important;color:#1b1b14!important}
+#cartae-app-pillen a.l::before{content:"";width:22px;height:22px;border-radius:6px;background:url(/img/app/start/icon-lenormand.png) center/cover}
+#cartae-app-pillen a.l::after{content:"";width:22px;height:22px;border-radius:6px;background:url(/img/app/start/icon-tarot.png) center/cover}
+@media(max-width:640px){#cartae-app-pillen a.l::before,#cartae-app-pillen a.l::after{display:none}}
+</style><style>
+.appsek .handys{width:100%;align-items:flex-start}
+.appsek .iphone{position:relative;display:block;width:min(40%,152px);border:4px solid #0d0e10;border-radius:17%/7.8%;background:#0d0e10;box-shadow:0 0 0 2px #8d9095,0 22px 34px -18px rgba(20,30,30,.65)}
+.appsek .iphone::after{content:"";position:absolute;top:1.5%;left:50%;transform:translateX(-50%);width:23%;aspect-ratio:3.3/1;border-radius:99px;background:#000}
+.appsek .handys .iphone img{display:block;width:100%;height:auto;margin:0;border:0;border-radius:15%/6.9%;box-shadow:none;transform:none}
+.appsek .iphone:first-child{transform:rotate(-5deg);margin-right:-12px;z-index:0}
+.appsek .iphone:last-child{transform:rotate(5deg) translateY(14px);margin-left:-12px}
+</style></head>
 <body class="nojs">
 <div class="aktion" id="aktion" role="region"><span><b>Les deux livres ensemble :</b> 25,99 € au lieu de 32 €.</span><a href="#libro">J’en profite</a><a class="rnlink moses-pille" href="#moses-imprimer">Nouveau : Livres de Moïse →</a></div>
 <header class="top">
@@ -584,7 +627,7 @@ body{padding-top:40px}.top{top:40px!important}
   <div class="cta rv-n d4">
     <a class="pill gold" href="#cartas" data-tk aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="11" height="15" rx="1.8" transform="rotate(-8 8.5 12.5)"/><rect x="9.5" y="3.5" width="11" height="15" rx="1.8" transform="rotate(6 15 11)"/><path d="M15 8.5l.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z"/></svg><span>Tire ta carte du jour, gratuitement</span><span class="pfeil"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
     <a class="pill gold" href="/fr/apprendre/"><span>Apprendre le Lenormand, gratuit</span></a>
-    <div class="reihe2">
+    <div class="apphint"><a href="#apps"><img src="/img/app/start/icon-lenormand.png" alt=""><img src="/img/app/start/icon-tarot.png" alt="">Nouveau : nos applis pour iPhone et Android</a></div><div class="reihe2">
       <a class="pill gruen" href="#baraja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M4.5 19.5h15"/></svg><span>Télécharge les cartes gratuitement</span></a>
       <a class="pill rand" href="#libro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5ZM12 6.5v13"/></svg><span>Voir le livre</span></a>
     </div>
@@ -594,7 +637,7 @@ body{padding-top:40px}.top{top:40px!important}
 
 
 
-<section class="lernpfad" id="lernpfad" aria-labelledby="lp-h"><p class="lp-ue">Gratuit, sans inscription</p><h2 id="lp-h">Apprends les 36 cartes Lenormand</h2><p class="lp-lead">En neuf étapes, de la première à la dernière carte, à ton rythme. Avec un petit exercice à chaque étape.</p><div class="lp-grid"><a class="lp-k" href="/fr/apprendre/#schritt1"><img src="/img/galerie/fr/l-15-g.webp" alt="L&#x27;Ours" width="560" height="866" loading="lazy"><b>Étape 1</b><span class="lp-t">Lire les cartes en trois étapes</span><span class="lp-r">Introduction</span></a><a class="lp-k" href="/fr/apprendre/#schritt2"><img src="/img/galerie/fr/l-10-g.webp" alt="La Faux" width="560" height="866" loading="lazy"><b>Étape 2–7</b><span class="lp-t">Six cartes à chaque étape</span><span class="lp-r">Cartes 1 à 36</span></a><a class="lp-k" href="/fr/apprendre/#schritt8"><img src="/img/galerie/fr/l-19-g.webp" alt="La Tour" width="560" height="866" loading="lazy"><b>Étape 8–9</b><span class="lp-t">Interpréter deux cartes ensemble</span><span class="lp-r">Ton premier tirage</span></a></div><p class="lp-cta"><a class="pill gold" href="/fr/apprendre/"><span>Apprendre le Lenormand gratuitement</span></a><a class="pill rand" href="/fr/cartes-lenormand/"><span>Découvrir les 36 cartes</span></a></p></section>
+<section class="appsek" id="apps" aria-labelledby="apps-h"><h2 id="apps-h">Tes cartes dans la poche</h2><p class="vor">Sans publicité · sans compte · sans abonnement · paiement unique</p><div class="zwei"><article class="app "><div class="kopf"><img src="/img/app/start/icon-lenormand.png" alt="" width="72" height="72"><div><h3>Cartae Lenormand</h3><p>Tire et interprète 36 cartes</p></div></div><div class="handys"><span class="iphone"><img src="/img/app/en/app-1-menue.webp" alt="Écran d’accueil Lenormand" width="200" height="434" loading="lazy"></span><span class="iphone"><img src="/img/app/en/app-4-deutung.webp" alt="Interprétation d’un tirage" width="200" height="434" loading="lazy"></span></div><p class="preis">2,99 € en une fois · iPhone, Mac, Android</p><div class="knoepfe"><a class="laden" href="https://apps.apple.com/app/id6844625042"><img src="/img/app/start/appstore-fr.svg" alt="Télécharger dans l’App Store" height="50"></a><a class="laden droid" href="/api/kaufen?p=lenormand-app-fr" rel="nofollow"><img src="/img/app/start/android-gruen.svg" alt="" width="26" height="26"><span><small>Achat direct pour</small>Android</span></a></div></article><article class="app tarot"><div class="kopf"><img src="/img/app/start/icon-tarot.png" alt="" width="72" height="72"><div><h3>Cartae Tarot</h3><p>78 cartes et 3003 paires de cartes</p></div></div><div class="handys"><span class="iphone"><img src="/img/app/tarot/fr/menu.webp" alt="Écran d’accueil Tarot" width="200" height="434" loading="lazy"></span><span class="iphone"><img src="/img/app/tarot/fr/tag.webp" alt="Carte du jour Tarot" width="200" height="434" loading="lazy"></span></div><p class="preis">9,99 € en une fois · iPhone, Android</p><div class="knoepfe"><a class="laden" href="https://apps.apple.com/app/id6850859631"><img src="/img/app/start/appstore-fr.svg" alt="Télécharger dans l’App Store" height="50"></a><a class="laden droid" href="/api/kaufen?p=tarot-app-fr" rel="nofollow"><img src="/img/app/start/android-gruen.svg" alt="" width="26" height="26"><span><small>Achat direct pour</small>Android</span></a></div></article></div><a class="mehr" href="/fr/app/">Voir toutes les fonctions des applis</a></section><section class="lernpfad" id="lernpfad" aria-labelledby="lp-h"><p class="lp-ue">Gratuit, sans inscription</p><h2 id="lp-h">Apprends les 36 cartes Lenormand</h2><p class="lp-lead">En neuf étapes, de la première à la dernière carte, à ton rythme. Avec un petit exercice à chaque étape.</p><div class="lp-grid"><a class="lp-k" href="/fr/apprendre/#schritt1"><img src="/img/galerie/fr/l-15-g.webp" alt="L&#x27;Ours" width="560" height="866" loading="lazy"><b>Étape 1</b><span class="lp-t">Lire les cartes en trois étapes</span><span class="lp-r">Introduction</span></a><a class="lp-k" href="/fr/apprendre/#schritt2"><img src="/img/galerie/fr/l-10-g.webp" alt="La Faux" width="560" height="866" loading="lazy"><b>Étape 2–7</b><span class="lp-t">Six cartes à chaque étape</span><span class="lp-r">Cartes 1 à 36</span></a><a class="lp-k" href="/fr/apprendre/#schritt8"><img src="/img/galerie/fr/l-19-g.webp" alt="La Tour" width="560" height="866" loading="lazy"><b>Étape 8–9</b><span class="lp-t">Interpréter deux cartes ensemble</span><span class="lp-r">Ton premier tirage</span></a></div><p class="lp-cta"><a class="pill gold" href="/fr/apprendre/"><span>Apprendre le Lenormand gratuitement</span></a><a class="pill rand" href="/fr/cartes-lenormand/"><span>Découvrir les 36 cartes</span></a></p></section>
 <section class="price" id="libro" aria-labelledby="price-h">
   <div class="kopf rv">
     <h2 id="price-h">Les livres</h2>
