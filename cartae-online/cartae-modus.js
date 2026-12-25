@@ -67,7 +67,8 @@ html body .aktion{background:${th.deep}!important;color:${th.t}!important;border
 html body .aktion span{color:${th.t}!important}html body .aktion b{color:${GOLD}!important}
 html body .aktion a.rnlink{color:${GOLD}!important;background:transparent!important}
 html body .btn.kauf{background:${GOLD}!important;color:#14211a!important;border-color:${GOLD}!important}
-@media(max-width:860px){html body .top nav a{color:${th.t}!important}}`}
+@media(max-width:860px){html body .top nav a{color:${th.t}!important}}
+html body .top .menu i{background:${th.t}!important}`}
 function faerbe(){let out="";FARBEN={};for(const sh of document.styleSheets){try{sammle(sh.cssRules)}catch(e){}}for(const sh of document.styleSheets){const n=sh.ownerNode;if(n===blatt||/print/.test(sh.media.mediaText))continue;
   try{const t=regeln(sh.cssRules);const m=sh.media.mediaText;out+=m&&m!=="all"?"@media "+m+"{"+t+"}":t}catch(e){}}
  blatt.textContent=out+fest();
