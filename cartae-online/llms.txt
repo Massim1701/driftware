@@ -57,3 +57,21 @@ The linked pages are the canonical sources for availability and terms. Prices an
 
 Full content directory for AI systems: https://cartae.online/llms-full.txt
 Overview page: https://cartae.online/en/contents/
+
+## Sibilla Italiana (52 cards, Italian fortune-telling deck)
+
+- [Overview, all 52 cards](https://cartae.online/en/sibilla-cards/): meanings, suits, FAQ
+- [Spreads](https://cartae.online/en/sibilla-cards/spreads/): eight methods and the 18-card layout of 1947
+- [Origin and history](https://cartae.online/en/sibilla-cards/history/): documented timeline and sources
+- [Free printable cards (PDF)](https://cartae.online/en/sibilla-cards/print-cards/)
+- Other languages: https://cartae.online/sibilla/, https://cartae.online/es/cartas-sibila/, https://cartae.online/it/carte-sibilla/, https://cartae.online/fr/cartes-sibylle/
+- Note: Cartae Sibilla is newly illustrated with AI assistance; it is not a facsimile. The cards predict nothing for certain.
+
+## Kipper (36 Karten / 36 cards)
+- https://cartae.online/Kipper/
+- https://cartae.online/en/kipper-cards/
+- https://cartae.online/es/cartas-kipper/
+- https://cartae.online/it/carte-kipper/
+- https://cartae.online/fr/cartes-kipper/
+- https://cartae.online/Kipper/horoskop/
+- https://cartae.online/Kipper/drucken/

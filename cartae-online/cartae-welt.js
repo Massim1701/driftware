@@ -1,4 +1,4 @@
-/* Umschalter Lenormand | Tarot auf den fünf Startseiten, dazu der Block Mitmachen. */
+/* Umschalter Lenormand | Tarot | Sibilla | Kipper auf den fünf Startseiten, dazu der Block Mitmachen. */
 (function(){
   var F=document.querySelector('.hero-neu .faecher'),dlg=document.getElementById('tk');if(!F||!dlg)return;
   var lang=(document.documentElement.lang||'de').slice(0,2),base=lang==='de'?'/':'/'+lang+'/';
@@ -10,29 +10,50 @@
    fr:{waehlen:'Choisis tes cartes',tarotseite:'/fr/cartes-de-tarot/',entdecken:'Découvrir les cartes de Tarot, gratuit',alle:'Les 78 cartes et leur signification · gratuit',frei:'Gratuit, sans inscription',h2:'Découvre les 78 cartes du Tarot',lead:'Commence par les arcanes majeurs. Chaque carte avec image, signification, lumière et ombre.',zieh:'Tire ta carte du jour. Touche une carte.',deine:'Ta carte de Tarot du jour : ',heute:'Ta carte de Tarot aujourd’hui : ',lheute:'Ta carte du jour : ',tippe:'. Touche-la.',eine:'Une carte par jour. La tienne : ',karte:'Tirer une carte',zuT:'Et que dit le Tarot ?',zuL:'Et que dit le Lenormand ?',teilen:'Partager :',kopie:'Copier le lien',kopiert:'Copié',meine:'Ma carte de Tarot du jour : '}
   }[lang];if(!L)return;
   var heute=new Date().toISOString().slice(0,10),T=null;
+  var WELTEN=['lenormand','tarot','sibilla','kipper'];
+  var DECK={
+    sibilla:{name:'Sibilla',n:52,seite:{de:'/sibilla/',en:'/en/sibilla-cards/',es:'/es/cartas-sibila/',it:'/it/carte-sibilla/',fr:'/fr/cartes-sibylle/'},rueck:'/img/sibilla/BACK.webp',key:'cartae-tageskarte-s'},
+    kipper:{name:'Kipper',n:36,seite:{de:'/Kipper/',en:'/en/kipper-cards/',es:'/es/cartas-kipper/',it:'/it/carte-kipper/',fr:'/fr/cartes-kipper/'},rueck:'/img/kipper/Rueckseite.jpg',key:'cartae-tageskarte-k'}
+  };
+  var HORO={de:'horoskop',en:'horoscope',es:'horoscopo',it:'oroscopo',fr:'horoscope'}[lang];
+  /* {d} = Deckname, {n} = Anzahl */
+  var N={
+   de:{entdecken:'{d} Karten entdecken, kostenlos',alle:'Alle {n} Karten mit Bedeutung · kostenlos',h2:'Entdecke die {n} {d} Karten',lead:'Jede Karte mit Bild, Bedeutung, Rat und Kombinationen.',deine:'Deine {d} Tageskarte: ',heute:'Deine {d} Tageskarte heute: ',zu:'Und was sagt {d} dazu?',meine:'Meine {d} Tageskarte: '},
+   en:{entdecken:'Explore {d} cards, free',alle:'All {n} cards with meanings · free',h2:'Explore the {n} {d} cards',lead:'Every card with picture, meaning, advice and combinations.',deine:'Your {d} daily card: ',heute:'Your {d} daily card today: ',zu:'And what does {d} say?',meine:'My {d} daily card: '},
+   es:{entdecken:'Descubrir las cartas {d}, gratis',alle:'Las {n} cartas con su significado · gratis',h2:'Descubre las {n} cartas {d}',lead:'Cada carta con imagen, significado, consejo y combinaciones.',deine:'Tu carta {d} del día: ',heute:'Tu carta {d} de hoy: ',zu:'¿Y qué dice {d}?',meine:'Mi carta {d} del día: '},
+   it:{entdecken:'Scopri le carte {d}, gratis',alle:'Tutte le {n} carte con significato · gratis',h2:'Scopri le {n} carte {d}',lead:'Ogni carta con immagine, significato, consiglio e combinazioni.',deine:'La tua carta {d} del giorno: ',heute:'La tua carta {d} di oggi: ',zu:'E cosa dice {d}?',meine:'La mia carta {d} del giorno: '},
+   fr:{entdecken:'Découvrir les cartes {d}, gratuit',alle:'Les {n} cartes et leur signification · gratuit',h2:'Découvre les {n} cartes {d}',lead:'Chaque carte avec image, signification, conseil et combinaisons.',deine:'Ta carte {d} du jour : ',heute:'Ta carte {d} aujourd’hui : ',zu:'Et que dit {d} ?',meine:'Ma carte {d} du jour : '}
+  }[lang];
+  function dname(w){return w==='sibilla'&&lang==='fr'?'Sibylle':w==='sibilla'&&lang==='es'?'Sibila':w==='tarot'?'Tarot':w==='lenormand'?'Lenormand':DECK[w].name;}
+  function satz(k){var w=welt;if(w==='tarot'){return {entdecken:L.entdecken,alle:L.alle,h2:L.h2,lead:L.lead,deine:L.deine,heute:L.heute,meine:L.meine}[k];}
+    return N[k].replace('{d}',dname(w)).replace('{n}',DECK[w].n);}
   function $(s,r){return (r||document).querySelector(s);}
   function $$(s,r){return [].slice.call((r||document).querySelectorAll(s));}
   function start(){
-    var q=new URLSearchParams(location.search).get('welt');if(q==='tarot'||q==='lenormand')return q;
-    try{var s=localStorage.getItem('cartae-welt');if(s)return s;}catch(e){}
+    var q=new URLSearchParams(location.search).get('welt');if(WELTEN.indexOf(q)>=0)return q;
+    try{var s=localStorage.getItem('cartae-welt');if(WELTEN.indexOf(s)>=0)return s;}catch(e){}
     var p='';try{var r=new URL(document.referrer);if(r.host===location.host)p=r.pathname;}catch(e){}
+    if(/sibil|sibyl/i.test(p))return 'sibilla';if(/kipper/i.test(p))return 'kipper';
     return /^\/(karten|lenormand|lernen|((en|es|it|fr)\/(learn|aprender|imparare|apprendre|lenormand-cards|cartas-lenormand|carte-lenormand|cartes-lenormand)))(\/|$)/.test(p)?'lenormand':'tarot';
   }
   var welt=start();
-  function tarot(){return welt==='tarot';}
+  /* eigen = alles ausser Lenormand: eigener Faecher, eigene Tageskarte */
+  function eigen(){return welt!=='lenormand';}
   var st=document.createElement('style');
   st.textContent=
    '.welt{display:inline-flex;gap:4px;padding:5px;border-radius:999px;background:rgba(255,255,255,.82);border:1px solid #D4AE5E;box-shadow:0 8px 24px -14px rgba(30,30,60,.45);position:relative;z-index:4}'
   +'.welt button{font:600 1.05rem/1 var(--serif,Georgia,serif);border:0;border-radius:999px;padding:12px 26px;background:transparent;color:#1E3328;cursor:pointer;transition:background .25s,color .25s}'
   +'.welt button[data-w=lenormand][aria-pressed=true]{background:#2C5A44;color:#FBF6EC}'
   +'.welt button[data-w=tarot][aria-pressed=true]{background:#3B57B5 !important;color:#FFF3CF !important}'
+  +'.welt button[data-w=sibilla][aria-pressed=true]{background:#8A3B3B !important;color:#FFF3CF !important}.welt button[data-w=kipper][aria-pressed=true]{background:#6B4A2A !important;color:#FFF3CF !important}'
+  +'@media(max-width:700px){html body .welt button{padding:11px 11px;font-size:.92rem}html body .welt.fest{white-space:nowrap;max-width:calc(100vw - 16px)}html body .welt.fest button{padding:10px 10px;font-size:.88rem}}@media(max-width:360px){html body .welt button{padding:10px 8px;font-size:.82rem}}'
   +'.welt.oben{margin:0 0 12px}@media(max-width:700px){html body .hero-neu .welt.oben{order:0 !important;margin:14px 0 14px}}'
   +'.welt.fest{position:fixed;left:50%;bottom:16px;transform:translateX(-50%) translateY(90px);opacity:0;pointer-events:none;z-index:40;transition:.3s}.welt.fest.da{transform:translateX(-50%);opacity:1;pointer-events:auto}.welt.fest button{padding:10px 20px;font-size:.95rem}'
   +'html[data-welt=tarot] .hero-neu h1,html[data-welt=tarot] .hero-neu .tag,html[data-welt=tarot] .hero-neu .hint{color:#1B2A5A}'
   +'html[data-welt=tarot] .hero-neu .pill.gruen{background:#1B2A5A;border-color:#1B2A5A}'
-  +'html[data-welt=tarot] #lernpfad{display:none}html:not([data-welt=tarot]) #tarotpfad{display:none}'
+  +'html:not([data-welt=lenormand]) #lernpfad{display:none}html[data-welt=lenormand] #tarotpfad{display:none}'
   +'#tarotpfad .lp-ue,#tarotpfad h2{color:#1B2A5A}'
-  +'html[data-welt=tarot] #tk .lb-kern:has(#tk-rat),html[data-welt=tarot] #tk .tk-share,html[data-welt=tarot] #tk-teilen{display:none}html:not([data-welt=tarot]) #w-teilen{display:none}'
+  +'html:not([data-welt=lenormand]) #tk .lb-kern:has(#tk-rat),html:not([data-welt=lenormand]) #tk .tk-share,html:not([data-welt=lenormand]) #tk-teilen{display:none}html[data-welt=lenormand] #w-teilen{display:none}'
   +'#w-teilen{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}#w-teilen a,#w-teilen button{font:inherit;font-size:.9rem;color:inherit;text-decoration:none;background:transparent;border:1px solid currentColor;border-radius:999px;padding:8px 14px;cursor:pointer}'
   +'#w-bruecke{display:block;margin-top:16px;width:100%;font:600 1rem var(--serif,Georgia,serif);border:1px solid #D4AE5E;border-radius:999px;padding:12px 18px;background:#F3DC9C;color:#1B2A5A;cursor:pointer}'
   +'.welt[hidden]{display:none !important}';
@@ -40,7 +61,7 @@
 
   function schalter(cls){
     var d=document.createElement('div');d.className='welt '+cls;d.setAttribute('role','group');d.setAttribute('aria-label',L.waehlen);
-    [['lenormand','Lenormand'],['tarot','Tarot']].forEach(function(w){var b=document.createElement('button');b.type='button';b.dataset.w=w[0];b.textContent=w[1];b.addEventListener('click',function(){setze(w[0]);});d.appendChild(b);});
+    WELTEN.map(function(w){return [w,dname(w)];}).forEach(function(w){var b=document.createElement('button');b.type='button';b.dataset.w=w[0];b.textContent=w[1];b.addEventListener('click',function(){setze(w[0]);});d.appendChild(b);});
     return d;
   }
   var hz=$('.hero-neu .hintzeile')||F,oben=schalter('oben');hz.parentNode.insertBefore(oben,hz);
@@ -77,35 +98,42 @@
   var txt=$('.lb-txt',dlg);
   var tl=document.createElement('div');tl.id='w-teilen';txt.appendChild(tl);
   var br=document.createElement('button');br.type='button';br.id='w-bruecke';txt.appendChild(br);
-  br.addEventListener('click',function(){setze(tarot()?'lenormand':'tarot');oeffnen();});
+  br.addEventListener('click',function(){setze(eigen()?'lenormand':'tarot');oeffnen();});
 
-  function daten(){return T?Promise.resolve(T):fetch(base+'galerie.json',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(g){T=g.filter(function(x){return x.typ==='t';});return T;});}
-  function merk(){try{var m=JSON.parse(localStorage.getItem('cartae-tageskarte-t')||'null');if(m&&m.d===heute)return T[m.n];}catch(e){}return null;}
-  function waehle(){var k=merk();if(!k){k=T[Math.floor(Math.random()*T.length)];try{localStorage.setItem('cartae-tageskarte-t',JSON.stringify({d:heute,n:T.indexOf(k)}));}catch(e){}}return k;}
+  var lager={};
+  function daten(){
+    var w=welt;if(lager[w]){T=lager[w];return Promise.resolve(T);}
+    var q=w==='tarot'?fetch(base+'galerie.json',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(g){return g.filter(function(x){return x.typ==='t';});})
+      :fetch(DECK[w].seite[lang]+HORO+'/karten.json').then(function(r){return r.json();}).then(function(g){return g.map(function(x){return {nr:x.n,g:x.img,name:x.name,kw:x.kw,kern:x.kern,url:x.url};});});
+    return q.then(function(g){lager[w]=g;if(welt===w)T=g;return g;});
+  }
+  function schluessel(){return welt==='tarot'?'cartae-tageskarte-t':DECK[welt].key;}
+  function merk(){try{var m=JSON.parse(localStorage.getItem(schluessel())||'null');if(m&&m.d===heute)return T[m.n];}catch(e){}return null;}
+  function waehle(){var k=merk();if(!k){k=T[Math.floor(Math.random()*T.length)];try{localStorage.setItem(schluessel(),JSON.stringify({d:heute,n:T.indexOf(k)}));}catch(e){}}return k;}
   var knoepfe=$$('button.k',F);
   function zu(){F.classList.remove('gezogen');knoepfe.forEach(function(b){b.classList.remove('um','sofort');b.setAttribute('aria-label',L.karte);var v=$('.vorn',b);v.removeAttribute('src');});}
-  function auf(b,k){var v=$('.vorn',b);v.src=k.g;v.alt=k.name;b.classList.add('um');F.classList.add('gezogen');b.setAttribute('aria-label',L.deine+k.name);}
+  function auf(b,k){var v=$('.vorn',b);v.src=k.g;v.alt=k.name;b.classList.add('um');F.classList.add('gezogen');b.setAttribute('aria-label',(eigen()?satz('deine'):L.deine)+k.name);}
   function hinweis(t){var h=document.getElementById('hint');if(h)h.textContent=t;}
 
   function fuelle(k){
     var i=document.getElementById('tk-bild');i.src=k.g;i.alt=k.name;
     ['name','kw','kern'].forEach(function(f){document.getElementById('tk-'+f).textContent=k[f];});
     var l=document.getElementById('tk-lernen');if(l)l.href=k.url;
-    var u='https://cartae.online'+k.url+'?utm_source=teilen',kopf=L.meine+k.name+(k.kw?'\n'+k.kw:''),t=[kopf,k.kern].filter(Boolean).join('\n\n'),x=t,E=encodeURIComponent;
+    var u='https://cartae.online'+k.url+'?utm_source=teilen',kopf=satz('meine')+k.name+(k.kw?'\n'+k.kw:''),t=[kopf,k.kern].filter(Boolean).join('\n\n'),x=t,E=encodeURIComponent;
     if(x.length>250){var r=x.slice(0,249),p=r.lastIndexOf('. '),a=r.lastIndexOf(' ');x=p>kopf.length+40?r.slice(0,p+1):(a>kopf.length?r.slice(0,a):kopf)+'\u2026';}
     tl.innerHTML='<span>'+L.teilen+'</span>';
     [['WhatsApp','https://wa.me/?text='+E(t+' '+u)],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+E(u)],['X','https://twitter.com/intent/tweet?text='+E(x)+'&url='+E(u)]].forEach(function(z){var a=document.createElement('a');a.href=z[1];a.textContent=z[0];a.target='_blank';a.rel='noopener noreferrer';tl.appendChild(a);});
     var c=document.createElement('button');c.type='button';c.textContent=L.kopie;c.addEventListener('click',function(){navigator.clipboard.writeText(t+' '+u).then(function(){c.textContent=L.kopiert;});});tl.appendChild(c);
   }
   function oeffnen(){
-    if(!tarot()){br.textContent=L.zuT;var tn=document.getElementById('tk-lernen');if(tn)tn.href='/lernen/';var a=$('.pill.gold[data-tk]');if(a)a.click();return;}
+    if(!eigen()){br.textContent=L.zuT;var tn=document.getElementById('tk-lernen');if(tn)tn.href='/lernen/';var a=$('.pill.gold[data-tk]');if(a)a.click();return;}
     br.textContent=L.zuL;
     daten().then(function(){var k=waehle();fuelle(k);dlg.classList.add('offen');dlg.setAttribute('aria-hidden','false');document.getElementById('tk-x').focus();});
   }
   /* Tarot faengt die Klicks ab, bevor das Lenormand-Skript sie sieht */
   document.addEventListener('click',function(e){
     var b=e.target.closest&&e.target.closest('#faecher button.k'),a=e.target.closest&&e.target.closest('[data-tk]');
-    if(!tarot()){if(a||b)br.textContent=L.zuT;return;}
+    if(!eigen()){if(a||b)br.textContent=L.zuT;return;}
     if(!b&&!a)return;
     e.preventDefault();e.stopPropagation();
     if(a){oeffnen();return;}
@@ -113,7 +141,7 @@
       var k=waehle();
       if(b.classList.contains('um')){oeffnen();return;}
       if(F.classList.contains('gezogen')){hinweis(L.eine+k.name+L.tippe);return;}
-      auf(b,k);hinweis(L.deine+k.name);setTimeout(oeffnen,900);
+      auf(b,k);hinweis(satz('deine')+k.name);setTimeout(oeffnen,900);
     });
   },true);
 
@@ -122,9 +150,11 @@
   var kName={de:'Tarot-Buch',en:'The Tarot book',es:'El libro de Tarot',it:'Il libro sui Tarocchi',fr:'Le livre sur le Tarot'}[lang];
   function leisteSetzen(){
     if(!kA||!kTarot)return;
-    kSpan.innerHTML=tarot()?'<b>'+kName+'</b> · PDF':kAlt[0];
-    kA.setAttribute('href',tarot()?kTarot.getAttribute('href'):kAlt[1]);
-    kA.textContent=tarot()?kTarot.textContent.trim():kAlt[2];
+    /* fuer Sibilla und Kipper gibt es noch kein Buch: keine Kaufleiste */
+    kl.style.display=DECK[welt]?'none':'';var mb=document.getElementById('tk-mehr');if(mb)mb.style.display=DECK[welt]?'none':'';
+    kSpan.innerHTML=welt==='tarot'?'<b>'+kName+'</b> · PDF':kAlt[0];
+    kA.setAttribute('href',welt==='tarot'?kTarot.getAttribute('href'):kAlt[1]);
+    kA.textContent=welt==='tarot'?kTarot.textContent.trim():kAlt[2];
   }
   function setze(w){
     welt=w;try{localStorage.setItem('cartae-welt',w);}catch(e){}
@@ -132,20 +162,22 @@
     $$('.welt button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.w===w));});
     dlg.classList.remove('offen');dlg.setAttribute('aria-hidden','true');
     zu();
-    $$('.rueck',F).forEach(function(i){i.src=tarot()?'/img/tarot-rueckseite.webp?v=2':'/img/rueckseite.webp';});
+    var w=welt;$$('.rueck',F).forEach(function(i){i.src=w==='tarot'?'/img/tarot-rueckseite.webp?v=2':DECK[w]?DECK[w].rueck:'/img/rueckseite.webp';});
     /* Fester Fächer (EN, ES, IT, FR): Bilder je nach Welt */
-    if(!klick)$$('.k img',F).forEach(function(i,n){i.src=tarot()?'/img/galerie/'+lang+'/t-'+['17','19','18'][n%3]+'-g.webp':lbilder[n];});
-    if(lGold){lGold.href=tarot()?L.tarotseite:alt.g[0];(lGold.querySelector('span')||lGold).textContent=tarot()?L.entdecken:alt.g[1].trim();}
-    if(lDecks){lDecks.href=tarot()?'#tarotpfad':alt.v[0];lDecks.innerHTML=tarot()?'<span class="pl" aria-hidden="true">▶</span>'+L.alle:alt.v[1];}
+    if(!klick)$$('.k img',F).forEach(function(i,n){if(w==='lenormand'){i.src=lbilder[n];return;}daten().then(function(g){if(welt===w)i.src=g[[17,19,18][n%3]].g;});});
+    var seite=w==='tarot'?L.tarotseite:DECK[w]&&DECK[w].seite[lang];
+    if(lGold){lGold.href=eigen()?seite:alt.g[0];(lGold.querySelector('span')||lGold).textContent=eigen()?satz('entdecken'):alt.g[1].trim();}
+    if(lDecks){lDecks.href=eigen()?'#tarotpfad':alt.v[0];lDecks.innerHTML=eigen()?'<span class="pl" aria-hidden="true">▶</span>'+satz('alle'):alt.v[1];}
+    if(eigen()){tp.querySelector('h2').textContent=satz('h2');tp.querySelector('.lp-lead').textContent=satz('lead');tp.querySelector('.lp-grid').innerHTML='';}
     hinweis(L.zieh);leisteSetzen();
-    if(tarot()){
+    if(eigen()){
       daten().then(function(){
-        if(!tarot())return;var k=merk();if(k&&klick){auf(knoepfe[1],k);hinweis(L.heute+k.name+L.tippe);}
-        var g=$('.lp-grid',tp);if(!g.childNodes.length)[0,1,2].forEach(function(i){var c=T[i],a=document.createElement('a');a.className='lp-k';a.href=c.url;a.innerHTML='<img src="'+c.g.replace('-g.webp','-s.webp')+'" alt="'+c.name+'" width="560" height="866" loading="lazy"><b>'+(c.nr)+'</b><span class="lp-t">'+c.name+'</span><span class="lp-r">'+c.kw+'</span>';g.appendChild(a);});
+        if(welt!==w)return;var k=merk();if(k&&klick){auf(knoepfe[1],k);hinweis(satz('heute')+k.name+L.tippe);}
+        var g=$('.lp-grid',tp);if(!g.childNodes.length)[0,1,2].forEach(function(i){var c=T[i],a=document.createElement('a');a.className='lp-k';a.href=c.url;a.innerHTML='<img src="'+c.g.replace('-g.webp','-s.webp')+'" alt="'+c.name+'" loading="lazy"><b>'+(c.nr)+'</b><span class="lp-t">'+c.name+'</span><span class="lp-r">'+c.kw+'</span>';g.appendChild(a);});
       });
     }else if(klick){
       fetch(base+'karten-daten.json').then(function(r){return r.json();}).then(function(d){
-        if(tarot())return;try{var m=JSON.parse(localStorage.getItem('cartae-tageskarte')||'null');if(m&&m.d===heute){var k=d.filter(function(x){return x.n===m.n;})[0];auf(knoepfe[1],{g:'/img/k/karte-'+(k.n<10?'0':'')+k.n+'.jpg?v=2',name:k.name});hinweis(L.lheute+k.name+L.tippe);}}catch(e){}
+        if(eigen())return;try{var m=JSON.parse(localStorage.getItem('cartae-tageskarte')||'null');if(m&&m.d===heute){var k=d.filter(function(x){return x.n===m.n;})[0];auf(knoepfe[1],{g:'/img/k/karte-'+(k.n<10?'0':'')+k.n+'.jpg?v=2',name:k.name});hinweis(L.lheute+k.name+L.tippe);}}catch(e){}
       });
     }
   }
@@ -258,8 +290,8 @@
 
   /* Deckt das Lenormand-Skript spaet noch eine Karte auf, waehrend Tarot gewaehlt ist, wird sie zurueckgenommen */
   if(klick&&window.MutationObserver)new MutationObserver(function(){
-    if(!tarot()||!$$('img.vorn',F).some(function(i){return (i.getAttribute('src')||'').indexOf('/img/k')===0;}))return;
-    zu();daten().then(function(){var k=merk();if(k){auf(knoepfe[1],k);hinweis(L.heute+k.name+L.tippe);}else hinweis(L.zieh);});
+    if(!eigen()||!$$('img.vorn',F).some(function(i){return (i.getAttribute('src')||'').indexOf('/img/k/')===0;}))return;
+    zu();daten().then(function(){var k=merk();if(k){auf(knoepfe[1],k);hinweis(satz('heute')+k.name+L.tippe);}else hinweis(L.zieh);});
   }).observe(F,{subtree:true,attributes:true,attributeFilter:['src']});
   setze(welt);scroll();platz();
   setTimeout(platz,600);setTimeout(platz,1800);

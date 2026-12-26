@@ -19,6 +19,8 @@
     "#cartae-app-pillen .l{background:#DCE8DF;border-color:#46705A;color:#1F4130}" +
     "#cartae-app-pillen.fix{display:flex;margin:0;padding:10px 0 0}body>#cartae-app-pillen.fix{padding:10px 12px 0}" +
     "@media (max-width:640px){#cartae-app-pillen{gap:5px;margin-left:8px}#cartae-app-pillen a{padding:0 9px;font-size:11.5px;min-height:30px}#cartae-app-pillen .w{display:none}}";
+  /* Wie auf der Startseite: Gold mit beiden App-Symbolen (26.12.) */
+  st.textContent += "#cartae-app-pillen a.l{display:inline-flex!important;align-items:center;gap:6px;background:#D4AE5E!important;border-color:#D4AE5E!important;color:#1b1b14!important}\n#cartae-app-pillen a.l::before{content:\"\";width:22px;height:22px;border-radius:6px;background:url(/img/app/start/icon-lenormand.png) center/cover}\n#cartae-app-pillen a.l::after{content:\"\";width:22px;height:22px;border-radius:6px;background:url(/img/app/start/icon-tarot.png) center/cover}\n@media(max-width:640px){#cartae-app-pillen a.l::before,#cartae-app-pillen a.l::after{display:none}}";
   document.head.appendChild(st);
   var d = document.createElement("span");
   d.id = "cartae-app-pillen";
