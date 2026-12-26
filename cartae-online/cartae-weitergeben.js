@@ -54,7 +54,11 @@ wort('SMS','SMS','sms:?&body='+enc(titel+' '+url('sms')));
 knopf('kopie',T.kop,function(){navigator.clipboard.writeText(url('kopie')).then(function(){meld.textContent=T.ok})});
 if(navigator.share)knopf('app',T.los,function(){navigator.share({title:titel,url:url('app')}).catch(function(){})});
 var x=document.createElement('button');x.type='button';x.className='x';x.textContent='×';x.setAttribute('aria-label',{de:'Schließen',en:'Close',es:'Cerrar',it:'Chiudi',fr:'Fermer'}[lang]);box.appendChild(x);
-setTimeout(function(){document.body.appendChild(box)},2000);
-function zu(){try{sessionStorage.setItem('cartae.teilen','1')}catch(e){}box.remove()}
+/* schmale Bildschirme: erst nach dem Weiterscrollen, damit die Knoepfe oben frei bleiben */
+var weg=false;
+function da(){if(!box.isConnected&&!weg)document.body.appendChild(box)}
+if(innerWidth>=700)setTimeout(da,2000);
+else addEventListener('scroll',function s(){if(scrollY>innerHeight*0.9){removeEventListener('scroll',s);da()}},{passive:true});
+function zu(){try{sessionStorage.setItem('cartae.teilen','1')}catch(e){}weg=true;box.remove()}
 x.onclick=zu;
 })();
