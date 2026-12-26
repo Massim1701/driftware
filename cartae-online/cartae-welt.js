@@ -46,6 +46,7 @@
   +'.welt button[data-w=lenormand][aria-pressed=true]{background:#2C5A44;color:#FBF6EC}'
   +'.welt button[data-w=tarot][aria-pressed=true]{background:#3B57B5 !important;color:#FFF3CF !important}'
   +'.welt button[data-w=sibilla][aria-pressed=true]{background:#8A3B3B !important;color:#FFF3CF !important}.welt button[data-w=kipper][aria-pressed=true]{background:#6B4A2A !important;color:#FFF3CF !important}'
+  +'.wall .reihe[data-typ]{display:none}html:not([data-welt]) .wall .reihe[data-typ=l],html[data-welt=lenormand] .wall .reihe[data-typ=l],html[data-welt=tarot] .wall .reihe[data-typ=t],html[data-welt=sibilla] .wall .reihe[data-typ=s],html[data-welt=kipper] .wall .reihe[data-typ=k]{display:block}.wall .welt.reihen{justify-self:center;align-self:center;width:max-content;max-width:100%;display:flex;margin:0 auto}html body section.wall .head{display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;column-gap:24px;row-gap:18px;align-items:center}html body section.wall .head h2{grid-column:1;grid-row:2;margin:0}html body section.wall .head .welt.reihen{grid-column:2;grid-row:2}html body section.wall .head p{grid-column:2;grid-row:1;justify-self:end;max-width:34em;margin:0}@media(max-width:860px){html body section.wall .head{grid-template-columns:minmax(0,1fr)!important}html body section.wall .head h2{grid-column:1;grid-row:1}html body section.wall .head .welt.reihen{grid-column:1;grid-row:2}html body section.wall .head p{grid-column:1;grid-row:3;justify-self:start}}html body section.wall .kart{flex:0 0 clamp(115px,11.9vw,170px)!important}html body section.wall .kart,html body section.wall .kart img{height:188px!important}@media(max-width:700px){html body section.wall .kart,html body section.wall .kart img{height:163px!important}}html body .welt.fest.doppelt{opacity:0;pointer-events:none}'
   +'@media(max-width:700px){html body .welt button{padding:11px 11px;font-size:.92rem}html body .welt.fest{white-space:nowrap;max-width:calc(100vw - 16px)}html body .welt.fest button{padding:10px 10px;font-size:.88rem}}@media(max-width:360px){html body .welt button{padding:10px 8px;font-size:.82rem}}'
   +'.welt.oben{margin:0 0 12px}@media(max-width:700px){html body .hero-neu .welt.oben{order:0 !important;margin:14px 0 14px}}'
   +'.welt.fest{position:fixed;left:50%;bottom:16px;transform:translateX(-50%) translateY(90px);opacity:0;pointer-events:none;z-index:40;transition:.3s}.welt.fest.da{transform:translateX(-50%);opacity:1;pointer-events:auto}.welt.fest button{padding:10px 20px;font-size:.95rem}'
@@ -66,6 +67,28 @@
   }
   var hz=$('.hero-neu .hintzeile')||F,oben=schalter('oben');hz.parentNode.insertBefore(oben,hz);
   var fest=schalter('fest');document.body.appendChild(fest);
+  /* Eine Kartenreihe mit Umschalter (26.12.): gezeigt wird das gewaehlte Deck */
+  var wand=$('section.wall'),wfuss=wand&&$('.wall-fuss a',wand),wlink=wand&&$('.head p a',wand),wreihe=null;
+  if(wand&&$('.reihe[data-typ=s]',wand)){
+    wreihe=schalter('reihen');$('.head',wand).appendChild(wreihe);
+    if(window.IntersectionObserver)new IntersectionObserver(function(e){fest.classList.toggle('doppelt',e[0].isIntersecting);}).observe($('.wall-fuss',wand).parentNode);
+    /* beim Umschalten bleibt der Umschalter an seiner Stelle, auch wenn sich weiter oben etwas aendert */
+    wreihe.addEventListener('click',function(){var y=wreihe.getBoundingClientRect().top,f=function(){var d=wreihe.getBoundingClientRect().top-y;if(d)scrollBy({top:d,behavior:'instant'});};[0,60,350,900].forEach(function(z){setTimeout(f,z);});},true);
+  }
+  var W={de:{l:'Die Bedeutung jeder {d}-Karte nachlesen',d:'{d}-Karten gratis ausdrucken'},en:{l:'Read the meaning of every {d} card',d:'Print the {d} cards for free'},
+    es:{l:'Lee el significado de cada carta {d}',d:'Imprimir gratis las cartas {d}'},it:{l:'Leggi il significato di ogni carta {d}',d:'Stampa gratis le carte {d}'},fr:{l:'Lire la signification de chaque carte {d}',d:'Imprimer gratuitement les cartes {d}'}}[lang];
+  var LEX={lenormand:{de:'/karten/',en:'/en/lenormand-cards/',es:'/es/cartas-lenormand/',it:'/it/carte-lenormand/',fr:'/fr/cartes-lenormand/'},tarot:{de:'/tarot-karten/',en:'/en/tarot-cards/',es:'/es/cartas-de-tarot/',it:'/it/carte-dei-tarocchi/',fr:'/fr/cartes-de-tarot/'}};
+  function drucken(w){
+    if(w==='lenormand')return lang==='de'?'/lenormand/':'/lenormand/'+lang+'/';
+    if(w==='tarot')return lang==='de'?'/Tarot/':'/Tarot/'+lang+'/';
+    if(w==='kipper')return lang==='de'?'/Kipper/drucken/':'/Kipper/drucken/'+lang+'/';
+    return DECK.sibilla.seite[lang]+{de:'drucken',en:'print-cards',es:'imprimir-cartas',it:'stampare',fr:'imprimer-cartes'}[lang]+'/';
+  }
+  function reihe(w){
+    if(!wreihe)return;
+    if(wfuss){wfuss.href=drucken(w);wfuss.textContent=W.d.replace('{d}',dname(w));}
+    if(wlink){wlink.href=(LEX[w]||DECK[w].seite)[lang];wlink.textContent=W.l.replace('{d}',dname(w));}
+  }
   /* Der mitlaufende Schalter sitzt immer ueber der Kaufleiste, nie darauf */
   var kl=document.getElementById('kaufleiste');
   function scroll(){
@@ -169,7 +192,7 @@
     if(lGold){lGold.href=eigen()?seite:alt.g[0];(lGold.querySelector('span')||lGold).textContent=eigen()?satz('entdecken'):alt.g[1].trim();}
     if(lDecks){lDecks.href=eigen()?'#tarotpfad':alt.v[0];lDecks.innerHTML=eigen()?'<span class="pl" aria-hidden="true">▶</span>'+satz('alle'):alt.v[1];}
     if(eigen()){tp.querySelector('h2').textContent=satz('h2');tp.querySelector('.lp-lead').textContent=satz('lead');tp.querySelector('.lp-grid').innerHTML='';}
-    hinweis(L.zieh);leisteSetzen();
+    hinweis(L.zieh);leisteSetzen();reihe(w);
     if(eigen()){
       daten().then(function(){
         if(welt!==w)return;var k=merk();if(k&&klick){auf(knoepfe[1],k);hinweis(satz('heute')+k.name+L.tippe);}

@@ -800,8 +800,8 @@ body{padding-top:40px}.top{top:40px!important}
 
   <section class="appsek" id="apps" aria-labelledby="apps-h"><h2 id="apps-h">Le tue carte in tasca</h2><p class="vor">Senza pubblicità · senza account · senza abbonamento · paghi una volta</p><div class="zwei"><article class="app "><div class="kopf"><img src="/img/app/start/icon-lenormand.png" alt="" width="72" height="72"><div><h3>Cartae Lenormand</h3><p>Stendi e interpreta 36 carte</p></div></div><div class="geraete"><div class="mac"><div class="schirm"><img src="/img/app/start/mac-lenormand.jpg" alt="Cartae Lenormand su Mac" width="1200" height="750" loading="lazy"></div><div class="fuss"></div></div><div class="handys"><span class="iphone"><img src="/img/app/it/app-1-menue.webp" alt="Schermata iniziale Lenormand" width="200" height="434" loading="lazy"></span><span class="iphone"><img src="/img/app/it/app-4-deutung.webp" alt="Interpretazione di una stesa" width="200" height="434" loading="lazy"></span></div></div><p class="preis">2,99 € una tantum · iPhone, iPad, Mac, telefono e tablet Android</p><div class="knoepfe"><a class="laden" href="https://apps.apple.com/app/id6844625042"><img src="/img/app/start/appstore-it.svg" alt="Scarica su App Store" height="50"></a><a class="laden droid" href="/api/kaufen?p=lenormand-app-it" rel="nofollow"><img src="/img/app/start/android-gruen.svg" alt="" width="26" height="26"><span><small>Acquisto diretto per</small>Android</span></a></div></article><article class="app tarot"><div class="kopf"><img src="/img/app/start/icon-tarot.png" alt="" width="72" height="72"><div><h3>Cartae Tarot</h3><p>78 carte e 3003 coppie di carte</p></div></div><div class="geraete"><div class="mac"><div class="schirm"><img src="/img/app/start/mac-tarot.jpg" alt="Cartae Tarot su Mac" width="1200" height="750" loading="lazy"></div><div class="fuss"></div></div><div class="handys"><span class="iphone"><img src="/img/app/tarot/it/menu.webp" alt="Schermata iniziale Tarot" width="200" height="434" loading="lazy"></span><span class="iphone"><img src="/img/app/tarot/it/tag.webp" alt="Carta del giorno Tarot" width="200" height="434" loading="lazy"></span></div></div><p class="preis">9,99 € una tantum · iPhone, iPad, Mac, telefono e tablet Android</p><div class="knoepfe"><a class="laden" href="https://apps.apple.com/app/id6850859631"><img src="/img/app/start/appstore-it.svg" alt="Scarica su App Store" height="50"></a><a class="laden droid" href="/api/kaufen?p=tarot-app-it" rel="nofollow"><img src="/img/app/start/android-gruen.svg" alt="" width="26" height="26"><span><small>Acquisto diretto per</small>Android</span></a></div></article></div><a class="mehr" href="/it/app/">Scopri tutte le funzioni delle app</a></section><section class="wall" id="cartas" aria-labelledby="wall-h">
   <div class="head">
-    <h2 id="wall-h" class="rv">Lenormand e tarocchi ad acquerello.</h2>
-    <p class="rv" data-d="1">Tutte le 114 carte, gratis da stampare. Scorri le file e tocca una carta per vederla da vicino.</p>
+    <h2 id="wall-h" class="rv">Le carte.</h2>
+    <p class="rv" data-d="1">Tutte le 202 carte di quattro mazzi, da stampare gratis. Scegli il mazzo, scorri la fila e tocca una carta per vederla da vicino.</p>
   </div>
   <div class="reihe" data-typ="l">
     <div class="reihe-kopf"><h3>Lenormand <span>36 carte</span></h3></div>
@@ -817,6 +817,22 @@ body{padding-top:40px}.top{top:40px!important}
       <button type="button" class="pf" data-r="-1" aria-label="Tarocchi indietro">&#8592;</button>
       <div class="strip" id="strip-t" tabindex="0" role="list" aria-label="Tutte le 78 carte dei tarocchi"></div>
       <button type="button" class="pf" data-r="1" aria-label="Tarocchi avanti">&#8594;</button>
+    </div>
+  </div>
+  <div class="reihe" data-typ="s">
+    <div class="reihe-kopf"><h3>Sibilla <span>52 carte</span></h3></div>
+    <div class="strip-wrap">
+      <button type="button" class="pf" data-r="-1" aria-label="Sibilla indietro">&#8592;</button>
+      <div class="strip" id="strip-s" tabindex="0" role="list" aria-label="Tutte le 52 carte Sibilla"></div>
+      <button type="button" class="pf" data-r="1" aria-label="Sibilla avanti">&#8594;</button>
+    </div>
+  </div>
+  <div class="reihe" data-typ="k">
+    <div class="reihe-kopf"><h3>Kipper <span>36 carte</span></h3></div>
+    <div class="strip-wrap">
+      <button type="button" class="pf" data-r="-1" aria-label="Kipper indietro">&#8592;</button>
+      <div class="strip" id="strip-k" tabindex="0" role="list" aria-label="Tutte le 36 carte Kipper"></div>
+      <button type="button" class="pf" data-r="1" aria-label="Kipper avanti">&#8594;</button>
     </div>
   </div>
   <p class="wall-fuss rv" id="baraja"><a class="btn" href="#baraja">Scarica entrambi i mazzi gratis</a></p>
@@ -1028,22 +1044,25 @@ document.body.classList.remove('nojs');
 <script>
 (function(){
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var C=window.CARTAE_T||{},daten={l:[],t:[]},cur={typ:null,i:0,btn:null},lb=document.getElementById('lb'),img=document.getElementById('lb-img');
-  var strips={l:document.getElementById('strip-l'),t:document.getElementById('strip-t')};
+  var C=window.CARTAE_T||{},daten={l:[],t:[],s:[],k:[]},cur={typ:null,i:0,btn:null},lb=document.getElementById('lb'),img=document.getElementById('lb-img');
+  var strips={l:document.getElementById('strip-l'),t:document.getElementById('strip-t'),s:document.getElementById('strip-s'),k:document.getElementById('strip-k')};
   if(!lb||!strips.l)return;
   var dauer=reduce?0:520;
 
   fetch('galerie.json').then(function(r){return r.json();}).then(function(all){
-    all.forEach(function(k){
+    all.forEach(rein);
+  }).catch(function(){});
+  function rein(k){
       var i=daten[k.typ].length;daten[k.typ].push(k);
       var b=document.createElement('button');
       b.type='button';b.className='kart';b.setAttribute('role','listitem');
-      b.setAttribute('aria-label',(k.typ==='l'?(C.viewL||'Lenormand %s ansehen'):(C.viewT||'Tarot %s ansehen')).replace('%s',k.name));
-      b.innerHTML='<img loading="lazy" decoding="async" src="'+k.s+'" alt="'+(k.typ==='l'?(C.altL||'Lenormandkarte '):(C.altT||'Tarotkarte '))+k.name+'" width="320" height="495">';
+      b.setAttribute('aria-label',(k.typ==='l'?(C.viewL||'Lenormand %s ansehen'):k.typ==='t'?(C.viewT||'Tarot %s ansehen'):k.ansehen).replace('%s',k.name));
+      b.innerHTML='<img loading="lazy" decoding="async" src="'+k.s+'" alt="'+(k.typ==='l'?(C.altL||'Lenormandkarte '):k.typ==='t'?(C.altT||'Tarotkarte '):k.deck+' ')+k.name+'" width="320" height="495">';
       b.addEventListener('click',function(){oeffne(k.typ,i,b);});
       strips[k.typ].appendChild(b);k.btn=b;
-    });
-  }).catch(function(){});
+  }
+  fetch('/it/carte-sibilla/oroscopo/karten.json').then(function(r){return r.json();}).then(function(all){all.forEach(function(x){rein({typ:'s',deck:'Sibilla',name:x.name,kw:x.kw,kern:x.kern,url:x.url,art:'Sibilla · Carta '+x.n,ansehen:'Vedi la carta Sibilla %s',g:x.img,s:x.img.replace('/img/sibilla/','/img/sibilla/s/').replace('.jpg','.webp')});});}).catch(function(){});
+  fetch('/it/carte-kipper/oroscopo/karten.json').then(function(r){return r.json();}).then(function(all){all.forEach(function(x){rein({typ:'k',deck:'Kipper',name:x.name,kw:x.kw,kern:x.kern,url:x.url,art:'Kipper · Carta '+x.n,ansehen:'Vedi la carta Kipper %s',g:x.img,s:x.img.replace('/img/kipper/','/img/kipper/s/').replace('.jpg','.webp')});});}).catch(function(){});
 
   document.querySelectorAll('.reihe').forEach(function(r){
     var st=r.querySelector('.strip');
@@ -1058,11 +1077,12 @@ document.body.classList.remove('nojs');
     document.getElementById('lb-kw').textContent=k.kw||'';
     document.getElementById('lb-kern').textContent=k.kern||'';
     var kauf=document.getElementById('lb-kauf'),mehr=document.getElementById('lb-mehr');
+    kauf.style.display=mehr.style.display=(k.typ==='l'||k.typ==='t')?'':'none';
     if(k.typ==='l'){kauf.textContent=C.kaufL||'Alle 36 Karten im Buch, 14,50 €';kauf.href=C.urlL||'/api/kaufen?p=lenormand';}
     else{kauf.textContent=C.kaufT||'Alle 78 Karten im Buch, 17,50 €';kauf.href=C.urlT||'/api/kaufen?p=tarot';}
     mehr.href=C.buch||'#buch';
-    var lex=document.getElementById('lb-lex');if(lex){if(k.typ==='t'&&k.url){lex.href=k.url;lex.style.display='';}else{lex.style.display='none';}}
-    img.alt=(k.typ==='l'?(C.altL||'Lenormandkarte '):(C.altT||'Tarotkarte '))+k.name;
+    var lex=document.getElementById('lb-lex');if(lex){if(k.typ!=='l'&&k.url){lex.href=k.url;lex.style.display='';}else{lex.style.display='none';}}
+    img.alt=(k.typ==='l'?(C.altL||'Lenormandkarte '):k.typ==='t'?(C.altT||'Tarotkarte '):k.deck+' ')+k.name;
   }
   function zeigeBild(k){
     img.src=k.s;                                   // sofort die kleine Version
@@ -1229,6 +1249,6 @@ html body section.close,html body section#testleser{display:none!important}
 html body #legung .probe-reihe,html body #cm-karte{display:none!important}
 html body #legung .cta>a:nth-of-type(n+3){display:none!important}
 html body #tageskarte-abo .soz a.tl-extra{margin-left:18px}
-</style><style id="gleich">html body section.price .titel-b{min-height:2.2em!important}html body section.price .buecher{align-items:start}html body section.price .buecher .proseite{display:none!important}html body section.price .buecher p.klein{min-height:0!important;margin-top:8px!important;line-height:1.4}html body section.price .buecher .bk-d[open] .acts{margin-top:16px!important}@media(prefers-reduced-motion:no-preference){:root{interpolate-size:allow-keywords}section.price .bk-d::details-content{height:0;overflow:clip;transition:height .35s cubic-bezier(.32,.72,0,1),content-visibility .35s allow-discrete}section.price .bk-d[open]::details-content{height:auto}}</style><style id="mobil-fix">html body section.price .fig{display:grid!important;grid-template-columns:auto auto auto;justify-content:center;column-gap:6px;row-gap:6px}html body section.price .fig .cover{grid-column:1/-1;justify-self:center;width:max-content!important;margin:0!important}html body #legung .pill.gruen,html body #legung .pill.rand{display:none!important}</style><script src="/cartae-welt.js?v=11" defer></script>
+</style><style id="gleich">html body section.price .titel-b{min-height:2.2em!important}html body section.price .buecher{align-items:start}html body section.price .buecher .proseite{display:none!important}html body section.price .buecher p.klein{min-height:0!important;margin-top:8px!important;line-height:1.4}html body section.price .buecher .bk-d[open] .acts{margin-top:16px!important}@media(prefers-reduced-motion:no-preference){:root{interpolate-size:allow-keywords}section.price .bk-d::details-content{height:0;overflow:clip;transition:height .35s cubic-bezier(.32,.72,0,1),content-visibility .35s allow-discrete}section.price .bk-d[open]::details-content{height:auto}}</style><style id="mobil-fix">html body section.price .fig{display:grid!important;grid-template-columns:auto auto auto;justify-content:center;column-gap:6px;row-gap:6px}html body section.price .fig .cover{grid-column:1/-1;justify-self:center;width:max-content!important;margin:0!important}html body #legung .pill.gruen,html body #legung .pill.rand{display:none!important}</style><script src="/cartae-welt.js?v=12" defer></script>
 </body>
 </html>
