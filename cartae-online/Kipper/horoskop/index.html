@@ -47,9 +47,29 @@ footer{padding:12px clamp(16px,3vw,40px);font-size:.92rem;display:flex;gap:18px;
 }
 @media(max-width:340px){#chips{grid-template-columns:repeat(3,1fr)}}
 @media(prefers-reduced-motion:no-preference){.k3,.frage{animation:ein .5s ease both}@keyframes ein{from{opacity:0;transform:translateY(8px)}}}
-</style><link rel="stylesheet" href="/cartae-fuss-seite.css?v=1"></head><body>
+</style><link rel="stylesheet" href="/cartae-fuss-seite.css?v=1"><style id="hdeck">.hkopf{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:14px 28px;margin-bottom:12px}@media(max-width:860px){.hkopf{justify-content:center}}.hkopf h1{margin:0!important}.hdeck{display:inline-flex;gap:4px;padding:5px;border-radius:999px;border:1px solid #D4AE5E;background:rgba(255,255,255,.82);max-width:100%}.hdeck a{font:600 1.02rem/1 var(--serif,Georgia,serif);padding:11px 20px;border-radius:999px;color:#1E3328!important;text-decoration:none!important;white-space:nowrap}.hdeck a[aria-current][data-d=lenormand]{background:#2C5A44;color:#FFF3CF!important}.hdeck a[aria-current][data-d=tarot]{background:#3B57B5;color:#FFF3CF!important}.hdeck a[aria-current][data-d=sibilla]{background:#8A3B3B;color:#FFF3CF!important}.hdeck a[aria-current][data-d=kipper]{background:#6B4A2A;color:#FFF3CF!important}.hdeck a:focus-visible{outline:3px solid #7A5A18;outline-offset:2px}@media(max-width:480px){.hdeck a{padding:11px 11px;font-size:.92rem}}</style><style id="druckkopf">:root{
+  --ground:#F3F5F1;
+  --ink:#1F2B25;
+  --soft:#53625A;
+  --sage:#46705A;
+  --sage-l:#DCE8DF;
+  --sage-m:#BCD2C3;
+  --sky:#D3E3E8;
+  --moss:#E3EAD2;
+  --card-r:3.4%;
+  --card-ratio:560/866;
+  --m:clamp(16px,3vw,40px);
+  --step-small:clamp(.9rem,.88rem + .1vw,.9375rem);
+  --step-body:clamp(1.0625rem,1rem + .25vw,1.1875rem);
+  --step-lead:clamp(1.25rem,1.1rem + .7vw,1.5rem);
+  --step-head:clamp(2rem,1.3rem + 3.2vw,4rem);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}:where(header).top{position:absolute;inset:0 0 auto 0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:28px var(--m) 0}.brand{font-weight:600;font-size:1.35rem;letter-spacing:-.02em;text-decoration:none}:where(header).top nav a{margin-left:clamp(14px,2.4vw,32px);font-size:var(--step-small);text-decoration:none;color:var(--ink);font-weight:500}:where(header).top nav a:hover{color:var(--sage)}@media(max-width:860px){:where(header).top nav a:nth-child(n+3){display:none}}@media (max-width:860px){:where(header).top nav a:nth-child(n+2):nth-child(-n+4){display:none}:where(header).top nav a:nth-child(n+5){display:inline}:where(header).top nav{white-space:nowrap}:where(header).top nav a{margin-left:12px;font-size:.85rem}}:root{--ground:#FBF6EC;--ink:#1E3328;--soft:#5A5E52;--sage:#2C5A44;--gold:#B8913F;--gold-d:#8F6D26;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--spring:cubic-bezier(.32,.72,0,1)}.brand{font-family:var(--serif);letter-spacing:-.01em}.brand{font-style:italic;font-weight:500;display:inline-flex;align-items:center;gap:10px}.brand svg{width:26px;height:26px;flex:none}:where(header).top .menu{display:none}@media (max-width:860px){:where(header).top{padding-top:18px}:where(header).top .menu{display:block;position:relative;z-index:3;width:46px;height:46px;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}:where(header).top .menu i{position:absolute;left:10px;right:10px;height:2px;border-radius:2px;background:#1E3328;transition:transform .6s var(--spring),top .6s var(--spring)}:where(header).top .menu i:nth-child(1){top:18px}:where(header).top .menu i:nth-child(2){top:27px}:where(header).top.offen .menu i:nth-child(1){top:22px;transform:rotate(45deg)}:where(header).top.offen .menu i:nth-child(2){top:22px;transform:rotate(-45deg)}:where(header).top nav{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;background:#FBF6EC;opacity:0;visibility:hidden;transition:opacity .5s var(--spring),visibility .5s}:where(header).top.offen nav{opacity:1;visibility:visible}:where(header).top nav a,:where(header).top nav a:nth-child(n){display:block!important;margin:0;padding:10px 0;font-family:var(--serif);font-size:2rem;font-weight:500;letter-spacing:-.01em;opacity:0;transform:translateY(24px);transition:opacity .7s var(--spring),transform .7s var(--spring)}:where(header).top.offen nav a{opacity:1;transform:none}:where(header).top.offen nav a:nth-child(2){transition-delay:.05s}:where(header).top.offen nav a:nth-child(3){transition-delay:.1s}:where(header).top.offen nav a:nth-child(4){transition-delay:.15s}:where(header).top.offen nav a:nth-child(5){transition-delay:.2s}:where(header).top.offen nav a:nth-child(6){transition-delay:.25s}:where(header).top nav a[hreflang]{font-size:1.25rem;color:var(--soft);font-style:italic}.brand{position:relative;z-index:3}}html body:not(:has(.layout))>main{padding-top:84px}html body>.zur{display:none}html body .layout{padding-top:100px}@media(min-width:861px){html body .layout #nav{top:104px;max-height:calc(100vh - 150px)}}@media print{html body .layout{padding-top:0}}header.top{background-color:transparent;border:0}header.top a.brand{color:inherit;text-decoration:none}@media print{header.top,#aktion{display:none!important}}</style></head><body><header class="top">
+  <a class="brand" href="/"><svg viewBox="0 0 32 32" fill="none" stroke="#B8913F" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M21 5.5a11 11 0 1 0 5.5 18.3A9.5 9.5 0 0 1 21 5.5Z" fill="#E9CE8E" fill-opacity=".55"/><path d="M5 7l1.6 1.6M3.5 12h2.3M8 4v2.3"/></svg>Lenormand &amp; Tarot</a>
+  <nav id="hnav" aria-label="Hauptmenü"><a href="/#legung">Tageskarte</a><a href="/lernen/">Lernen</a><a href="/#buch">Bücher</a><a href="/#karten">Karten</a><a href="/#decks">Decks</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></nav><button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="hnav" aria-label="Menü"><i></i><i></i></button>
+</header>
 <div class="zur"><a href="/">← Zur Startseite</a></div>
-<main><p class="eyebrow">Karten-Horoskop</p><h1>Dein Tag in drei Karten</h1><p class="intro">Wähle dein Sternzeichen. Für jedes Zeichen werden jeden Tag drei Kipperkarten gelegt und der echte Himmel berechnet: Mond, Sonne und Merkur.</p>
+<main><p class="eyebrow">Karten-Horoskop</p><div class="hkopf"><h1>Dein Tag in drei Karten</h1><nav class="hdeck" aria-label="Karten wählen"><a data-d="lenormand" href="/horoskop/">Lenormand</a><a data-d="tarot" href="/tarot-karten/horoskop/">Tarot</a><a data-d="sibilla" href="/sibilla/horoskop/">Sibilla</a><a data-d="kipper" href="/Kipper/horoskop/" aria-current="page">Kipper</a></nav></div><p class="intro">Wähle dein Sternzeichen. Für jedes Zeichen werden jeden Tag drei Kipperkarten gelegt und der echte Himmel berechnet: Mond, Sonne und Merkur.</p>
 <div id="chips" role="group" aria-label="Sternzeichen wählen"></div>
 <div class="zk"><h2 id="zn"></h2><p id="zd"></p></div><p class="datum" id="dt"></p>
 <section aria-label="Deine Dreierlinie heute"><div id="linie" class="drei" aria-live="polite"></div></section>
@@ -134,4 +154,14 @@ window.addEventListener('hashchange',function(){if(cards)set(fromHash(),false)})
   </div>
   <div class="last"><span>© 2026 Driftware. Cartae ist ein Produkt von <a href="https://driftware.online/" style="color:inherit">Driftware</a>.</span><a class="btn" href="#">Nach oben</a></div>
 </footer>
-</body></html>
+<script>
+(function(){
+  var kopf=document.querySelector('.top'),b=document.getElementById('menu');
+  if(!kopf||!b)return;
+  function setze(an){kopf.classList.toggle('offen',an);b.setAttribute('aria-expanded',an?'true':'false');document.documentElement.style.overflow=an?'hidden':'';}
+  b.addEventListener('click',function(){setze(!kopf.classList.contains('offen'));});
+  kopf.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){setze(false);});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setze(false);});
+  window.matchMedia('(min-width:861px)').addEventListener('change',function(){setze(false);});
+})();
+</script></body></html>
